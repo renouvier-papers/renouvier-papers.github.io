@@ -605,7 +605,7 @@ L'essentiel est pourtant ailleurs. Tous les « donc » ne se valent pas, et l'ex
 </p>
 <div class="lg-console" aria-live="polite"></div>
 </div>
-<p>La page des <a href="/recherche/complications/essais/">Essais</a> déplie une à une les neuf instances :</p>
+<p>La page des <a href="/recherche/complications/essais/#e1-p3">Essais</a> déplie une à une les neuf instances :</p>
 <p class="lg-formule" aria-label="Les neuf instances de sigma">
 <span>Déterminé := σ(Distinct, Identique)</span><span class="lg-x">·</span>
 <span>Tout := σ(Un, Multiple)</span><span class="lg-x">·</span>

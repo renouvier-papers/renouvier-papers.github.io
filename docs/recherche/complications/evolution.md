@@ -759,7 +759,7 @@ Fermée, la page tient en quatre mots ; chaque terme s'ouvre sur ce qu'il contie
 
 ## Note de méthode
 
-Cette page suit les règles de ses deux sœurs, [Compliquer les Essais pour les expliquer](essais.md) et [La physique du personnalisme](physique-tardive.md) : le pli conserve tout ; les voies non prises restent visibles ; la profondeur se compte aux filets ; le parcours se souvient ; la typographie dit qui parle, sérif pour Renouvier, linéale pour le commentaire.
+Cette page suit les règles de sa sœur, [La physique du personnalisme](physique-tardive.md) : le pli conserve tout ; les voies non prises restent visibles ; la profondeur se compte aux filets ; le parcours se souvient ; la typographie dit qui parle, sérif pour Renouvier, linéale pour le commentaire.
 
 Elle y ajoute la sienne. **Ici, le commentaire confronte Renouvier à lui-même**, à ce qu'il a dit de ses variations comme à ce que les textes en montrent. Il ne peut donc rien avancer qui ne soit vérifiable dans les fichiers du site. Chaque variante est donnée dans ses deux états, chaque expression déclarée absente d'un état a été comptée dans les deux, et l'appareil de comparaison est décrit sous le pli « l'outil », avec ce qu'il a dû écarter.
 
