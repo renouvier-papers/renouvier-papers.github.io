@@ -583,6 +583,117 @@ html.rp-js .rp-groupe.is-ouvert .rp-groupe__apercu--auto { display:none; }
 .md-typeset a.rp-table__titre { color:inherit; text-decoration:none; transition:color .15s; }
 .md-typeset a.rp-table__titre:hover { color:var(--link-hover); }
 
+/* ---- une lecture par niveaux (rubrique Recherche) ----
+   Une œuvre lue par niveaux : chaque titre (un Essai, une partie, un chapitre, un développement) se déplie
+   sur ce qu'on en dit, sur le lien vers le texte et sur les titres du niveau suivant. Même anatomie à tous
+   les niveaux, celle de la carte d'une rubrique : l'intitulé, ce qui le situe à droite, un chevron quand il
+   se déplie ; déplié, son contenu pend à un rail de la couleur de son rang. Un titre sans chevron mène
+   droit au texte. hooks/renouvier.py range la page en arbre, rp.js la replie et tient la barre (niveau de
+   lecture, rappel du chemin). Sans JavaScript (pas de classe « rp-js »), tout est déplié. */
+.rp-depliant { margin-top:1.5rem; }
+html:not(.rp-js) .rp-dp__barre { display:none; }
+.rp-dp__barre { position:sticky; top:calc(var(--rp-entete) + var(--rp-jeu)); z-index:3; display:flex; flex-wrap:wrap; align-items:center; gap:.3rem 1rem; margin:0 -.5rem .5rem; padding:.6rem .5rem .45rem; background:var(--bg); }
+.rp-dp__barre::after { content:''; position:absolute; left:0; right:0; top:100%; height:.6rem; background:linear-gradient(var(--bg), transparent); pointer-events:none; }
+.rp-dp__niveaux { display:flex; align-items:center; gap:.12rem; max-width:100%; padding:.16rem; border-radius:.6rem; background:var(--bg-sidebar); overflow-x:auto; scrollbar-width:none; }
+.rp-dp__niveaux::-webkit-scrollbar { display:none; }
+.rp-dp__legende { flex:0 0 auto; padding:0 .5rem 0 .45rem; font-family:var(--police-interface); font-size:.68rem; line-height:1.5; color:var(--text-muted); white-space:nowrap; }
+.rp-dp__niveau { flex:0 0 auto; display:inline-flex; align-items:center; gap:.4rem; margin:0; border:0; cursor:pointer; font-family:var(--police-titres); font-size:.66rem; font-weight:500; letter-spacing:-.02em; line-height:1.5; padding:.2rem .58rem; border-radius:.45rem; background:none; color:var(--menu-doux); white-space:nowrap; transition:background-color .15s, color .15s; }
+.rp-dp__bref { display:none; }
+.rp-dp__niveau:hover { background:var(--hover-bg); color:var(--text); }
+.rp-dp__niveau[aria-pressed="true"] { background:var(--bg); color:var(--text); font-weight:700; }
+.rp-dp__niveau[aria-pressed="true"]::before { content:''; flex:0 0 5px; width:5px; height:5px; background:var(--nav-active); }
+.rp-dp__niveau:focus-visible, .rp-dp__bouton:focus-visible, .rp-dp__etape:focus-visible { outline:2px solid var(--link); outline-offset:2px; border-radius:.3rem; }
+/* le rappel du chemin : où l'on est dans l'œuvre, chaque étape précédée du carré de son rang */
+.md-typeset .rp-dp__chemin { flex:1 1 10rem; min-width:0; display:flex; align-items:center; gap:.1rem; margin:0; overflow-x:auto; scrollbar-width:none; font-family:var(--police-titres); font-size:.62rem; letter-spacing:-.02em; line-height:1.5; white-space:nowrap; }
+.md-typeset .rp-dp__chemin::-webkit-scrollbar { display:none; }
+.md-typeset .rp-dp__chemin[hidden] { display:none; }
+.rp-dp__etape { flex:0 0 auto; display:inline-flex; align-items:center; gap:.38rem; margin:0; padding:.12rem .32rem; border:0; border-radius:.35rem; background:none; cursor:pointer; font:inherit; color:var(--menu-doux); transition:color .15s; }      /* le rappel défile de côté quand il déborde : l'étape en cours reste en vue */
+.rp-dp__etape::before { content:''; flex:0 0 4px; width:4px; height:4px; background:var(--rail); }
+.rp-dp__etape[data-rang="2"]::before { background:var(--rang2); }
+.rp-dp__etape[data-rang="3"]::before { background:var(--rang3); }
+.rp-dp__etape[data-rang="4"]::before { background:var(--rang4); }
+.rp-dp__etape:hover { color:var(--link-hover); }
+.rp-dp__etape:last-child { color:var(--text); font-weight:600; }
+
+/* un nœud : sa tête (intitulé, ce qui le situe), puis son corps */
+.rp-dp__tete { position:relative; display:grid; grid-template-columns:minmax(0, 1fr) auto; align-items:start; column-gap:1.2rem; margin:0 -.5rem; padding:.4rem .5rem .42rem; border-radius:.6rem; transition:background-color .15s; }
+.md-typeset .rp-dp__tete > :is(h2, h3, h4, h5, h6) { grid-column:1; position:relative; margin:0; padding-left:.85rem; text-transform:none; scroll-margin-top:calc(var(--md-scroll-margin, 4.6rem) + 2.6rem); }
+.md-typeset .rp-dp__sous, .md-typeset .rp-dp__objet { grid-column:1; margin:.12rem 0 0; padding-left:.85rem; }
+.md-typeset .rp-dp__sous { font-size:1rem; line-height:1.4; color:var(--text); }
+.md-typeset .rp-dp__objet { font-family:var(--police-interface); font-size:.72rem; line-height:1.5; color:var(--text-muted); }
+.md-typeset .rp-dp__mesure { grid-column:2; grid-row:1 / span 3; display:grid; justify-items:end; align-content:start; gap:.3rem; margin:.24rem 0 0; font-family:var(--police-titres); font-size:.66rem; letter-spacing:-.02em; line-height:1.5; color:var(--text-muted); white-space:nowrap; }
+.rp-dp__bouton { display:inline; margin:0; padding:0; border:0; background:none; font:inherit; letter-spacing:inherit; color:inherit; text-align:inherit; cursor:pointer; }
+/* les rangs : un Essai, une partie (titres de la couleur de leur rang, comme les groupes d'une carte) ;
+   un chapitre, à l'encre, dans le caractère du texte ; un développement et ses points, dans celui de l'interface */
+.md-typeset .rp-dp__noeud--r2 > .rp-dp__tete { padding-top:.65rem; padding-bottom:.7rem; border-radius:.7rem; }
+.md-typeset .rp-dp__noeud--r2 > .rp-dp__tete > h2 { font-size:1.15rem; line-height:1.3; }
+.md-typeset .rp-dp__noeud--r2 > .rp-dp__tete > .rp-dp__mesure { margin-top:.32rem; }
+.md-typeset .rp-dp__noeud--r3 > .rp-dp__tete { padding-top:.5rem; padding-bottom:.52rem; }
+.md-typeset .rp-dp__noeud--r3 > .rp-dp__tete > h3 { font-size:.84rem; font-weight:600; line-height:1.45; letter-spacing:-.02em; }
+.md-typeset .rp-dp__noeud--r3 > .rp-dp__tete > .rp-dp__mesure { margin-top:.14rem; }
+.md-typeset .rp-dp__noeud--r5 > .rp-dp__tete > .rp-dp__mesure, .md-typeset .rp-dp__noeud--r6 > .rp-dp__tete > .rp-dp__mesure { margin-top:.1rem; }
+.md-typeset .rp-dp__noeud--r4 > .rp-dp__tete > h4 { font-family:var(--police-texte); font-size:1rem; font-weight:600; line-height:1.4; letter-spacing:0; color:var(--text); }
+.md-typeset .rp-dp__noeud--r5 > .rp-dp__tete > h5 { font-family:var(--police-interface); font-size:.8rem; font-weight:500; line-height:1.45; letter-spacing:0; color:var(--text); }
+.md-typeset .rp-dp__noeud--r6 > .rp-dp__tete > h6 { font-family:var(--police-interface); font-size:.76rem; font-weight:400; line-height:1.45; letter-spacing:0; color:var(--menu-doux); }
+.rp-dp__noeud--r5 > .rp-dp__tete, .rp-dp__noeud--r6 > .rp-dp__tete { padding-top:.3rem; padding-bottom:.32rem; }
+/* un titre qui mène droit au texte : toute sa ligne est le lien */
+.md-typeset a.rp-dp__direct { color:inherit; text-decoration:none; transition:color .15s; }
+.md-typeset a.rp-dp__direct::after { content:''; position:absolute; inset:-.4rem -100vw -.42rem -.5rem; }
+.rp-dp__noeud--feuille > .rp-dp__tete { overflow:hidden; }
+.md-typeset a.rp-dp__direct:hover, .md-typeset a.rp-dp__direct:focus-visible { color:var(--link-hover); }
+@media (hover:hover) { .rp-dp__noeud--feuille > .rp-dp__tete:hover { background:var(--ligne-survol); } }
+/* un titre qui se déplie : chevron, toute la tête répond au clic */
+html.rp-js .rp-dp__noeud:not(.rp-dp__noeud--feuille) > .rp-dp__tete { cursor:pointer; -webkit-tap-highlight-color:transparent; }
+html.rp-js .rp-dp__noeud:not(.rp-dp__noeud--feuille) > .rp-dp__tete:active { background:var(--ligne-survol); }
+@media (hover:hover) { html.rp-js .rp-dp__noeud:not(.rp-dp__noeud--feuille) > .rp-dp__tete:hover { background:var(--ligne-survol); } }
+html.rp-js .rp-dp__noeud:not(.rp-dp__noeud--feuille) > .rp-dp__tete > :is(h2, h3, h4, h5, h6) { user-select:none; -webkit-user-select:none; }
+html.rp-js .rp-dp__noeud:not(.rp-dp__noeud--feuille) > .rp-dp__tete > :is(h2, h3, h4, h5, h6)::before { content:''; position:absolute; left:.05rem; top:.46em; width:.34em; height:.34em; border-right:.13em solid currentColor; border-bottom:.13em solid currentColor; transform:rotate(-45deg); transition:transform .15s; }
+html.rp-js .rp-dp__noeud.is-ouvert > .rp-dp__tete > :is(h2, h3, h4, h5, h6)::before { transform:rotate(45deg); top:.38em; }
+/* le corps : ce qu'on dit du nœud, le renvoi au texte, puis les nœuds du rang suivant, le long d'un rail */
+.rp-dp__corps { position:relative; margin:0 0 .55rem; padding:.05rem 0 .1rem .85rem; }
+.rp-dp__corps::before { content:''; position:absolute; left:.2rem; top:.15rem; bottom:.25rem; width:1px; background:var(--rail); }
+.rp-dp__noeud--r2 > .rp-dp__corps::before { background:color-mix(in srgb, var(--rang2) 78%, transparent); }
+.rp-dp__noeud--r3 > .rp-dp__corps::before { background:color-mix(in srgb, var(--rang3) 78%, transparent); }
+.rp-dp__noeud--r4 > .rp-dp__corps::before { background:color-mix(in srgb, var(--rang4) 78%, transparent); }
+html.rp-js .rp-dp__noeud:not(.is-ouvert) > .rp-dp__corps:not([hidden]) { display:none; }
+.rp-dp__corps.rp-vient { animation:rp-vient .18s ease-out; }
+.md-typeset .rp-dp__texte { padding:.15rem 0 .2rem; text-wrap:pretty; }
+.md-typeset .rp-dp__texte > :first-child { margin-top:.25rem; }
+.md-typeset .rp-dp__texte > p { margin:.6em 0; }
+.md-typeset .rp-dp__noeud--r5 > .rp-dp__corps > .rp-dp__texte, .md-typeset .rp-dp__noeud--r6 > .rp-dp__corps > .rp-dp__texte { font-size:.94em; }
+.md-typeset .rp-dp__texte blockquote { margin:.9em 0; }
+.md-typeset .rp-dp__source { margin:.45rem 0 0; font-family:var(--police-interface); font-size:.7rem; line-height:1.5; color:var(--text-muted); }
+.rp-dp__enfants { margin-top:.25rem; }
+/* le renvoi au texte : une pastille, comme les livraisons d'un volume de revue */
+.md-typeset .rp-dp__lire { display:flex; flex-wrap:wrap; gap:.3rem; margin:.8rem 0 .5rem; }
+.md-typeset a.rp-dp__vers { display:inline-flex; align-items:baseline; gap:.6rem; max-width:100%; font-family:var(--police-titres); font-size:.64rem; font-weight:500; letter-spacing:-.02em; line-height:1.5; padding:.26rem .6rem; border-radius:.45rem; background:var(--bg-sidebar); color:var(--text); text-decoration:none; transition:background-color .15s, color .15s; }
+.rp-dp__pages { font-family:var(--police-interface); font-size:.66rem; font-weight:400; letter-spacing:0; color:var(--text-muted); }
+.md-typeset a.rp-dp__vers:hover, .md-typeset a.rp-dp__vers:focus-visible { background:var(--hover-bg); color:var(--link-hover); }
+.md-typeset a.rp-dp__vers:hover .rp-dp__pages, .md-typeset a.rp-dp__vers:focus-visible .rp-dp__pages { color:inherit; }
+/* les plus petites divisions du texte : une ligne chacune, qui y mène */
+.md-typeset .rp-dp__points ul { list-style:none; margin:.4rem 0 .5rem; padding:0; }
+.md-typeset .rp-dp__points ul > li { margin:0; }
+.md-typeset a.rp-dp__point { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; margin:0 -.5rem; padding:.24rem .5rem; border-radius:.5rem; font-family:var(--police-interface); font-size:.76rem; line-height:1.45; color:var(--menu-doux); text-decoration:none; transition:background-color .15s, color .15s; }
+.md-typeset a.rp-dp__point .rp-dp__pages { flex:0 0 auto; font-family:var(--police-titres); letter-spacing:-.02em; white-space:nowrap; }
+.md-typeset a.rp-dp__point:hover, .md-typeset a.rp-dp__point:focus-visible { background:var(--ligne-survol); color:var(--link-hover); }
+@media screen and (min-width:60em) {
+  /* le premier chevron passe dans la marge : les titres des Essais tombent à l'aplomb du texte de la page */
+  .rp-depliant { margin-left:-.85rem; }
+  .rp-dp__barre { padding-left:1.35rem; }      /* la barre couvre les rails qui passent dessous ; ses boutons restent à l'aplomb du texte */
+}
+@media screen and (max-width:44.99em) {
+  .rp-dp__tete { grid-template-columns:minmax(0, 1fr); }
+  .md-typeset .rp-dp__mesure { grid-column:1; grid-row:auto; display:flex; flex-wrap:wrap; gap:.1rem .7rem; justify-items:start; margin-top:.15rem; padding-left:.85rem; white-space:normal; }
+  .md-typeset .rp-dp__noeud--r2 > .rp-dp__tete > .rp-dp__mesure { margin-top:.25rem; }
+  .rp-dp__corps { padding-left:.6rem; }
+  .rp-dp__corps::before { left:.12rem; }
+  .rp-dp__legende { display:none; }
+  .rp-dp__niveau { padding:.2rem .3rem; }      /* les cinq niveaux tiennent sur un téléphone : les noms longs sont abrégés */
+  .rp-dp__entier { display:none; }
+  .rp-dp__bref { display:inline; }
+  .md-typeset .rp-dp__chemin { flex-basis:100%; }
+}
+
 /* ---- l'accueil ----
    Trois corps et pas un de plus, ceux du reste du site : le grand titre ; les titres, au corps des h2 (les
    cinq rubriques, puis « Explorer le site » et « Le projet ») ; le texte. Deux colonnes : les titres à
@@ -759,5 +870,7 @@ body #dp .dp-pli[data-rang="titre"] > .dp-titre:hover .dp-texte {
   .rp-header__outils, #rp-reglages, .md-path { display:none !important; }
   .collapsible-content.collapsed { display:block; }
   html.rp-js .rp-groupe:not(.is-ouvert) > .rp-groupe__corps { display:block !important; content-visibility:visible !important; }
+  html.rp-js .rp-dp__noeud:not(.is-ouvert) > .rp-dp__corps { display:block !important; content-visibility:visible !important; }
+  .rp-dp__barre { display:none; }
   .rp-sommaire__tout { display:none; }
 }

@@ -1,6 +1,6 @@
 """Renouvier Papers : crochets de construction du site (MkDocs, clé « hooks » de mkdocs.yml).
 
-Ce fichier fait sept choses, toutes au moment où le site est construit. Aucun fichier de
+Ce fichier fait huit choses, toutes au moment où le site est construit. Aucun fichier de
 docs/ n'est modifié.
 
 1. SOMMAIRES. Une page dont l'en-tête YAML contient « sommaire: rubrique » reçoit la liste
@@ -70,6 +70,23 @@ docs/ n'est modifié.
    par page du volume) n'est pas affiché quand ces pages sont les articles eux-mêmes et que la
    table les relie tous : il la répéterait. Quand ce sont des livraisons ou des rubriques, il est
    resserré en une grille. Dans la table, l'intitulé mène au texte comme son numéro de page.
+
+8. LECTURES PAR NIVEAUX (rubrique Recherche). Une page peut contenir un plan que le lecteur déplie
+   niveau par niveau. Elle s'écrit en Markdown ordinaire, dans <div class="rp-depliant" markdown="1"> :
+   des titres de rang 2 à 6 (un Essai, une partie, un chapitre, ses développements), chacun suivi
+   de son résumé. Le crochet range ces titres en arbre et pose la barre « Niveau de lecture », dont
+   les noms viennent de l'attribut data-niveaux de l'enveloppe (« Chapitres=Chap. » : le nom, puis
+   son abrégé pour les téléphones). Conventions, en listes d'attributs :
+     sur un titre          #identifiant (lien direct), data-meta et data-compte (les indications
+                           de droite), data-court (le nom donné dans le rappel du chemin)
+     .rp-dp__sous          un paragraphe placé sous le titre (le titre de l'ouvrage)
+     .rp-dp__objet         la phrase qui reste visible quand le titre est replié
+     .rp-dp__lire          un paragraphe de liens vers le texte ; data-pages sur chaque lien
+     .rp-dp__source        la référence d'une citation en retrait ou d'un tableau
+     .rp-dp__points        (un <div markdown="1">) la liste des plus petites divisions
+   Un titre sans résumé ni sous-titre mène directement au texte (son seul lien). Sans JavaScript,
+   tout est déplié. Le pliage, le rappel du chemin et les liens directs sont dans rp.js, l'apparence
+   dans rp.css. Si le plan n'a pas la forme attendue, la page est laissée à plat.
 
 En cas d'imprévu, chaque fonction laisse la page telle quelle et écrit un avertissement dans
 le journal de construction : le site est construit quand même.
@@ -1202,6 +1219,137 @@ def on_page_context(context, page, config, nav):
 
 
 # =====================================================================================
+#  8. Lectures par niveaux (les « dépliants » de la rubrique Recherche)
+# =====================================================================================
+# Une lecture par niveaux s'écrit en Markdown ordinaire, entre <div class="rp-depliant" markdown="1">
+# et </div> : des titres de rang 2 à 6 (un Essai, une partie, un chapitre, un développement, un point)
+# et, sous chacun, ce qu'on en dit. Chaque titre devient un nœud qui se déplie : son intitulé, puis son
+# résumé, le lien vers le texte et les nœuds de rang suivant. On lit donc l'ensemble d'abord, et le
+# détail de ce qu'on ouvre. La page reste lisible telle quelle sans JavaScript, tout déplié.
+#
+# Conventions d'écriture (toutes facultatives, sauf l'identifiant) :
+#   ## Titre {: #identifiant data-meta="…" data-compte="…" data-court="…" }
+#        data-meta    ce qui situe le nœud, affiché à droite du titre (dates, chapitres, pages)
+#        data-compte  ce qu'il contient (« 4 parties, 54 chapitres »)
+#        data-court   son nom abrégé, pour le rappel du chemin (« ch. VIII »)
+#   Un paragraphe suivi de {: .rp-dp__objet }   la phrase qui reste visible quand le nœud est replié
+#   Un paragraphe suivi de {: .rp-dp__sous }    un sous-titre, visible lui aussi (le titre d'un livre)
+#   Un paragraphe de liens suivi de {: .rp-dp__lire }   les renvois au texte ; data-pages="…" sur un
+#        lien donne ses pages. Un nœud qui n'a que ce renvoi ne se déplie pas : son titre y mène.
+#   Dans une citation, un paragraphe suivi de {: .rp-dp__source }   sa référence
+#   <div class="rp-dp__points" markdown="1"> … </div>   une liste de liens vers les plus petites
+#        divisions du texte
+#   data-niveaux="Œuvre|Essais|Parties|…" sur l'enveloppe   les noms des niveaux de lecture
+_DP_ENVELOPPE = re.compile(r'<div class="rp-depliant"([^>]*)>')
+_DP_DIV = re.compile(r'<(/?)div\b[^>]*>')
+_DP_TITRE = re.compile(r'<h([2-6])\b([^>]*)>(.*?)</h\1>', re.S)
+_DP_ATTRIBUT = re.compile(r'\s(data-(?:meta|compte))="([^"]*)"')
+_DP_OBJET = re.compile(r'<p class="rp-dp__(?:sous|objet)">.*?</p>\s*', re.S)
+_DP_LIRE = re.compile(r'<p class="rp-dp__lire">(.*?)</p>\s*', re.S)
+_DP_LIEN = re.compile(r'<a\b([^>]*)>(.*?)</a>', re.S)
+_DP_PAGES = re.compile(r'\sdata-pages="([^"]*)"')
+_DP_HREF = re.compile(r'\shref="([^"]*)"')
+
+
+def _dp_liens(bloc, classe):
+    """Les liens d'un renvoi au texte : l'intitulé, puis les pages, au second plan."""
+    def lien(m):
+        attributs, corps = m.group(1), m.group(2)
+        pages = _DP_PAGES.search(attributs)
+        attributs = _DP_PAGES.sub('', attributs)
+        suite = f'<span class="rp-dp__pages">{pages.group(1)}</span>' if pages and pages.group(1) else ''
+        return f'<a class="{classe}"{attributs}><span class="rp-dp__vers-nom">{corps}</span>{suite}</a>'
+    return _DP_LIEN.sub(lien, bloc)
+
+
+def _dp_noeud(noeud):
+    rang, attributs, titre, corps, enfants = noeud['rang'], noeud['attributs'], noeud['titre'], noeud['corps'], noeud['enfants']
+    donnees = dict(_DP_ATTRIBUT.findall(attributs))
+    attributs = _DP_ATTRIBUT.sub('', attributs)
+    objet = ''.join(m.group(0).strip() for m in _DP_OBJET.finditer(corps))      # sous-titre, objet : dans la tête
+    corps = _DP_OBJET.sub('', corps)
+    lire = _DP_LIRE.search(corps)
+    reste = (corps[:lire.start()] + corps[lire.end():]) if lire else corps
+    feuille = not enfants and not reste.strip()            # rien à déplier : le titre mène au texte
+    cible = _DP_HREF.search(lire.group(1)) if lire else None
+    classes = f'rp-dp__noeud rp-dp__noeud--r{rang}'
+    mesure = ''.join(f'<span class="rp-dp__{cle[5:]}">{valeur}</span>'
+                     for cle, valeur in (('data-meta', donnees.get('data-meta')), ('data-compte', donnees.get('data-compte'))) if valeur)
+    mesure = f'<p class="rp-dp__mesure">{mesure}</p>' if mesure else ''
+    if feuille:
+        if cible:
+            titre = f'<a class="rp-dp__direct" href="{cible.group(1)}">{titre}</a>'
+        return (f'<section class="{classes} rp-dp__noeud--feuille"><div class="rp-dp__tete">'
+                f'<h{rang}{attributs}>{titre}</h{rang}>{mesure}</div></section>\n')
+    corps = _DP_LIRE.sub(lambda m: f'<p class="rp-dp__lire">{_dp_liens(m.group(1), "rp-dp__vers")}</p>\n', corps)
+    corps = re.sub(r'(?s)(<div class="rp-dp__points">)(.*?)(</div>)',
+                   lambda m: m.group(1) + _dp_liens(m.group(2), 'rp-dp__point') + m.group(3), corps)
+    dedans = f'<div class="rp-dp__texte">\n{corps.strip()}\n</div>\n' if corps.strip() else ''
+    if enfants:
+        dedans += '<div class="rp-dp__enfants">\n' + ''.join(_dp_noeud(e) for e in enfants) + '</div>\n'
+    return (f'<section class="{classes}"><div class="rp-dp__tete"><h{rang}{attributs}>{titre}</h{rang}>'
+            f'{objet}{mesure}</div>\n'
+            f'<div class="rp-dp__corps">\n{dedans}</div></section>\n')
+
+
+def _dp_arbre(dedans):
+    """Le contenu de l'enveloppe, rangé en arbre d'après le rang des titres."""
+    titres = list(_DP_TITRE.finditer(dedans))
+    if not titres:
+        return None, dedans
+    avant = dedans[:titres[0].start()]
+    racines, pile = [], []
+    for i, m in enumerate(titres):
+        fin = titres[i + 1].start() if i + 1 < len(titres) else len(dedans)
+        noeud = {'rang': int(m.group(1)), 'attributs': m.group(2), 'titre': m.group(3),
+                 'corps': dedans[m.end():fin], 'enfants': []}
+        while pile and pile[-1]['rang'] >= noeud['rang']:
+            pile.pop()
+        (pile[-1]['enfants'] if pile else racines).append(noeud)
+        pile.append(noeud)
+    return racines, avant
+
+
+def depliant(contenu):
+    sortie, position = [], 0
+    for m in _DP_ENVELOPPE.finditer(contenu):
+        if m.start() < position:
+            continue
+        profondeur, fin = 1, None
+        for d in _DP_DIV.finditer(contenu, m.end()):
+            profondeur += -1 if d.group(1) else 1
+            if profondeur == 0:
+                fin = d
+                break
+        if fin is None:
+            continue
+        racines, avant = _dp_arbre(contenu[m.end():fin.start()])
+        if racines is None:
+            continue
+        noms = re.search(r'\sdata-niveaux="([^"]*)"', m.group(1))
+        noms = [n.strip() for n in html.unescape(noms.group(1)).split('|')] if noms else []
+        boutons = ''
+        for i, nom in enumerate(noms):
+            # « Chapitres=Chap. » : le nom entier, puis l'abrégé montré sur un téléphone
+            entier, _, bref = (x.strip() for x in nom.partition('='))
+            if bref:
+                boutons += (f'<button type="button" class="rp-dp__niveau" data-niveau="{i}" aria-label="{html.escape(entier)}">'
+                            f'<span class="rp-dp__entier">{html.escape(entier)}</span>'
+                            f'<span class="rp-dp__bref" aria-hidden="true">{html.escape(bref)}</span></button>')
+            else:
+                boutons += f'<button type="button" class="rp-dp__niveau" data-niveau="{i}">{html.escape(entier)}</button>'
+        barre = ('<div class="rp-dp__barre" data-search-exclude>'
+                 + (f'<div class="rp-dp__niveaux" role="group" aria-label="Niveau de lecture">'
+                    f'<span class="rp-dp__legende">Niveau de lecture</span>{boutons}</div>' if boutons else '')
+                 + '<p class="rp-dp__chemin" hidden></p></div>\n')
+        sortie.append(contenu[position:m.end()])
+        sortie.append('\n' + avant.strip() + '\n' + barre + ''.join(_dp_noeud(n) for n in racines))
+        position = fin.start()
+    sortie.append(contenu[position:])
+    return ''.join(sortie)
+
+
+# =====================================================================================
 #  6. Dernières retouches de la page : grand titre, espaces insécables
 # =====================================================================================
 # Ces deux retouches portent sur la page telle qu'elle est affichée ; les fichiers ne changent pas.
@@ -1270,6 +1418,11 @@ def on_page_content(contenu, page, config, files):
             contenu = tables_cliquables(contenu)
     except Exception as e:
         log.warning('Renouvier Papers : table des matières laissée telle quelle dans %s (%s)', page.file.src_path, e)
+    try:
+        if 'class="rp-depliant"' in contenu:
+            contenu = depliant(contenu)
+    except Exception as e:
+        log.warning('Renouvier Papers : lecture par niveaux laissée à plat dans %s (%s)', page.file.src_path, e)
     return contenu
 
 
