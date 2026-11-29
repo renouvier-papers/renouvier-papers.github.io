@@ -365,7 +365,7 @@ Compter, c'est parier qu'un auteur ne sait pas tout ce que fait sa langue. Chaqu
 <div class="dp-note">
 <span class="dp-etiquette">Les intruses q, b et m</span>
 <p>En tête absolue des spécificités de 1875 figurent non des mots, mais des lettres, <em>q</em> (S&nbsp;=&nbsp;118), <em>b</em> (82) et <em>m</em> (77), ainsi que des paires comme <em>eq</em>. Elles appartiennent aux formules de la théorie de la proposition et du syllogisme (Premier Essai, ch. XXXIII à XXXV), et le calcul les détecte à bon droit comme un vocabulaire à part entière, propre à 1875 et à lui seul.</p>
-<p class="dp-renvoi">La page <a href="/recherche/logique-philosophique/systeme-en-formules/">Le système en formules</a> formalise le système avec ses propres symboles.</p>
+<p class="dp-renvoi">La page <a href="/recherche/logique-philosophique/systeme-en-formules/#7-les-quantificateurs">Le système en formules</a> donne ces équations, <em>m</em>&nbsp;=&nbsp;<em>eq</em> et les suivantes, à côté de leur écriture dans la notation logique actuelle.</p>
 </div>
 </div>
 </details>

@@ -469,7 +469,7 @@ Cette page déplie ce dernier livre, qui n'est pas un reniement mais l'aboutisse
 <p>L'harmonie préétablie est ce qui reste sur la table quand on a tout enlevé. Loin de s'être converti sur le tard à Leibniz, Renouvier est arrivé, en démolissant, au seul endroit où celui-ci avait campé.</p>
 </div>
 </div>
-<p class="dp-renvoi">L'enchaînement complet (la force est volonté, rien ne passe, donc des monades, donc une harmonie) est mis en notation, avec le statut logique de chaque pas, sur <a href="/recherche/logique-philosophique/systeme-en-formules/">Le système en formules</a>.</p>
+<p class="dp-renvoi">L'enchaînement complet (la force est volonté, rien ne passe, donc des monades, donc une harmonie) part d'un choix entre deux issues. <a href="/recherche/logique-philosophique/systeme-en-formules/#9-la-liberte-demontree-ou-choisie">Le système en formules</a> montre, sur l'exemple de la liberté, comment Renouvier sépare lui-même ce qu'il déduit de ce qu'il choisit.</p>
 </details>
 
 <details class="dp-pli" data-rang="la correction">

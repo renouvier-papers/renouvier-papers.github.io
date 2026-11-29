@@ -472,7 +472,7 @@ Fermée, la page tient en quatre mots ; chaque terme s'ouvre sur ce qu'il contie
 <div class="dp-note dp-note--cle">
 <span class="dp-etiquette">Une seule inférence, faite deux fois</span>
 <p>Abstraction faite de leur matière, les deux arguments ont la même forme. <strong>Ordre moral universel → ordre divin. Lois universelles → conscience une.</strong> Le pas, de l'universalité à l'unité, est franchi une fois par la morale et une fois par la théorie.</p>
-<p class="dp-renvoi">Ce joint, de l'unité des lois à la conscience une, est le seul trait ondulé du <a href="/recherche/logique-philosophique/systeme-en-formules/">Système en formules</a>, raccord qui tient tout en travaillant.</p>
+<p class="dp-renvoi"><a href="/recherche/logique-philosophique/systeme-en-formules/#7-les-quantificateurs">Le système en formules</a> montre où s'arrêtait la logique avant ce pas, quand le <em>Formulaire</em> concluait à « une ou plusieurs causes premières » et penchait pour la pluralité des consciences.</p>
 <p>Cette manière de démontrer, par deux routes dissemblables menant à un seul point, lui est familière. Son dernier livre repose sur le même dispositif, la logique et la physique y arrivant séparément aux mêmes personnes.</p>
 </div>
 <div class="dp-note">
