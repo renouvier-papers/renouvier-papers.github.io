@@ -863,7 +863,7 @@ for k, i in enumerate(idx[&quot;1892&quot;]):
 
 ## Note de méthode
 
-Cette page suit les règles des dépliants de la sous-section « Œuvres à déplier », [Comment je suis arrivé à cette conclusion](../complications/evolution.md) et [La physique du personnalisme](../complications/physique-tardive.md). Le pli y conserve tout, les voies non prises restent visibles, la profondeur se compte aux filets et le parcours se souvient.
+Cette page suit les règles communes aux dépliants de la sous-section « Linguistique informatique ». Le pli y conserve tout, les voies non prises restent visibles, la profondeur se compte aux filets et le parcours se souvient.
 
 Elle en ajoute une qui lui est propre, selon laquelle **tout ce qui y est décrit s'exécute** ; le programme publié est celui qui produit les nombres des deux pages voisines, et chacun peut le vérifier sur les transcriptions du site.
 

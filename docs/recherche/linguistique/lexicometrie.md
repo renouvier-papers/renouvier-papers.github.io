@@ -496,7 +496,7 @@ Compter, c'est parier qu'un auteur ne sait pas tout ce que fait sa langue. Chaqu
 
 ## Note de méthode
 
-Cette page suit les règles des dépliants de la sous-section « Œuvres à déplier », [Comment je suis arrivé à cette conclusion](../complications/evolution.md) et [La physique du personnalisme](../complications/physique-tardive.md). Le pli y conserve tout, les voies non prises restent visibles, la profondeur se compte aux filets, le parcours se souvient et la typographie dit qui parle (sérif pour Renouvier, linéale pour le commentaire).
+Cette page suit les règles communes aux dépliants de la sous-section « Linguistique informatique ». Le pli y conserve tout, les voies non prises restent visibles, la profondeur se compte aux filets, le parcours se souvient et la typographie dit qui parle (sérif pour Renouvier, linéale pour le commentaire).
 
 Elle en ajoute une qui lui est propre, selon laquelle **ses nombres sont ceux que calcule le programme publié** sur la page [Méthode et reproductibilité](methode.md), appliqué aux transcriptions du site (le décompte des césures recollées excepté, que la page Méthode donne à part) ; chaque citation est donnée avec son tome et sa page.
 
