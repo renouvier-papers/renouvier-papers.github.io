@@ -1,0 +1,4447 @@
+# Échantillon de référence de l'étiqueteur (renouvier-papers.fr, Recherche, Linguistique informatique).
+# Un mot par ligne. Colonnes : passage ; jeu (mise : mise au point des règles ; epreuve : tiré et annoté une fois les règles arrêtées) ;
+# ouvrage ; rang du mot dans l'ouvrage préparé ; lieu ; forme ; étiquette de référence (- : aucune) ; étiquette posée par le programme (- : aucune).
+# Tirage : trois passages par ouvrage (graine 1903) puis deux (graine 1904), de 18 à 55 mots, dans le texte courant, hors citations.
+1	mise	mpm	28649	p. 72	comprendre	VER:infi	VER:infi
+1	mise	mpm	28650	p. 72	c'	PRO	PRO
+1	mise	mpm	28651	p. 72	est	VER:pres	VER:pres
+1	mise	mpm	28652	p. 72	embrasser	VER:infi	VER:infi
+1	mise	mpm	28653	p. 72	de	PRP	PRP
+1	mise	mpm	28654	p. 72	la	DET	DET
+1	mise	mpm	28655	p. 72	pensée	-	-
+1	mise	mpm	28656	p. 72	mais	CON	CON
+1	mise	mpm	28657	p. 72	pour	PRP	PRP
+1	mise	mpm	28658	p. 72	savoir	VER:infi	VER:infi
+1	mise	mpm	28659	p. 72	une	DET	DET
+1	mise	mpm	28660	p. 72	chose	-	-
+1	mise	mpm	28661	p. 72	il	PRO	PRO
+1	mise	mpm	28662	p. 72	suffit	VER:pres	-
+1	mise	mpm	28663	p. 72	de	PRP	PRP
+1	mise	mpm	28664	p. 72	la	PRO	PRO
+1	mise	mpm	28665	p. 72	toucher	VER:infi	VER:infi
+1	mise	mpm	28666	p. 72	de	PRP	PRP
+1	mise	mpm	28667	p. 72	la	DET	DET
+1	mise	mpm	28668	p. 72	pensée	-	-
+2	mise	mpm	132191	p. 320	mais	CON	CON
+2	mise	mpm	132192	p. 320	descartes	-	-
+2	mise	mpm	132193	p. 320	appuyait	VER:impf	VER:impf
+2	mise	mpm	132194	p. 320	sa	DET	DET
+2	mise	mpm	132195	p. 320	physique	-	-
+2	mise	mpm	132196	p. 320	sur	PRP	PRP
+2	mise	mpm	132197	p. 320	l'	DET	DET
+2	mise	mpm	132198	p. 320	analyse	-	-
+2	mise	mpm	132199	p. 320	intime	-	-
+2	mise	mpm	132200	p. 320	des	DET	DET
+2	mise	mpm	132201	p. 320	conceptions	-	-
+2	mise	mpm	132202	p. 320	et	CON	CON
+2	mise	mpm	132203	p. 320	ne	NEG	NEG
+2	mise	mpm	132204	p. 320	cherchait	VER:impf	VER:impf
+2	mise	mpm	132205	p. 320	que	QUE	QUE
+2	mise	mpm	132206	p. 320	là	ADV	ADV
+2	mise	mpm	132207	p. 320	son	DET	DET
+2	mise	mpm	132208	p. 320	principe	-	-
+3	mise	mpm	138411	p. 336	mais	CON	CON
+3	mise	mpm	138412	p. 336	la	DET	DET
+3	mise	mpm	138413	p. 336	métaphysique	-	-
+3	mise	mpm	138414	p. 336	sensualiste	-	-
+3	mise	mpm	138415	p. 336	devait	VER:impf	VER:impf
+3	mise	mpm	138416	p. 336	s'	PRO	PRO
+3	mise	mpm	138417	p. 336	allier	VER:infi	VER:infi
+3	mise	mpm	138418	p. 336	en	PRP	PRP
+3	mise	mpm	138419	p. 336	france	-	-
+3	mise	mpm	138420	p. 336	avec	PRP	PRP
+3	mise	mpm	138421	p. 336	une	DET	DET
+3	mise	mpm	138422	p. 336	naïveté	-	-
+3	mise	mpm	138423	p. 336	dans	PRP	PRP
+3	mise	mpm	138424	p. 336	la	DET	DET
+3	mise	mpm	138425	p. 336	déduction	-	-
+3	mise	mpm	138426	p. 336	avec	PRP	PRP
+3	mise	mpm	138427	p. 336	une	DET	DET
+3	mise	mpm	138428	p. 336	intrépidité	-	-
+3	mise	mpm	138429	p. 336	dans	PRP	PRP
+3	mise	mpm	138430	p. 336	l'	DET	DET
+3	mise	mpm	138431	p. 336	absurde	-	-
+3	mise	mpm	138432	p. 336	qu'	QUE	QUE
+3	mise	mpm	138433	p. 336	elle	PRO	PRO
+3	mise	mpm	138434	p. 336	n'	NEG	NEG
+3	mise	mpm	138435	p. 336	avait	VER:impf	VER:impf
+3	mise	mpm	138436	p. 336	jamais	ADV	ADV
+3	mise	mpm	138437	p. 336	rencontrées	-	-
+3	mise	mpm	138438	p. 336	jusque-là	ADV	ADV
+4	mise	mpa	55525	t. I, p. 138	l'	DET	DET
+4	mise	mpa	55526	t. I, p. 138	obscurité	-	-
+4	mise	mpa	55527	t. I, p. 138	proverbiale	-	-
+4	mise	mpa	55528	t. I, p. 138	de	PRP	PRP
+4	mise	mpa	55529	t. I, p. 138	l'	DET	DET
+4	mise	mpa	55530	t. I, p. 138	ouvrage	-	-
+4	mise	mpa	55531	t. I, p. 138	d'	PRP	PRP
+4	mise	mpa	55532	t. I, p. 138	héraclite	-	-
+4	mise	mpa	55533	t. I, p. 138	obscurité	-	-
+4	mise	mpa	55534	t. I, p. 138	qui	PRO	PRO
+4	mise	mpa	55535	t. I, p. 138	fit	VER:simp	VER:simp
+4	mise	mpa	55536	t. I, p. 138	le	DET	DET
+4	mise	mpa	55537	t. I, p. 138	désespoir	-	-
+4	mise	mpa	55538	t. I, p. 138	des	DET	DET
+4	mise	mpa	55539	t. I, p. 138	grammairiens	-	-
+4	mise	mpa	55540	t. I, p. 138	dans	PRP	PRP
+4	mise	mpa	55541	t. I, p. 138	l'	DET	DET
+4	mise	mpa	55542	t. I, p. 138	antiquité	-	-
+4	mise	mpa	55543	t. I, p. 138	et	CON	CON
+4	mise	mpa	55544	t. I, p. 138	qu'	QUE	QUE
+4	mise	mpa	55545	t. I, p. 138	il	PRO	PRO
+4	mise	mpa	55546	t. I, p. 138	faut	VER:pres	VER:pres
+4	mise	mpa	55547	t. I, p. 138	attribuer	VER:infi	VER:infi
+4	mise	mpa	55548	t. I, p. 138	à	PRP	PRP
+4	mise	mpa	55549	t. I, p. 138	la	DET	DET
+4	mise	mpa	55550	t. I, p. 138	sombre	-	-
+4	mise	mpa	55551	t. I, p. 138	humeur	-	-
+4	mise	mpa	55552	t. I, p. 138	de	PRP	PRP
+4	mise	mpa	55553	t. I, p. 138	l'	DET	DET
+4	mise	mpa	55554	t. I, p. 138	écrivain	-	-
+4	mise	mpa	55555	t. I, p. 138	autant	ADV	ADV
+4	mise	mpa	55556	t. I, p. 138	qu'	QUE	QUE
+4	mise	mpa	55557	t. I, p. 138	à	PRP	PRP
+4	mise	mpa	55558	t. I, p. 138	la	DET	DET
+4	mise	mpa	55559	t. I, p. 138	sublimité	-	-
+4	mise	mpa	55560	t. I, p. 138	du	DET	DET
+4	mise	mpa	55561	t. I, p. 138	sujet	-	-
+4	mise	mpa	55562	t. I, p. 138	et	CON	CON
+4	mise	mpa	55563	t. I, p. 138	à	PRP	PRP
+4	mise	mpa	55564	t. I, p. 138	l'	DET	DET
+4	mise	mpa	55565	t. I, p. 138	imperfection	-	-
+4	mise	mpa	55566	t. I, p. 138	de	PRP	PRP
+4	mise	mpa	55567	t. I, p. 138	la	DET	DET
+4	mise	mpa	55568	t. I, p. 138	méthode	-	-
+4	mise	mpa	55569	t. I, p. 138	et	CON	CON
+4	mise	mpa	55570	t. I, p. 138	de	PRP	PRP
+4	mise	mpa	55571	t. I, p. 138	la	DET	DET
+4	mise	mpa	55572	t. I, p. 138	langue	-	-
+4	mise	mpa	55573	t. I, p. 138	philosophiques	-	-
+4	mise	mpa	55574	t. I, p. 138	n'	NEG	NEG
+4	mise	mpa	55575	t. I, p. 138	en	PRO	PRO
+4	mise	mpa	55576	t. I, p. 138	diminua	VER:simp	VER:simp
+4	mise	mpa	55577	t. I, p. 138	nullement	ADV	ADV
+4	mise	mpa	55578	t. I, p. 138	la	DET	DET
+4	mise	mpa	55579	t. I, p. 138	célébrité	-	-
+5	mise	mpa	102843	t. I, p. 258	il	PRO	PRO
+5	mise	mpa	102844	t. I, p. 258	résulte	VER:pres	VER:pres
+5	mise	mpa	102845	t. I, p. 258	du	DET	DET
+5	mise	mpa	102846	t. I, p. 258	système	-	-
+5	mise	mpa	102847	t. I, p. 258	général	-	-
+5	mise	mpa	102848	t. I, p. 258	des	DET	DET
+5	mise	mpa	102849	t. I, p. 258	tourbillons	-	-
+5	mise	mpa	102850	t. I, p. 258	de	PRP	PRP
+5	mise	mpa	102851	t. I, p. 258	leucippe	-	-
+5	mise	mpa	102852	t. I, p. 258	et	CON	CON
+5	mise	mpa	102853	t. I, p. 258	de	PRP	PRP
+5	mise	mpa	102854	t. I, p. 258	démocrite	-	-
+5	mise	mpa	102855	t. I, p. 258	que	QUE	QUE
+5	mise	mpa	102856	t. I, p. 258	les	DET	DET
+5	mise	mpa	102857	t. I, p. 258	corps	-	-
+5	mise	mpa	102858	t. I, p. 258	les	DET	DET
+5	mise	mpa	102859	t. I, p. 258	plus	ADV	ADV
+5	mise	mpa	102860	t. I, p. 258	éloignés	-	-
+5	mise	mpa	102861	t. I, p. 258	de	PRP	PRP
+5	mise	mpa	102862	t. I, p. 258	la	DET	DET
+5	mise	mpa	102863	t. I, p. 258	terre	-	-
+5	mise	mpa	102864	t. I, p. 258	doivent	VER:pres	VER:pres
+5	mise	mpa	102865	t. I, p. 258	toujours	ADV	ADV
+5	mise	mpa	102866	t. I, p. 258	être	VER:infi	VER:infi
+5	mise	mpa	102867	t. I, p. 258	et	CON	CON
+5	mise	mpa	102868	t. I, p. 258	les	DET	DET
+5	mise	mpa	102869	t. I, p. 258	plus	ADV	ADV
+5	mise	mpa	102870	t. I, p. 258	subtils	-	-
+5	mise	mpa	102871	t. I, p. 258	et	CON	CON
+5	mise	mpa	102872	t. I, p. 258	ceux	PRO	PRO
+5	mise	mpa	102873	t. I, p. 258	qu'	QUE	QUE
+5	mise	mpa	102874	t. I, p. 258	emporte	VER:pres	-
+5	mise	mpa	102875	t. I, p. 258	le	DET	DET
+5	mise	mpa	102876	t. I, p. 258	mouvement	-	-
+5	mise	mpa	102877	t. I, p. 258	le	DET	DET
+5	mise	mpa	102878	t. I, p. 258	plus	ADV	ADV
+5	mise	mpa	102879	t. I, p. 258	rapide	-	-
+6	mise	mpa	279333	t. II, p. 375	avant	PRP	PRP
+6	mise	mpa	279334	t. II, p. 375	hippocrate	-	-
+6	mise	mpa	279335	t. II, p. 375	des	DET	DET
+6	mise	mpa	279336	t. II, p. 375	philosophes	-	-
+6	mise	mpa	279337	t. II, p. 375	l'	PRO	PRO
+6	mise	mpa	279338	t. II, p. 375	avaient	VER:impf	VER:impf
+6	mise	mpa	279339	t. II, p. 375	fondée	-	-
+6	mise	mpa	279340	t. II, p. 375	sur	PRP	PRP
+6	mise	mpa	279341	t. II, p. 375	leurs	DET	DET
+6	mise	mpa	279342	t. II, p. 375	hypothèses	-	-
+6	mise	mpa	279343	t. II, p. 375	après	PRP	PRP
+6	mise	mpa	279344	t. II, p. 375	lui	PRO	PRO
+6	mise	mpa	279345	t. II, p. 375	des	DET	DET
+6	mise	mpa	279346	t. II, p. 375	sectaires	-	-
+6	mise	mpa	279347	t. II, p. 375	la	PRO	PRO
+6	mise	mpa	279348	t. II, p. 375	fondèrent	VER:simp	VER:simp
+6	mise	mpa	279349	t. II, p. 375	sur	PRP	PRP
+6	mise	mpa	279350	t. II, p. 375	leurs	DET	DET
+6	mise	mpa	279351	t. II, p. 375	opinions	-	-
+7	mise	mr	297	p. 4	tout	IND	IND
+7	mise	mr	298	p. 4	à	PRP	PRP
+7	mise	mr	299	p. 4	l'	DET	DET
+7	mise	mr	300	p. 4	heure	-	-
+7	mise	mr	301	p. 4	je	PRO	PRO
+7	mise	mr	302	p. 4	vous	PRO	PRO
+7	mise	mr	303	p. 4	montrerai	VER:futu	VER:futu
+7	mise	mr	304	p. 4	que	QUE	QUE
+7	mise	mr	305	p. 4	dans	PRP	PRP
+7	mise	mr	306	p. 4	le	DET	DET
+7	mise	mr	307	p. 4	temps	-	-
+7	mise	mr	308	p. 4	où	PRO	PRO
+7	mise	mr	309	p. 4	dieu	-	-
+7	mise	mr	310	p. 4	nous	PRO	PRO
+7	mise	mr	311	p. 4	a	VER:pres	VER:pres
+7	mise	mr	312	p. 4	fait	-	-
+7	mise	mr	313	p. 4	naître	VER:infi	VER:infi
+7	mise	mr	314	p. 4	aucun	IND	IND
+7	mise	mr	315	p. 4	homme	-	-
+7	mise	mr	316	p. 4	n'	NEG	NEG
+7	mise	mr	317	p. 4	est	VER:pres	VER:pres
+7	mise	mr	318	p. 4	sans	PRP	PRP
+7	mise	mr	319	p. 4	pouvoir	-	-
+7	mise	mr	320	p. 4	sur	PRP	PRP
+7	mise	mr	321	p. 4	les	DET	DET
+7	mise	mr	322	p. 4	autres	IND	IND
+7	mise	mr	323	p. 4	hommes	-	-
+7	mise	mr	324	p. 4	et	CON	CON
+7	mise	mr	325	p. 4	sur	PRP	PRP
+7	mise	mr	326	p. 4	les	DET	DET
+7	mise	mr	327	p. 4	lois	-	-
+7	mise	mr	328	p. 4	qui	PRO	PRO
+7	mise	mr	329	p. 4	les	PRO	PRO
+7	mise	mr	330	p. 4	régissent	VER:pres	-
+8	mise	mr	4741	p. 19	oui	ADV	ADV
+8	mise	mr	4742	p. 19	c'	PRO	PRO
+8	mise	mr	4743	p. 19	est	VER:pres	VER:pres
+8	mise	mr	4744	p. 19	de	PRP	PRP
+8	mise	mr	4745	p. 19	la	DET	DET
+8	mise	mr	4746	p. 19	propriété	-	-
+8	mise	mr	4747	p. 19	cet	DET	DET
+8	mise	mr	4748	p. 19	autre	IND	IND
+8	mise	mr	4749	p. 19	droit	-	-
+8	mise	mr	4750	p. 19	que	QUE	QUE
+8	mise	mr	4751	p. 19	vous	PRO	PRO
+8	mise	mr	4752	p. 19	nommiez	VER:impf	-
+8	mise	mr	4753	p. 19	tout	IND	IND
+8	mise	mr	4754	p. 19	à	PRP	PRP
+8	mise	mr	4755	p. 19	l'	DET	DET
+8	mise	mr	4756	p. 19	heure	-	-
+8	mise	mr	4757	p. 19	et	CON	CON
+8	mise	mr	4758	p. 19	qui	PRO	PRO
+8	mise	mr	4759	p. 19	n'	NEG	NEG
+8	mise	mr	4760	p. 19	est	VER:pres	VER:pres
+8	mise	mr	4761	p. 19	aussi	ADV	ADV
+8	mise	mr	4762	p. 19	qu'	QUE	QUE
+8	mise	mr	4763	p. 19	une	DET	DET
+8	mise	mr	4764	p. 19	sorte	-	-
+8	mise	mr	4765	p. 19	de	PRP	PRP
+8	mise	mr	4766	p. 19	liberté	-	-
+9	mise	mr	8164	p. 31	on	PRO	PRO
+9	mise	mr	8165	p. 31	a	VER:pres	VER:pres
+9	mise	mr	8166	p. 31	caché	-	-
+9	mise	mr	8167	p. 31	au	DET	DET
+9	mise	mr	8168	p. 31	peuple	-	-
+9	mise	mr	8169	p. 31	ce	PRO	PRO
+9	mise	mr	8170	p. 31	que	QUE	QUE
+9	mise	mr	8171	p. 31	la	DET	DET
+9	mise	mr	8172	p. 31	république	-	-
+9	mise	mr	8173	p. 31	a	VER:pres	VER:pres
+9	mise	mr	8174	p. 31	fait	-	-
+9	mise	mr	8175	p. 31	pour	PRP	PRP
+9	mise	mr	8176	p. 31	le	DET	DET
+9	mise	mr	8177	p. 31	peuple	-	-
+9	mise	mr	8178	p. 31	et	CON	CON
+9	mise	mr	8179	p. 31	on	PRO	PRO
+9	mise	mr	8180	p. 31	a	VER:pres	VER:pres
+9	mise	mr	8181	p. 31	étalé	-	-
+9	mise	mr	8182	p. 31	sous	PRP	PRP
+9	mise	mr	8183	p. 31	ses	DET	DET
+9	mise	mr	8184	p. 31	yeux	-	-
+9	mise	mr	8185	p. 31	pour	PRP	PRP
+9	mise	mr	8186	p. 31	la	PRO	PRO
+9	mise	mr	8187	p. 31	lui	PRO	PRO
+9	mise	mr	8188	p. 31	faire	VER:infi	VER:infi
+9	mise	mr	8189	p. 31	haïr	VER:infi	-
+9	mise	mr	8190	p. 31	les	DET	DET
+9	mise	mr	8191	p. 31	violences	-	-
+9	mise	mr	8192	p. 31	auxquelles	PRO	PRO
+9	mise	mr	8193	p. 31	elle	PRO	PRO
+9	mise	mr	8194	p. 31	fut	VER:simp	VER:simp
+9	mise	mr	8195	p. 31	provoquée	-	-
+9	mise	mr	8196	p. 31	par	PRP	PRP
+9	mise	mr	8197	p. 31	l'	DET	DET
+9	mise	mr	8198	p. 31	audace	-	-
+9	mise	mr	8199	p. 31	des	DET	DET
+9	mise	mr	8200	p. 31	traîtres	-	-
+9	mise	mr	8201	p. 31	et	CON	CON
+9	mise	mr	8202	p. 31	l'	DET	DET
+9	mise	mr	8203	p. 31	universelle	-	-
+9	mise	mr	8204	p. 31	coalition	-	-
+9	mise	mr	8205	p. 31	des	DET	DET
+9	mise	mr	8206	p. 31	nobles	-	-
+9	mise	mr	8207	p. 31	et	CON	CON
+9	mise	mr	8208	p. 31	des	DET	DET
+9	mise	mr	8209	p. 31	rois	-	-
+10	mise	gd	5919	p. 17	en	PRP	PRP
+10	mise	gd	5920	p. 17	effet	-	-
+10	mise	gd	5921	p. 17	dire	VER:infi	VER:infi
+10	mise	gd	5922	p. 17	que	QUE	QUE
+10	mise	gd	5923	p. 17	l'	DET	DET
+10	mise	gd	5924	p. 17	individu	-	-
+10	mise	gd	5925	p. 17	est	VER:pres	VER:pres
+10	mise	gd	5926	p. 17	tout	IND	IND
+10	mise	gd	5927	p. 17	c'	PRO	PRO
+10	mise	gd	5928	p. 17	est	VER:pres	VER:pres
+10	mise	gd	5929	p. 17	nier	VER:infi	VER:infi
+10	mise	gd	5930	p. 17	la	DET	DET
+10	mise	gd	5931	p. 17	sociabilité	-	-
+10	mise	gd	5932	p. 17	et	CON	CON
+10	mise	gd	5933	p. 17	le	DET	DET
+10	mise	gd	5934	p. 17	progrès	-	-
+10	mise	gd	5935	p. 17	c'	PRO	PRO
+10	mise	gd	5936	p. 17	est	VER:pres	VER:pres
+10	mise	gd	5937	p. 17	méconnaître	VER:infi	VER:infi
+10	mise	gd	5938	p. 17	la	DET	DET
+10	mise	gd	5939	p. 17	faculté	-	-
+10	mise	gd	5940	p. 17	que	QUE	QUE
+10	mise	gd	5941	p. 17	possède	VER:pres	-
+10	mise	gd	5942	p. 17	l'	DET	DET
+10	mise	gd	5943	p. 17	espèce	-	-
+10	mise	gd	5944	p. 17	humaine	-	-
+10	mise	gd	5945	p. 17	de	PRP	PRP
+10	mise	gd	5946	p. 17	capitaliser	VER:infi	VER:infi
+10	mise	gd	5947	p. 17	et	CON	CON
+10	mise	gd	5948	p. 17	de	PRP	PRP
+10	mise	gd	5949	p. 17	transmettre	VER:infi	VER:infi
+10	mise	gd	5950	p. 17	en	PRP	PRP
+10	mise	gd	5951	p. 17	les	PRO	PRO
+10	mise	gd	5952	p. 17	multipliant	VER:ppre	VER:ppre
+10	mise	gd	5953	p. 17	ses	DET	DET
+10	mise	gd	5954	p. 17	richesses	-	-
+10	mise	gd	5955	p. 17	matérielles	-	-
+10	mise	gd	5956	p. 17	intellectuelles	-	-
+10	mise	gd	5957	p. 17	et	CON	CON
+10	mise	gd	5958	p. 17	morales	-	-
+11	mise	gd	100765	p. 307	achevons	VER:impe	-
+11	mise	gd	100766	p. 307	d'	PRP	PRP
+11	mise	gd	100767	p. 307	abord	ADV	ADV
+11	mise	gd	100768	p. 307	l'	DET	DET
+11	mise	gd	100769	p. 307	examen	-	-
+11	mise	gd	100770	p. 307	de	PRP	PRP
+11	mise	gd	100771	p. 307	l'	DET	DET
+11	mise	gd	100772	p. 307	assemblée	-	-
+11	mise	gd	100773	p. 307	considérée	-	-
+11	mise	gd	100774	p. 307	dans	PRP	PRP
+11	mise	gd	100775	p. 307	son	DET	DET
+11	mise	gd	100776	p. 307	ensemble	-	-
+11	mise	gd	100777	p. 307	et	CON	CON
+11	mise	gd	100778	p. 307	en	PRP	PRP
+11	mise	gd	100779	p. 307	dehors	ADV	ADV
+11	mise	gd	100780	p. 307	de	PRP	PRP
+11	mise	gd	100781	p. 307	sa	DET	DET
+11	mise	gd	100782	p. 307	division	-	-
+11	mise	gd	100783	p. 307	en	PRP	PRP
+11	mise	gd	100784	p. 307	comités	-	-
+11	mise	gd	100785	p. 307	administratifs	-	-
+12	mise	gd	109861	p. 335	les	DET	DET
+12	mise	gd	109862	p. 335	propositions	-	-
+12	mise	gd	109863	p. 335	qu'	QUE	QUE
+12	mise	gd	109864	p. 335	il	PRO	PRO
+12	mise	gd	109865	p. 335	serait	VER:cond	VER:cond
+12	mise	gd	109866	p. 335	d'	PRP	PRP
+12	mise	gd	109867	p. 335	avis	-	-
+12	mise	gd	109868	p. 335	de	PRP	PRP
+12	mise	gd	109869	p. 335	convertir	VER:infi	VER:infi
+12	mise	gd	109870	p. 335	en	PRP	PRP
+12	mise	gd	109871	p. 335	lois	-	-
+12	mise	gd	109872	p. 335	seraient	VER:cond	VER:cond
+12	mise	gd	109873	p. 335	l'	DET	DET
+12	mise	gd	109874	p. 335	objet	-	-
+12	mise	gd	109875	p. 335	d'	PRP	PRP
+12	mise	gd	109876	p. 335	un	DET	DET
+12	mise	gd	109877	p. 335	rapport	-	-
+12	mise	gd	109878	p. 335	fait	-	-
+12	mise	gd	109879	p. 335	à	PRP	PRP
+12	mise	gd	109880	p. 335	l'	DET	DET
+12	mise	gd	109881	p. 335	assemblée	-	-
+13	mise	e1a	5004	p. 13	nous	PRO	PRO
+13	mise	e1a	5005	p. 13	avons	VER:pres	VER:pres
+13	mise	e1a	5006	p. 13	distingué	-	-
+13	mise	e1a	5007	p. 13	dans	PRP	PRP
+13	mise	e1a	5008	p. 13	la	DET	DET
+13	mise	e1a	5009	p. 13	représentation	-	-
+13	mise	e1a	5010	p. 13	ces	DET	DET
+13	mise	e1a	5011	p. 13	deux	NUM	NUM
+13	mise	e1a	5012	p. 13	éléments	-	-
+13	mise	e1a	5013	p. 13	le	DET	DET
+13	mise	e1a	5014	p. 13	réprésentatif	-	-
+13	mise	e1a	5015	p. 13	le	DET	DET
+13	mise	e1a	5016	p. 13	représenté	-	-
+13	mise	e1a	5017	p. 13	mais	CON	CON
+13	mise	e1a	5018	p. 13	à	PRP	PRP
+13	mise	e1a	5019	p. 13	l'	DET	DET
+13	mise	e1a	5020	p. 13	exposition	-	-
+13	mise	e1a	5021	p. 13	logique	-	-
+13	mise	e1a	5022	p. 13	que	QUE	QUE
+13	mise	e1a	5023	p. 13	j'	PRO	PRO
+13	mise	e1a	5024	p. 13	ai	VER:pres	VER:pres
+13	mise	e1a	5025	p. 13	donnée	-	-
+13	mise	e1a	5026	p. 13	on	PRO	PRO
+13	mise	e1a	5027	p. 13	peut	VER:pres	VER:pres
+13	mise	e1a	5028	p. 13	substituer	VER:infi	VER:infi
+13	mise	e1a	5029	p. 13	celle-ci	PRO	PRO
+13	mise	e1a	5030	p. 13	dont	PRO	PRO
+13	mise	e1a	5031	p. 13	la	DET	DET
+13	mise	e1a	5032	p. 13	portée	-	-
+13	mise	e1a	5033	p. 13	semble	VER:pres	VER:pres
+13	mise	e1a	5034	p. 13	tout	IND	IND
+13	mise	e1a	5035	p. 13	autre	IND	IND
+14	mise	e1a	62182	p. 243	ces	DET	DET
+14	mise	e1a	62183	p. 243	rapports	-	-
+14	mise	e1a	62184	p. 243	se	PRO	PRO
+14	mise	e1a	62185	p. 243	posent	VER:pres	-
+14	mise	e1a	62186	p. 243	pour	PRP	PRP
+14	mise	e1a	62187	p. 243	emprunter	VER:infi	VER:infi
+14	mise	e1a	62188	p. 243	le	DET	DET
+14	mise	e1a	62189	p. 243	langage	-	-
+14	mise	e1a	62190	p. 243	reçu	-	-
+14	mise	e1a	62191	p. 243	des	DET	DET
+14	mise	e1a	62192	p. 243	joueurs	-	-
+14	mise	e1a	62193	p. 243	entre	PRP	PRP
+14	mise	e1a	62194	p. 243	le	DET	DET
+14	mise	e1a	62195	p. 243	nombre	-	-
+14	mise	e1a	62196	p. 243	des	DET	DET
+14	mise	e1a	62197	p. 243	chances	-	-
+14	mise	e1a	62198	p. 243	favorables	-	-
+14	mise	e1a	62199	p. 243	à	PRP	PRP
+14	mise	e1a	62200	p. 243	chaque	IND	IND
+14	mise	e1a	62201	p. 243	événement	-	-
+14	mise	e1a	62202	p. 243	et	CON	CON
+14	mise	e1a	62203	p. 243	le	DET	DET
+14	mise	e1a	62204	p. 243	nombre	-	-
+14	mise	e1a	62205	p. 243	total	-	-
+14	mise	e1a	62206	p. 243	des	DET	DET
+14	mise	e1a	62207	p. 243	chances	-	-
+14	mise	e1a	62208	p. 243	supposées	-	-
+14	mise	e1a	62209	p. 243	pareilles	-	-
+14	mise	e1a	62210	p. 243	et	CON	CON
+14	mise	e1a	62211	p. 243	exactement	ADV	ADV
+14	mise	e1a	62212	p. 243	énumérées	-	-
+15	mise	e1a	125154	p. 502	la	DET	DET
+15	mise	e1a	125155	p. 502	détermination	-	-
+15	mise	e1a	125156	p. 502	des	DET	DET
+15	mise	e1a	125157	p. 502	limites	-	-
+15	mise	e1a	125158	p. 502	des	DET	DET
+15	mise	e1a	125159	p. 502	fonctions	-	-
+15	mise	e1a	125160	p. 502	est	VER:pres	VER:pres
+15	mise	e1a	125161	p. 502	la	DET	DET
+15	mise	e1a	125162	p. 502	différentiation	-	-
+15	mise	e1a	125163	p. 502	qui	PRO	PRO
+15	mise	e1a	125164	p. 502	se	PRO	PRO
+15	mise	e1a	125165	p. 502	continue	VER:pres	-
+15	mise	e1a	125166	p. 502	d'	PRP	PRP
+15	mise	e1a	125167	p. 502	ordre	-	-
+15	mise	e1a	125168	p. 502	en	PRP	PRP
+15	mise	e1a	125169	p. 502	ordre	-	-
+15	mise	e1a	125170	p. 502	et	CON	CON
+15	mise	e1a	125171	p. 502	indéfiniment	ADV	ADV
+15	mise	e1a	125172	p. 502	à	PRP	PRP
+15	mise	e1a	125173	p. 502	moins	ADV	ADV
+15	mise	e1a	125174	p. 502	que	QUE	QUE
+15	mise	e1a	125175	p. 502	l'	DET	DET
+15	mise	e1a	125176	p. 502	un	PRO	PRO
+15	mise	e1a	125177	p. 502	des	DET	DET
+15	mise	e1a	125178	p. 502	coefficients	-	-
+15	mise	e1a	125179	p. 502	différentiels	-	-
+15	mise	e1a	125180	p. 502	d'	PRP	PRP
+15	mise	e1a	125181	p. 502	une	DET	DET
+15	mise	e1a	125182	p. 502	fonction	-	-
+15	mise	e1a	125183	p. 502	donnée	-	-
+15	mise	e1a	125184	p. 502	ne	NEG	NEG
+15	mise	e1a	125185	p. 502	se	PRO	PRO
+15	mise	e1a	125186	p. 502	réduise	VER:subp	-
+15	mise	e1a	125187	p. 502	enfin	ADV	ADV
+15	mise	e1a	125188	p. 502	à	PRP	PRP
+15	mise	e1a	125189	p. 502	une	DET	DET
+15	mise	e1a	125190	p. 502	constante	-	-
+16	mise	e2a	44870	p. 149	la	DET	DET
+16	mise	e2a	44871	p. 149	suite	-	-
+16	mise	e2a	44872	p. 149	de	PRP	PRP
+16	mise	e2a	44873	p. 149	ces	DET	DET
+16	mise	e2a	44874	p. 149	études	-	-
+16	mise	e2a	44875	p. 149	en	PRP	PRP
+16	mise	e2a	44876	p. 149	nous	PRO	PRO
+16	mise	e2a	44877	p. 149	conduisant	VER:ppre	VER:ppre
+16	mise	e2a	44878	p. 149	à	PRP	PRP
+16	mise	e2a	44879	p. 149	définir	VER:infi	VER:infi
+16	mise	e2a	44880	p. 149	la	DET	DET
+16	mise	e2a	44881	p. 149	nature	-	-
+16	mise	e2a	44882	p. 149	et	CON	CON
+16	mise	e2a	44883	p. 149	la	DET	DET
+16	mise	e2a	44884	p. 149	portée	-	-
+16	mise	e2a	44885	p. 149	des	DET	DET
+16	mise	e2a	44886	p. 149	faits	-	-
+16	mise	e2a	44887	p. 149	de	PRP	PRP
+16	mise	e2a	44888	p. 149	passion	-	-
+16	mise	e2a	44889	p. 149	et	CON	CON
+16	mise	e2a	44890	p. 149	de	PRP	PRP
+16	mise	e2a	44891	p. 149	force	-	-
+16	mise	e2a	44892	p. 149	dans	PRP	PRP
+16	mise	e2a	44893	p. 149	l'	DET	DET
+16	mise	e2a	44894	p. 149	homme	-	-
+16	mise	e2a	44895	p. 149	montrera	VER:futu	VER:futu
+16	mise	e2a	44896	p. 149	en	PRP	PRP
+16	mise	e2a	44897	p. 149	quel	DET	DET
+16	mise	e2a	44898	p. 149	sens	-	-
+16	mise	e2a	44899	p. 149	et	CON	CON
+16	mise	e2a	44900	p. 149	jusqu'	PRP	PRP
+16	mise	e2a	44901	p. 149	à	PRP	PRP
+16	mise	e2a	44902	p. 149	quel	DET	DET
+16	mise	e2a	44903	p. 149	point	-	-
+16	mise	e2a	44904	p. 149	le	DET	DET
+16	mise	e2a	44905	p. 149	principe	-	-
+16	mise	e2a	44906	p. 149	affectif	-	-
+16	mise	e2a	44907	p. 149	et	CON	CON
+16	mise	e2a	44908	p. 149	le	DET	DET
+16	mise	e2a	44909	p. 149	principe	-	-
+16	mise	e2a	44910	p. 149	volitif	-	-
+16	mise	e2a	44911	p. 149	doivent	VER:pres	VER:pres
+16	mise	e2a	44912	p. 149	être	VER:infi	VER:infi
+16	mise	e2a	44913	p. 149	distingués	-	-
+16	mise	e2a	44914	p. 149	l'	DET	DET
+16	mise	e2a	44915	p. 149	un	PRO	PRO
+16	mise	e2a	44916	p. 149	de	PRP	PRP
+16	mise	e2a	44917	p. 149	l'	DET	DET
+16	mise	e2a	44918	p. 149	autre	IND	IND
+16	mise	e2a	44919	p. 149	et	CON	CON
+16	mise	e2a	44920	p. 149	de	PRP	PRP
+16	mise	e2a	44921	p. 149	l'	DET	DET
+16	mise	e2a	44922	p. 149	intelligence	-	-
+17	mise	e2a	47507	p. 159	les	DET	DET
+17	mise	e2a	47508	p. 159	affections	-	-
+17	mise	e2a	47509	p. 159	qui	PRO	PRO
+17	mise	e2a	47510	p. 159	tiennent	VER:pres	VER:pres
+17	mise	e2a	47511	p. 159	de	PRP	PRP
+17	mise	e2a	47512	p. 159	la	DET	DET
+17	mise	e2a	47513	p. 159	tendance	-	-
+17	mise	e2a	47514	p. 159	pouvaient	VER:impf	VER:impf
+17	mise	e2a	47515	p. 159	encore	ADV	ADV
+17	mise	e2a	47516	p. 159	être	VER:infi	VER:infi
+17	mise	e2a	47517	p. 159	rapprochées	-	-
+17	mise	e2a	47518	p. 159	spécieusement	ADV	ADV
+17	mise	e2a	47519	p. 159	des	DET	DET
+17	mise	e2a	47520	p. 159	volitions	-	-
+17	mise	e2a	47521	p. 159	qui	PRO	PRO
+17	mise	e2a	47522	p. 159	ont	VER:pres	VER:pres
+17	mise	e2a	47523	p. 159	comme	CON	CON
+17	mise	e2a	47524	p. 159	elles	PRO	PRO
+17	mise	e2a	47525	p. 159	un	DET	DET
+17	mise	e2a	47526	p. 159	but	-	-
+17	mise	e2a	47527	p. 159	à	PRP	PRP
+17	mise	e2a	47528	p. 159	atteindre	VER:infi	VER:infi
+17	mise	e2a	47529	p. 159	souvent	ADV	ADV
+17	mise	e2a	47530	p. 159	le	DET	DET
+17	mise	e2a	47531	p. 159	même	IND	IND
+17	mise	e2a	47532	p. 159	mais	CON	CON
+17	mise	e2a	47533	p. 159	celles	PRO	PRO
+17	mise	e2a	47534	p. 159	qui	PRO	PRO
+17	mise	e2a	47535	p. 159	tiennent	VER:pres	VER:pres
+17	mise	e2a	47536	p. 159	de	PRP	PRP
+17	mise	e2a	47537	p. 159	la	DET	DET
+17	mise	e2a	47538	p. 159	complaisance	-	-
+17	mise	e2a	47539	p. 159	dans	PRP	PRP
+17	mise	e2a	47540	p. 159	un	DET	DET
+17	mise	e2a	47541	p. 159	état	-	-
+17	mise	e2a	47542	p. 159	donné	-	-
+17	mise	e2a	47543	p. 159	s'	PRO	PRO
+17	mise	e2a	47544	p. 159	éloignent	VER:pres	-
+17	mise	e2a	47545	p. 159	tout	IND	IND
+17	mise	e2a	47546	p. 159	à	PRP	PRP
+17	mise	e2a	47547	p. 159	fait	-	-
+17	mise	e2a	47548	p. 159	de	PRP	PRP
+17	mise	e2a	47549	p. 159	l'	DET	DET
+17	mise	e2a	47550	p. 159	effort	-	-
+17	mise	e2a	47551	p. 159	et	CON	CON
+17	mise	e2a	47552	p. 159	ne	NEG	NEG
+17	mise	e2a	47553	p. 159	marquent	VER:pres	-
+17	mise	e2a	47554	p. 159	point	NEG	NEG
+17	mise	e2a	47555	p. 159	de	PRP	PRP
+17	mise	e2a	47556	p. 159	causalité	-	-
+18	mise	e2a	93667	p. 332	en	PRP	PRP
+18	mise	e2a	93668	p. 332	tant	ADV	ADV
+18	mise	e2a	93669	p. 332	que	QUE	QUE
+18	mise	e2a	93670	p. 332	l'	DET	DET
+18	mise	e2a	93671	p. 332	agent	-	-
+18	mise	e2a	93672	p. 332	concevrait	VER:cond	VER:cond
+18	mise	e2a	93673	p. 332	actuellement	ADV	ADV
+18	mise	e2a	93674	p. 332	un	DET	DET
+18	mise	e2a	93675	p. 332	doute	-	-
+18	mise	e2a	93676	p. 332	à	PRP	PRP
+18	mise	e2a	93677	p. 332	cet	DET	DET
+18	mise	e2a	93678	p. 332	égard	-	-
+18	mise	e2a	93679	p. 332	l'	DET	DET
+18	mise	e2a	93680	p. 332	acte	-	-
+18	mise	e2a	93681	p. 332	est	VER:pres	VER:pres
+18	mise	e2a	93682	p. 332	suspendu	-	-
+18	mise	e2a	93683	p. 332	comme	CON	CON
+18	mise	e2a	93684	p. 332	le	DET	DET
+18	mise	e2a	93685	p. 332	jugement	-	-
+19	mise	e3a	7141	p. XXXVI	les	DET	DET
+19	mise	e3a	7142	p. XXXVI	autres	IND	IND
+19	mise	e3a	7143	p. XXXVI	et	CON	CON
+19	mise	e3a	7144	p. XXXVI	notamment	ADV	ADV
+19	mise	e3a	7145	p. XXXVI	la	DET	DET
+19	mise	e3a	7146	p. XXXVI	critique	-	-
+19	mise	e3a	7147	p. XXXVI	historique	-	-
+19	mise	e3a	7148	p. XXXVI	et	CON	CON
+19	mise	e3a	7149	p. XXXVI	morale	-	-
+19	mise	e3a	7150	p. XXXVI	ont	VER:pres	VER:pres
+19	mise	e3a	7151	p. XXXVI	précisément	ADV	ADV
+19	mise	e3a	7152	p. XXXVI	à	PRP	PRP
+19	mise	e3a	7153	p. XXXVI	traiter	VER:infi	VER:infi
+19	mise	e3a	7154	p. XXXVI	la	DET	DET
+19	mise	e3a	7155	p. XXXVI	question	-	-
+19	mise	e3a	7156	p. XXXVI	de	PRP	PRP
+19	mise	e3a	7157	p. XXXVI	la	DET	DET
+19	mise	e3a	7158	p. XXXVI	liberté	-	-
+19	mise	e3a	7159	p. XXXVI	qui	PRO	PRO
+19	mise	e3a	7160	p. XXXVI	est	VER:pres	VER:pres
+19	mise	e3a	7161	p. XXXVI	celle	PRO	PRO
+19	mise	e3a	7162	p. XXXVI	de	PRP	PRP
+19	mise	e3a	7163	p. XXXVI	l'	DET	DET
+19	mise	e3a	7164	p. XXXVI	étendue	-	-
+19	mise	e3a	7165	p. XXXVI	des	DET	DET
+19	mise	e3a	7166	p. XXXVI	lois	-	-
+19	mise	e3a	7167	p. XXXVI	nécessaires	-	-
+20	mise	e3a	51472	p. 130	il	PRO	PRO
+20	mise	e3a	51473	p. 130	éloigna	VER:simp	VER:simp
+20	mise	e3a	51474	p. 130	l'	DET	DET
+20	mise	e3a	51475	p. 130	idée	-	-
+20	mise	e3a	51476	p. 130	que	QUE	QUE
+20	mise	e3a	51477	p. 130	ce	PRO	PRO
+20	mise	e3a	51478	p. 130	pût	VER:subi	VER:subi
+20	mise	e3a	51479	p. 130	être	VER:infi	VER:infi
+20	mise	e3a	51480	p. 130	le	DET	DET
+20	mise	e3a	51481	p. 130	corps	-	-
+20	mise	e3a	51482	p. 130	même	IND	IND
+20	mise	e3a	51483	p. 130	de	PRP	PRP
+20	mise	e3a	51484	p. 130	l'	DET	DET
+20	mise	e3a	51485	p. 130	animal	-	-
+20	mise	e3a	51486	p. 130	qui	PRO	PRO
+20	mise	e3a	51487	p. 130	se	PRO	PRO
+20	mise	e3a	51488	p. 130	réduisît	VER:subi	VER:subi
+20	mise	e3a	51489	p. 130	pour	PRP	PRP
+20	mise	e3a	51490	p. 130	se	PRO	PRO
+20	mise	e3a	51491	p. 130	conserver	VER:infi	VER:infi
+20	mise	e3a	51492	p. 130	dans	PRP	PRP
+20	mise	e3a	51493	p. 130	l'	DET	DET
+20	mise	e3a	51494	p. 130	enveloppement	-	-
+20	mise	e3a	51495	p. 130	de	PRP	PRP
+20	mise	e3a	51496	p. 130	la	DET	DET
+20	mise	e3a	51497	p. 130	mort	-	-
+21	mise	e3a	68873	p. 192	encore	ADV	ADV
+21	mise	e3a	68874	p. 192	même	IND	IND
+21	mise	e3a	68875	p. 192	est	VER:pres	VER:pres
+21	mise	e3a	68876	p. 192	il	PRO	PRO
+21	mise	e3a	68877	p. 192	juste	-	-
+21	mise	e3a	68878	p. 192	d'	PRP	PRP
+21	mise	e3a	68879	p. 192	observer	VER:infi	VER:infi
+21	mise	e3a	68880	p. 192	que	QUE	QUE
+21	mise	e3a	68881	p. 192	la	DET	DET
+21	mise	e3a	68882	p. 192	notion	-	-
+21	mise	e3a	68883	p. 192	et	CON	CON
+21	mise	e3a	68884	p. 192	la	DET	DET
+21	mise	e3a	68885	p. 192	pratique	-	-
+21	mise	e3a	68886	p. 192	de	PRP	PRP
+21	mise	e3a	68887	p. 192	la	DET	DET
+21	mise	e3a	68888	p. 192	piété	-	-
+21	mise	e3a	68889	p. 192	ont	VER:pres	VER:pres
+21	mise	e3a	68890	p. 192	été	VER:pper	VER:pper
+21	mise	e3a	68891	p. 192	à	PRP	PRP
+21	mise	e3a	68892	p. 192	peu	ADV	ADV
+21	mise	e3a	68893	p. 192	près	ADV	ADV
+21	mise	e3a	68894	p. 192	les	DET	DET
+21	mise	e3a	68895	p. 192	mêmes	IND	IND
+21	mise	e3a	68896	p. 192	partout	ADV	ADV
+21	mise	e3a	68897	p. 192	dans	PRP	PRP
+21	mise	e3a	68898	p. 192	les	DET	DET
+21	mise	e3a	68899	p. 192	religions	-	-
+21	mise	e3a	68900	p. 192	épurées	-	-
+21	mise	e3a	68901	p. 192	et	CON	CON
+21	mise	e3a	68902	p. 192	chez	PRP	PRP
+21	mise	e3a	68903	p. 192	les	DET	DET
+21	mise	e3a	68904	p. 192	cœurs	-	-
+21	mise	e3a	68905	p. 192	purs	-	-
+22	mise	e4a	51967	p. 190	on	PRO	PRO
+22	mise	e4a	51968	p. 190	ne	NEG	NEG
+22	mise	e4a	51969	p. 190	doit	VER:pres	VER:pres
+22	mise	e4a	51970	p. 190	pas	NEG	NEG
+22	mise	e4a	51971	p. 190	légitimement	ADV	ADV
+22	mise	e4a	51972	p. 190	se	PRO	PRO
+22	mise	e4a	51973	p. 190	demander	VER:infi	VER:infi
+22	mise	e4a	51974	p. 190	s'	CON	CON
+22	mise	e4a	51975	p. 190	il	PRO	PRO
+22	mise	e4a	51976	p. 190	a	VER:pres	VER:pres
+22	mise	e4a	51977	p. 190	pu	-	-
+22	mise	e4a	51978	p. 190	se	PRO	PRO
+22	mise	e4a	51979	p. 190	faire	VER:infi	VER:infi
+22	mise	e4a	51980	p. 190	des	DET	DET
+22	mise	e4a	51981	p. 190	miracles	-	-
+22	mise	e4a	51982	p. 190	il	PRO	PRO
+22	mise	e4a	51983	p. 190	suffit	VER:pres	-
+22	mise	e4a	51984	p. 190	de	PRP	PRP
+22	mise	e4a	51985	p. 190	savoir	VER:infi	VER:infi
+22	mise	e4a	51986	p. 190	si	CON	CON
+22	mise	e4a	51987	p. 190	raisonnablement	ADV	ADV
+22	mise	e4a	51988	p. 190	et	CON	CON
+22	mise	e4a	51989	p. 190	tout	IND	IND
+22	mise	e4a	51990	p. 190	bien	ADV	ADV
+22	mise	e4a	51991	p. 190	considéré	-	-
+22	mise	e4a	51992	p. 190	on	PRO	PRO
+22	mise	e4a	51993	p. 190	doit	VER:pres	VER:pres
+22	mise	e4a	51994	p. 190	croire	VER:infi	VER:infi
+22	mise	e4a	51995	p. 190	qu'	QUE	QUE
+22	mise	e4a	51996	p. 190	il	PRO	PRO
+22	mise	e4a	51997	p. 190	s'	PRO	PRO
+22	mise	e4a	51998	p. 190	en	PRO	PRO
+22	mise	e4a	51999	p. 190	est	VER:pres	VER:pres
+22	mise	e4a	52000	p. 190	fait	-	-
+23	mise	e4a	94128	p. 346	l'	DET	DET
+23	mise	e4a	94129	p. 346	acte	-	-
+23	mise	e4a	94130	p. 346	religieux	-	-
+23	mise	e4a	94131	p. 346	de	PRP	PRP
+23	mise	e4a	94132	p. 346	l'	DET	DET
+23	mise	e4a	94133	p. 346	immolation	-	-
+23	mise	e4a	94134	p. 346	d'	PRP	PRP
+23	mise	e4a	94135	p. 346	un	DET	DET
+23	mise	e4a	94136	p. 346	être	-	-
+23	mise	e4a	94137	p. 346	vivant	-	-
+23	mise	e4a	94138	p. 346	paraît	VER:pres	VER:pres
+23	mise	e4a	94139	p. 346	n'	NEG	NEG
+23	mise	e4a	94140	p. 346	avoir	VER:infi	VER:infi
+23	mise	e4a	94141	p. 346	été	VER:pper	VER:pper
+23	mise	e4a	94142	p. 346	ni	CON	CON
+23	mise	e4a	94143	p. 346	fondamental	-	-
+23	mise	e4a	94144	p. 346	ni	CON	CON
+23	mise	e4a	94145	p. 346	continuel	-	-
+23	mise	e4a	94146	p. 346	chez	PRP	PRP
+23	mise	e4a	94147	p. 346	les	DET	DET
+23	mise	e4a	94148	p. 346	égyptiens	-	-
+23	mise	e4a	94149	p. 346	comme	CON	CON
+23	mise	e4a	94150	p. 346	il	PRO	PRO
+23	mise	e4a	94151	p. 346	le	PRO	PRO
+23	mise	e4a	94152	p. 346	fut	VER:simp	VER:simp
+23	mise	e4a	94153	p. 346	chez	PRP	PRP
+23	mise	e4a	94154	p. 346	tant	ADV	ADV
+23	mise	e4a	94155	p. 346	d'	PRP	PRP
+23	mise	e4a	94156	p. 346	autres	IND	IND
+23	mise	e4a	94157	p. 346	nations	-	-
+24	mise	e4a	143741	p. 536	le	DET	DET
+24	mise	e4a	143742	p. 536	hédèn	-	-
+24	mise	e4a	143743	p. 537	hébreu	-	-
+24	mise	e4a	143744	p. 537	est	VER:pres	VER:pres
+24	mise	e4a	143745	p. 537	une	DET	DET
+24	mise	e4a	143746	p. 537	traduction	-	-
+24	mise	e4a	143747	p. 537	antique	-	-
+24	mise	e4a	143748	p. 537	du	DET	DET
+24	mise	e4a	143749	p. 537	pardès	-	-
+24	mise	e4a	143750	p. 537	iranien	-	-
+24	mise	e4a	143751	p. 537	lequel	PRO	PRO
+24	mise	e4a	143752	p. 537	devait	VER:impf	VER:impf
+24	mise	e4a	143753	p. 537	paraître	VER:infi	VER:infi
+24	mise	e4a	143754	p. 537	sous	PRP	PRP
+24	mise	e4a	143755	p. 537	sa	DET	DET
+24	mise	e4a	143756	p. 537	forme	-	-
+24	mise	e4a	143757	p. 537	propre	-	-
+24	mise	e4a	143758	p. 537	dans	PRP	PRP
+24	mise	e4a	143759	p. 537	des	DET	DET
+24	mise	e4a	143760	p. 537	parties	-	-
+24	mise	e4a	143761	p. 537	postérieures	-	-
+24	mise	e4a	143762	p. 537	de	PRP	PRP
+24	mise	e4a	143763	p. 537	la	DET	DET
+24	mise	e4a	143764	p. 537	bible	-	-
+24	mise	e4a	143765	p. 537	passer	VER:infi	VER:infi
+24	mise	e4a	143766	p. 537	également	ADV	ADV
+24	mise	e4a	143767	p. 537	dans	PRP	PRP
+24	mise	e4a	143768	p. 537	le	DET	DET
+24	mise	e4a	143769	p. 537	grec	-	-
+24	mise	e4a	143770	p. 537	et	CON	CON
+24	mise	e4a	143771	p. 537	de	PRP	PRP
+24	mise	e4a	143772	p. 537	là	ADV	ADV
+24	mise	e4a	143773	p. 537	descendre	VER:infi	VER:infi
+24	mise	e4a	143774	p. 537	jusqu'	PRP	PRP
+24	mise	e4a	143775	p. 537	à	PRP	PRP
+24	mise	e4a	143776	p. 537	notre	DET	DET
+24	mise	e4a	143777	p. 537	mot	-	-
+24	mise	e4a	143778	p. 537	paradis	-	-
+24	mise	e4a	143779	p. 537	le	DET	DET
+24	mise	e4a	143780	p. 537	cosmos	-	-
+24	mise	e4a	143781	p. 537	de	PRP	PRP
+24	mise	e4a	143782	p. 537	humboldt	-	-
+25	mise	sm	123486	t. I, p. 518	c'	PRO	PRO
+25	mise	sm	123487	t. I, p. 518	est	VER:pres	VER:pres
+25	mise	sm	123488	t. I, p. 518	ainsi	ADV	ADV
+25	mise	sm	123489	t. I, p. 518	que	QUE	QUE
+25	mise	sm	123490	t. I, p. 518	saint	-	-
+25	mise	sm	123491	t. I, p. 518	thomas	-	-
+25	mise	sm	123492	t. I, p. 518	dans	PRP	PRP
+25	mise	sm	123493	t. I, p. 518	ses	DET	DET
+25	mise	sm	123494	t. I, p. 518	théories	-	-
+25	mise	sm	123495	t. I, p. 518	a	VER:pres	VER:pres
+25	mise	sm	123496	t. I, p. 518	rivé	-	-
+25	mise	sm	123497	t. I, p. 518	au	DET	DET
+25	mise	sm	123498	t. I, p. 518	nom	-	-
+25	mise	sm	123499	t. I, p. 518	du	DET	DET
+25	mise	sm	123500	t. I, p. 518	péché	-	-
+25	mise	sm	123501	t. I, p. 518	les	DET	DET
+25	mise	sm	123502	t. I, p. 518	chaînes	-	-
+25	mise	sm	123503	t. I, p. 518	du	DET	DET
+25	mise	sm	123504	t. I, p. 518	serf	-	-
+25	mise	sm	123505	t. I, p. 518	et	CON	CON
+25	mise	sm	123506	t. I, p. 518	de	PRP	PRP
+25	mise	sm	123507	t. I, p. 518	l'	DET	DET
+25	mise	sm	123508	t. I, p. 518	esclave	-	-
+26	mise	sm	196254	t. II, p. 213	si	CON	CON
+26	mise	sm	196255	t. II, p. 213	la	DET	DET
+26	mise	sm	196256	t. II, p. 213	monarchie	-	-
+26	mise	sm	196257	t. II, p. 213	est	VER:pres	VER:pres
+26	mise	sm	196258	t. II, p. 213	régulière	-	-
+26	mise	sm	196259	t. II, p. 213	héréditaire	-	-
+26	mise	sm	196260	t. II, p. 213	par	PRP	PRP
+26	mise	sm	196261	t. II, p. 213	exemple	-	-
+26	mise	sm	196262	t. II, p. 213	le	DET	DET
+26	mise	sm	196263	t. II, p. 213	même	IND	IND
+26	mise	sm	196264	t. II, p. 213	principe	-	-
+26	mise	sm	196265	t. II, p. 213	qui	PRO	PRO
+26	mise	sm	196266	t. II, p. 213	la	PRO	PRO
+26	mise	sm	196267	t. II, p. 213	fait	VER:pres	-
+26	mise	sm	196268	t. II, p. 213	être	VER:infi	VER:infi
+26	mise	sm	196269	t. II, p. 213	l'	PRO	DET
+26	mise	sm	196270	t. II, p. 213	accompagne	VER:pres	-
+26	mise	sm	196271	t. II, p. 213	d'	PRP	PRP
+26	mise	sm	196272	t. II, p. 213	une	DET	DET
+26	mise	sm	196273	t. II, p. 213	aristocratie	-	-
+27	mise	sm	257578	t. II, p. 466	les	DET	DET
+27	mise	sm	257579	t. II, p. 466	passions	-	-
+27	mise	sm	257580	t. II, p. 466	radicales	-	-
+27	mise	sm	257581	t. II, p. 466	de	PRP	PRP
+27	mise	sm	257582	t. II, p. 466	la	DET	DET
+27	mise	sm	257583	t. II, p. 466	guerre	-	-
+27	mise	sm	257584	t. II, p. 466	ne	NEG	NEG
+27	mise	sm	257585	t. II, p. 466	sauraient	VER:cond	VER:cond
+27	mise	sm	257586	t. II, p. 466	s'	PRO	PRO
+27	mise	sm	257587	t. II, p. 466	éteindre	VER:infi	VER:infi
+27	mise	sm	257588	t. II, p. 466	dans	PRP	PRP
+27	mise	sm	257589	t. II, p. 466	une	DET	DET
+27	mise	sm	257590	t. II, p. 466	sphère	-	-
+27	mise	sm	257591	t. II, p. 466	et	CON	CON
+27	mise	sm	257592	t. II, p. 466	continuer	VER:infi	VER:infi
+27	mise	sm	257593	t. II, p. 466	de	PRP	PRP
+27	mise	sm	257594	t. II, p. 466	brûler	VER:infi	VER:infi
+27	mise	sm	257595	t. II, p. 466	dans	PRP	PRP
+27	mise	sm	257596	t. II, p. 466	une	DET	DET
+27	mise	sm	257597	t. II, p. 466	autre	IND	IND
+28	mise	e1b	17779	t. I, p. 69	l'	DET	DET
+28	mise	e1b	17780	t. I, p. 69	état	-	-
+28	mise	e1b	17781	t. I, p. 69	où	PRO	PRO
+28	mise	e1b	17782	t. I, p. 69	nous	PRO	PRO
+28	mise	e1b	17783	t. I, p. 69	est	VER:pres	VER:pres
+28	mise	e1b	17784	t. I, p. 69	parvenu	-	-
+28	mise	e1b	17785	t. I, p. 69	le	DET	DET
+28	mise	e1b	17786	t. I, p. 69	texte	-	-
+28	mise	e1b	17787	t. I, p. 69	d'	PRP	PRP
+28	mise	e1b	17788	t. I, p. 69	aristote	-	-
+28	mise	e1b	17789	t. I, p. 69	est	VER:pres	VER:pres
+28	mise	e1b	17790	t. I, p. 69	tel	IND	IND
+28	mise	e1b	17791	t. I, p. 69	que	QUE	QUE
+28	mise	e1b	17792	t. I, p. 69	la	DET	DET
+28	mise	e1b	17793	t. I, p. 69	hardiesse	-	-
+28	mise	e1b	17794	t. I, p. 69	n'	NEG	NEG
+28	mise	e1b	17795	t. I, p. 69	est	VER:pres	VER:pres
+28	mise	e1b	17796	t. I, p. 69	pas	NEG	NEG
+28	mise	e1b	17797	t. I, p. 69	très	ADV	ADV
+28	mise	e1b	17798	t. I, p. 69	grande	-	-
+28	mise	e1b	17799	t. I, p. 69	de	PRP	PRP
+28	mise	e1b	17800	t. I, p. 69	retrancher	VER:infi	VER:infi
+28	mise	e1b	17801	t. I, p. 69	deux	NUM	NUM
+28	mise	e1b	17802	t. I, p. 69	mots	-	-
+28	mise	e1b	17803	t. I, p. 69	grecs	-	-
+28	mise	e1b	17804	t. I, p. 69	sans	PRP	PRP
+28	mise	e1b	17805	t. I, p. 69	se	PRO	PRO
+28	mise	e1b	17806	t. I, p. 69	permettre	VER:infi	VER:infi
+28	mise	e1b	17807	t. I, p. 69	la	DET	DET
+28	mise	e1b	17808	t. I, p. 69	moindre	-	-
+28	mise	e1b	17809	t. I, p. 69	altération	-	-
+28	mise	e1b	17810	t. I, p. 69	d'	PRP	PRP
+28	mise	e1b	17811	t. I, p. 69	ailleurs	ADV	ADV
+28	mise	e1b	17812	t. I, p. 69	quand	CON	CON
+28	mise	e1b	17813	t. I, p. 69	leur	DET	DET
+28	mise	e1b	17814	t. I, p. 69	présence	-	-
+28	mise	e1b	17815	t. I, p. 69	a	VER:pres	VER:pres
+28	mise	e1b	17816	t. I, p. 69	embarrassé	-	-
+28	mise	e1b	17817	t. I, p. 69	tous	IND	IND
+28	mise	e1b	17818	t. I, p. 69	les	DET	DET
+28	mise	e1b	17819	t. I, p. 69	commentateurs	-	-
+28	mise	e1b	17820	t. I, p. 69	comme	CON	CON
+28	mise	e1b	17821	t. I, p. 69	c'	PRO	PRO
+28	mise	e1b	17822	t. I, p. 69	est	VER:pres	VER:pres
+28	mise	e1b	17823	t. I, p. 69	le	DET	DET
+28	mise	e1b	17824	t. I, p. 69	cas	-	-
+28	mise	e1b	17825	t. I, p. 69	et	CON	CON
+28	mise	e1b	17826	t. I, p. 69	quand	CON	CON
+28	mise	e1b	17827	t. I, p. 69	leur	DET	DET
+28	mise	e1b	17828	t. I, p. 69	retranchement	-	-
+28	mise	e1b	17829	t. I, p. 69	suffit	VER:pres	-
+28	mise	e1b	17830	t. I, p. 69	pour	PRP	PRP
+28	mise	e1b	17831	t. I, p. 69	tout	IND	IND
+28	mise	e1b	17832	t. I, p. 69	éclaircir	VER:infi	VER:infi
+29	mise	e1b	26265	t. I, p. 110	parlons	VER:pres	-
+29	mise	e1b	26266	t. I, p. 110	nous	PRO	PRO
+29	mise	e1b	26267	t. I, p. 110	des	DET	DET
+29	mise	e1b	26268	t. I, p. 110	qualités	-	-
+29	mise	e1b	26269	t. I, p. 110	ou	CON	CON
+29	mise	e1b	26270	t. I, p. 110	en	PRP	PRP
+29	mise	e1b	26271	t. I, p. 110	un	DET	DET
+29	mise	e1b	26272	t. I, p. 110	mot	-	-
+29	mise	e1b	26273	t. I, p. 110	de	PRP	PRP
+29	mise	e1b	26274	t. I, p. 110	tout	IND	IND
+29	mise	e1b	26275	t. I, p. 110	ce	PRO	PRO
+29	mise	e1b	26276	t. I, p. 110	qui	PRO	PRO
+29	mise	e1b	26277	t. I, p. 110	permet	VER:pres	VER:pres
+29	mise	e1b	26278	t. I, p. 110	qu'	QUE	QUE
+29	mise	e1b	26279	t. I, p. 110	on	PRO	PRO
+29	mise	e1b	26280	t. I, p. 110	le	PRO	PRO
+29	mise	e1b	26281	t. I, p. 110	range	VER:subp	-
+29	mise	e1b	26282	t. I, p. 110	sous	PRP	PRP
+29	mise	e1b	26283	t. I, p. 110	cette	DET	DET
+29	mise	e1b	26284	t. I, p. 110	rubrique	-	-
+30	mise	e1b	221682	t. II, p. 485	je	PRO	PRO
+30	mise	e1b	221683	t. II, p. 485	n'	NEG	NEG
+30	mise	e1b	221684	t. II, p. 485	ignore	VER:pres	-
+30	mise	e1b	221685	t. II, p. 485	pas	NEG	NEG
+30	mise	e1b	221686	t. II, p. 485	qu'	QUE	QUE
+30	mise	e1b	221687	t. II, p. 485	on	PRO	PRO
+30	mise	e1b	221688	t. II, p. 485	prétend	VER:pres	-
+30	mise	e1b	221689	t. II, p. 485	poser	VER:infi	VER:infi
+30	mise	e1b	221690	t. II, p. 485	des	DET	DET
+30	mise	e1b	221691	t. II, p. 485	choses	-	-
+30	mise	e1b	221692	t. II, p. 485	à	PRP	PRP
+30	mise	e1b	221693	t. II, p. 485	part	-	-
+30	mise	e1b	221694	t. II, p. 485	toute	IND	IND
+30	mise	e1b	221695	t. II, p. 485	conscience	-	-
+30	mise	e1b	221696	t. II, p. 485	mais	CON	CON
+30	mise	e1b	221697	t. II, p. 485	j'	PRO	PRO
+30	mise	e1b	221698	t. II, p. 485	ignore	VER:pres	-
+30	mise	e1b	221699	t. II, p. 485	comment	ADV	ADV
+30	mise	e1b	221700	t. II, p. 485	il	PRO	PRO
+30	mise	e1b	221701	t. II, p. 485	peut	VER:pres	VER:pres
+30	mise	e1b	221702	t. II, p. 485	en	PRO	PRO
+30	mise	e1b	221703	t. II, p. 485	être	VER:infi	VER:infi
+30	mise	e1b	221704	t. II, p. 485	représenté	-	-
+30	mise	e1b	221705	t. II, p. 485	de	PRP	PRP
+30	mise	e1b	221706	t. II, p. 485	telles	IND	IND
+30	mise	e1b	221707	t. II, p. 485	et	CON	CON
+30	mise	e1b	221708	t. II, p. 485	comment	ADV	ADV
+30	mise	e1b	221709	t. II, p. 485	dès	PRP	PRP
+30	mise	e1b	221710	t. II, p. 485	lors	ADV	ADV
+30	mise	e1b	221711	t. II, p. 485	on	PRO	PRO
+30	mise	e1b	221712	t. II, p. 485	peut	VER:pres	VER:pres
+30	mise	e1b	221713	t. II, p. 485	en	PRO	PRO
+30	mise	e1b	221714	t. II, p. 485	parler	VER:infi	VER:infi
+31	mise	e2b	111281	t. II, p. 84	il	PRO	PRO
+31	mise	e2b	111282	t. II, p. 84	est	VER:pres	VER:pres
+31	mise	e2b	111283	t. II, p. 84	donc	CON	CON
+31	mise	e2b	111284	t. II, p. 84	permis	-	-
+31	mise	e2b	111285	t. II, p. 84	de	PRP	PRP
+31	mise	e2b	111286	t. II, p. 84	penser	VER:infi	VER:infi
+31	mise	e2b	111287	t. II, p. 84	que	QUE	QUE
+31	mise	e2b	111288	t. II, p. 84	les	DET	DET
+31	mise	e2b	111289	t. II, p. 84	phénomènes	-	-
+31	mise	e2b	111290	t. II, p. 84	ne	NEG	NEG
+31	mise	e2b	111291	t. II, p. 84	sont	VER:pres	VER:pres
+31	mise	e2b	111292	t. II, p. 84	pas	NEG	NEG
+31	mise	e2b	111293	t. II, p. 84	tous	IND	IND
+31	mise	e2b	111294	t. II, p. 84	assujétis	-	-
+31	mise	e2b	111295	t. II, p. 84	à	PRP	PRP
+31	mise	e2b	111296	t. II, p. 84	une	DET	DET
+31	mise	e2b	111297	t. II, p. 84	loi	-	-
+31	mise	e2b	111298	t. II, p. 84	unique	-	-
+31	mise	e2b	111299	t. II, p. 84	ou	CON	CON
+31	mise	e2b	111300	t. II, p. 84	ce	PRO	PRO
+31	mise	e2b	111301	t. II, p. 84	qui	PRO	PRO
+31	mise	e2b	111302	t. II, p. 84	revient	VER:pres	-
+31	mise	e2b	111303	t. II, p. 84	au	DET	DET
+31	mise	e2b	111304	t. II, p. 84	même	IND	IND
+31	mise	e2b	111305	t. II, p. 84	que	QUE	QUE
+31	mise	e2b	111306	t. II, p. 84	leurs	DET	DET
+31	mise	e2b	111307	t. II, p. 84	lois	-	-
+31	mise	e2b	111308	t. II, p. 84	les	DET	DET
+31	mise	e2b	111309	t. II, p. 84	plus	ADV	ADV
+31	mise	e2b	111310	t. II, p. 84	générales	-	-
+31	mise	e2b	111311	t. II, p. 84	sont	VER:pres	VER:pres
+31	mise	e2b	111312	t. II, p. 84	modifiées	-	-
+31	mise	e2b	111313	t. II, p. 84	dans	PRP	PRP
+31	mise	e2b	111314	t. II, p. 84	leur	DET	DET
+31	mise	e2b	111315	t. II, p. 84	cours	-	-
+31	mise	e2b	111316	t. II, p. 84	par	PRP	PRP
+31	mise	e2b	111317	t. II, p. 84	l'	DET	DET
+31	mise	e2b	111318	t. II, p. 84	intervention	-	-
+31	mise	e2b	111319	t. II, p. 84	des	DET	DET
+31	mise	e2b	111320	t. II, p. 84	faits	-	-
+31	mise	e2b	111321	t. II, p. 84	émanés	-	-
+31	mise	e2b	111322	t. II, p. 84	de	PRP	PRP
+31	mise	e2b	111323	t. II, p. 84	la	DET	DET
+31	mise	e2b	111324	t. II, p. 85	liberté	-	-
+32	mise	e2b	198338	t. III, p. 20	l'	DET	DET
+32	mise	e2b	198339	t. III, p. 20	histoire	-	-
+32	mise	e2b	198340	t. III, p. 20	naturelle	-	-
+32	mise	e2b	198341	t. III, p. 20	parfaitement	ADV	ADV
+32	mise	e2b	198342	t. III, p. 20	nommée	-	-
+32	mise	e2b	198343	t. III, p. 20	se	PRO	PRO
+32	mise	e2b	198344	t. III, p. 20	propose	VER:pres	-
+32	mise	e2b	198345	t. III, p. 20	de	PRP	PRP
+32	mise	e2b	198346	t. III, p. 20	dresser	VER:infi	VER:infi
+32	mise	e2b	198347	t. III, p. 20	le	DET	DET
+32	mise	e2b	198348	t. III, p. 20	tableau	-	-
+32	mise	e2b	198349	t. III, p. 20	des	DET	DET
+32	mise	e2b	198350	t. III, p. 20	êtres	-	-
+32	mise	e2b	198351	t. III, p. 20	de	PRP	PRP
+32	mise	e2b	198352	t. III, p. 20	leur	DET	DET
+32	mise	e2b	198353	t. III, p. 20	distribution	-	-
+32	mise	e2b	198354	t. III, p. 20	dans	PRP	PRP
+32	mise	e2b	198355	t. III, p. 20	l'	DET	DET
+32	mise	e2b	198356	t. III, p. 20	espace	-	-
+32	mise	e2b	198357	t. III, p. 20	et	CON	CON
+32	mise	e2b	198358	t. III, p. 20	autant	ADV	ADV
+32	mise	e2b	198359	t. III, p. 20	que	QUE	QUE
+32	mise	e2b	198360	t. III, p. 20	possible	-	-
+32	mise	e2b	198361	t. III, p. 20	dans	PRP	PRP
+32	mise	e2b	198362	t. III, p. 20	le	DET	DET
+32	mise	e2b	198363	t. III, p. 20	temps	-	-
+32	mise	e2b	198364	t. III, p. 20	et	CON	CON
+32	mise	e2b	198365	t. III, p. 20	de	PRP	PRP
+32	mise	e2b	198366	t. III, p. 20	leurs	DET	DET
+32	mise	e2b	198367	t. III, p. 20	parties	-	-
+32	mise	e2b	198368	t. III, p. 20	organes	-	-
+32	mise	e2b	198369	t. III, p. 20	ou	CON	CON
+32	mise	e2b	198370	t. III, p. 20	fonctions	-	-
+32	mise	e2b	198371	t. III, p. 20	susceptibles	-	-
+32	mise	e2b	198372	t. III, p. 20	de	PRP	PRP
+32	mise	e2b	198373	t. III, p. 20	tomber	VER:infi	VER:infi
+32	mise	e2b	198374	t. III, p. 20	sous	PRP	PRP
+32	mise	e2b	198375	t. III, p. 20	l'	DET	DET
+32	mise	e2b	198376	t. III, p. 20	observation	-	-
+32	mise	e2b	198377	t. III, p. 20	pure	-	-
+33	mise	e2b	216236	t. III, p. 101	toutefois	ADV	ADV
+33	mise	e2b	216237	t. III, p. 101	quelques	IND	IND
+33	mise	e2b	216238	t. III, p. 101	hommes	-	-
+33	mise	e2b	216239	t. III, p. 101	ont	VER:pres	VER:pres
+33	mise	e2b	216240	t. III, p. 101	la	DET	DET
+33	mise	e2b	216241	t. III, p. 101	force	-	-
+33	mise	e2b	216242	t. III, p. 101	de	PRP	PRP
+33	mise	e2b	216243	t. III, p. 101	soumettre	VER:infi	VER:infi
+33	mise	e2b	216244	t. III, p. 101	leurs	DET	DET
+33	mise	e2b	216245	t. III, p. 101	appréciations	-	-
+33	mise	e2b	216246	t. III, p. 101	quoique	CON	CON
+33	mise	e2b	216247	t. III, p. 101	morales	-	-
+33	mise	e2b	216248	t. III, p. 101	à	PRP	PRP
+33	mise	e2b	216249	t. III, p. 101	des	DET	DET
+33	mise	e2b	216250	t. III, p. 101	règles	-	-
+33	mise	e2b	216251	t. III, p. 101	solides	-	-
+33	mise	e2b	216252	t. III, p. 101	suggérées	-	-
+33	mise	e2b	216253	t. III, p. 101	par	PRP	PRP
+33	mise	e2b	216254	t. III, p. 101	l'	DET	DET
+33	mise	e2b	216255	t. III, p. 101	expérience	-	-
+33	mise	e2b	216256	t. III, p. 101	et	CON	CON
+33	mise	e2b	216257	t. III, p. 101	le	DET	DET
+33	mise	e2b	216258	t. III, p. 101	bon	-	-
+33	mise	e2b	216259	t. III, p. 101	sens	-	-
+33	mise	e2b	216260	t. III, p. 101	et	CON	CON
+33	mise	e2b	216261	t. III, p. 101	de	PRP	PRP
+33	mise	e2b	216262	t. III, p. 101	soustraire	VER:infi	VER:infi
+33	mise	e2b	216263	t. III, p. 102	l'	DET	DET
+33	mise	e2b	216264	t. III, p. 102	esprit	-	-
+33	mise	e2b	216265	t. III, p. 102	de	PRP	PRP
+33	mise	e2b	216266	t. III, p. 102	recherche	-	-
+33	mise	e2b	216267	t. III, p. 102	et	CON	CON
+33	mise	e2b	216268	t. III, p. 102	d'	PRP	PRP
+33	mise	e2b	216269	t. III, p. 102	examen	-	-
+33	mise	e2b	216270	t. III, p. 102	à	PRP	PRP
+33	mise	e2b	216271	t. III, p. 102	l'	DET	DET
+33	mise	e2b	216272	t. III, p. 102	empire	-	-
+33	mise	e2b	216273	t. III, p. 102	de	PRP	PRP
+33	mise	e2b	216274	t. III, p. 102	l'	DET	DET
+33	mise	e2b	216275	t. III, p. 102	hypothèse	-	-
+33	mise	e2b	216276	t. III, p. 102	ou	CON	CON
+33	mise	e2b	216277	t. III, p. 102	du	DET	DET
+33	mise	e2b	216278	t. III, p. 102	préjugé	-	-
+34	mise	uch	37537	p. 104	mais	CON	CON
+34	mise	uch	37538	p. 104	la	DET	DET
+34	mise	uch	37539	p. 104	pensée	-	-
+34	mise	uch	37540	p. 104	de	PRP	PRP
+34	mise	uch	37541	p. 104	pertinax	-	-
+34	mise	uch	37542	p. 104	et	CON	CON
+34	mise	uch	37543	p. 104	des	DET	DET
+34	mise	uch	37544	p. 104	autres	IND	IND
+34	mise	uch	37545	p. 104	généraux	-	-
+34	mise	uch	37546	p. 104	empoisonnait	VER:impf	VER:impf
+34	mise	uch	37547	p. 104	ses	DET	DET
+34	mise	uch	37548	p. 104	joies	-	-
+34	mise	uch	37549	p. 104	et	CON	CON
+34	mise	uch	37550	p. 104	à	PRP	PRP
+34	mise	uch	37551	p. 104	rome	-	-
+34	mise	uch	37552	p. 104	même	IND	IND
+34	mise	uch	37553	p. 104	la	DET	DET
+34	mise	uch	37554	p. 104	violence	-	-
+34	mise	uch	37555	p. 104	de	PRP	PRP
+34	mise	uch	37556	p. 104	la	DET	DET
+34	mise	uch	37557	p. 104	réaction	-	-
+34	mise	uch	37558	p. 104	devait	VER:impf	VER:impf
+34	mise	uch	37559	p. 104	en	PRO	PRO
+34	mise	uch	37560	p. 104	abréger	VER:infi	VER:infi
+34	mise	uch	37561	p. 104	la	DET	DET
+34	mise	uch	37562	p. 104	durée	-	-
+35	mise	uch	77867	p. 224	initiés	-	-
+35	mise	uch	77868	p. 224	aux	DET	DET
+35	mise	uch	77869	p. 224	mystères	-	-
+35	mise	uch	77870	p. 224	d'	PRP	PRP
+35	mise	uch	77871	p. 224	éleusis	-	-
+35	mise	uch	77872	p. 224	ils	PRO	PRO
+35	mise	uch	77873	p. 224	réunirent	VER:simp	VER:simp
+35	mise	uch	77874	p. 224	dans	PRP	PRP
+35	mise	uch	77875	p. 224	la	DET	DET
+35	mise	uch	77876	p. 224	ville	-	-
+35	mise	uch	77877	p. 224	d'	PRP	PRP
+35	mise	uch	77878	p. 224	athènes	-	-
+35	mise	uch	77879	p. 224	au	DET	DET
+35	mise	uch	77880	p. 224	siége	-	-
+35	mise	uch	77881	p. 224	même	IND	IND
+35	mise	uch	77882	p. 224	des	DET	DET
+35	mise	uch	77883	p. 224	éleusinies	-	-
+35	mise	uch	77884	p. 224	des	DET	DET
+35	mise	uch	77885	p. 224	adhérents	-	-
+35	mise	uch	77886	p. 224	du	DET	DET
+35	mise	uch	77887	p. 224	rite	-	-
+35	mise	uch	77888	p. 224	grec	-	-
+35	mise	uch	77889	p. 224	répandu	-	-
+35	mise	uch	77890	p. 224	dans	PRP	PRP
+35	mise	uch	77891	p. 224	le	DET	DET
+35	mise	uch	77892	p. 224	monde	-	-
+35	mise	uch	77893	p. 224	entier	-	-
+35	mise	uch	77894	p. 224	avec	PRP	PRP
+35	mise	uch	77895	p. 224	des	DET	DET
+35	mise	uch	77896	p. 224	suivants	-	-
+35	mise	uch	77897	p. 224	du	DET	DET
+35	mise	uch	77898	p. 224	rite	-	-
+35	mise	uch	77899	p. 225	romain	-	-
+35	mise	uch	77900	p. 225	qui	PRO	PRO
+35	mise	uch	77901	p. 225	s'	PRO	PRO
+35	mise	uch	77902	p. 225	était	VER:impf	VER:impf
+35	mise	uch	77903	p. 225	fondé	-	-
+35	mise	uch	77904	p. 225	depuis	PRP	PRP
+35	mise	uch	77905	p. 225	longtemps	ADV	ADV
+35	mise	uch	77906	p. 225	et	CON	CON
+35	mise	uch	77907	p. 225	qui	PRO	PRO
+35	mise	uch	77908	p. 225	prenait	VER:impf	VER:impf
+35	mise	uch	77909	p. 225	depuis	PRP	PRP
+35	mise	uch	77910	p. 225	quelques	IND	IND
+35	mise	uch	77911	p. 225	années	-	-
+35	mise	uch	77912	p. 225	un	DET	DET
+35	mise	uch	77913	p. 225	développement	-	-
+35	mise	uch	77914	p. 225	considérable	-	-
+35	mise	uch	77915	p. 225	non	ADV	ADV
+35	mise	uch	77916	p. 225	sans	PRP	PRP
+35	mise	uch	77917	p. 225	devenir	VER:infi	VER:infi
+35	mise	uch	77918	p. 225	infidèle	-	-
+35	mise	uch	77919	p. 225	à	PRP	PRP
+35	mise	uch	77920	p. 225	son	DET	DET
+35	mise	uch	77921	p. 225	origine	-	-
+36	mise	uch	114694	p. 327	enfin	ADV	ADV
+36	mise	uch	114695	p. 327	après	PRP	PRP
+36	mise	uch	114696	p. 327	que	QUE	QUE
+36	mise	uch	114697	p. 327	les	DET	DET
+36	mise	uch	114698	p. 327	prétentions	-	-
+36	mise	uch	114699	p. 327	des	DET	DET
+36	mise	uch	114700	p. 327	papes	-	-
+36	mise	uch	114701	p. 327	au	DET	DET
+36	mise	uch	114702	p. 327	gouvernement	-	-
+36	mise	uch	114703	p. 327	de	PRP	PRP
+36	mise	uch	114704	p. 327	la	DET	DET
+36	mise	uch	114705	p. 327	terre	-	-
+36	mise	uch	114706	p. 327	se	PRO	PRO
+36	mise	uch	114707	p. 327	furent	VER:simp	VER:simp
+36	mise	uch	114708	p. 327	montrées	-	-
+36	mise	uch	114709	p. 327	entièrement	ADV	ADV
+36	mise	uch	114710	p. 327	à	PRP	PRP
+36	mise	uch	114711	p. 327	découvert	-	-
+36	mise	uch	114712	p. 327	le	DET	DET
+36	mise	uch	114713	p. 327	prêtre	-	-
+36	mise	uch	114714	p. 327	arnauld	-	-
+36	mise	uch	114715	p. 327	de	PRP	PRP
+36	mise	uch	114716	p. 327	bresce	-	-
+36	mise	uch	114717	p. 327	essaya	VER:simp	VER:simp
+36	mise	uch	114718	p. 327	d'	PRP	PRP
+36	mise	uch	114719	p. 327	un	DET	DET
+36	mise	uch	114720	p. 327	retour	-	-
+36	mise	uch	114721	p. 327	à	PRP	PRP
+36	mise	uch	114722	p. 327	la	DET	DET
+36	mise	uch	114723	p. 327	vraie	-	-
+36	mise	uch	114724	p. 327	antiquité	-	-
+36	mise	uch	114725	p. 327	ecclésiastique	-	-
+36	mise	uch	114726	p. 327	et	CON	CON
+36	mise	uch	114727	p. 327	pure	-	-
+36	mise	uch	114728	p. 327	doctrine	-	-
+36	mise	uch	114729	p. 327	en	PRP	PRP
+36	mise	uch	114730	p. 327	soutenant	VER:ppre	VER:ppre
+36	mise	uch	114731	p. 328	que	QUE	QUE
+36	mise	uch	114732	p. 328	le	DET	DET
+36	mise	uch	114733	p. 328	clergé	-	-
+36	mise	uch	114734	p. 328	ne	NEG	NEG
+36	mise	uch	114735	p. 328	doit	VER:pres	VER:pres
+36	mise	uch	114736	p. 328	point	NEG	NEG
+36	mise	uch	114737	p. 328	amasser	VER:infi	VER:infi
+36	mise	uch	114738	p. 328	des	DET	DET
+36	mise	uch	114739	p. 328	biens	-	-
+36	mise	uch	114740	p. 328	et	CON	CON
+36	mise	uch	114741	p. 328	que	QUE	QUE
+36	mise	uch	114742	p. 328	la	DET	DET
+36	mise	uch	114743	p. 328	religion	-	-
+36	mise	uch	114744	p. 328	est	VER:pres	VER:pres
+36	mise	uch	114745	p. 328	étrangère	-	-
+36	mise	uch	114746	p. 328	au	DET	DET
+36	mise	uch	114747	p. 328	régime	-	-
+36	mise	uch	114748	p. 328	civil	-	-
+37	mise	hum	42458	p. 86	et	CON	CON
+37	mise	hum	42459	p. 86	telle	IND	IND
+37	mise	hum	42460	p. 86	est	VER:pres	VER:pres
+37	mise	hum	42461	p. 86	sans	PRP	PRP
+37	mise	hum	42462	p. 86	doute	-	-
+37	mise	hum	42463	p. 86	la	DET	DET
+37	mise	hum	42464	p. 86	raison	-	-
+37	mise	hum	42465	p. 86	pour	PRP	PRP
+37	mise	hum	42466	p. 86	laquelle	PRO	PRO
+37	mise	hum	42467	p. 86	nous	PRO	PRO
+37	mise	hum	42468	p. 86	mettons	VER:pres	-
+37	mise	hum	42469	p. 86	l'	DET	DET
+37	mise	hum	42470	p. 86	idée	-	-
+37	mise	hum	42471	p. 86	d'	PRP	PRP
+37	mise	hum	42472	p. 86	une	DET	DET
+37	mise	hum	42473	p. 86	distance	-	-
+37	mise	hum	42474	p. 86	qui	PRO	PRO
+37	mise	hum	42475	p. 86	n'	NEG	NEG
+37	mise	hum	42476	p. 86	est	VER:pres	VER:pres
+37	mise	hum	42477	p. 86	considérée	-	-
+37	mise	hum	42478	p. 86	ni	CON	CON
+37	mise	hum	42479	p. 86	comme	CON	CON
+37	mise	hum	42480	p. 86	visible	-	-
+37	mise	hum	42481	p. 86	ni	CON	CON
+37	mise	hum	42482	p. 86	comme	CON	CON
+37	mise	hum	42483	p. 86	tangible	-	-
+37	mise	hum	42484	p. 86	à	PRP	PRP
+37	mise	hum	42485	p. 86	la	DET	DET
+37	mise	hum	42486	p. 86	place	-	-
+37	mise	hum	42487	p. 86	de	PRP	PRP
+37	mise	hum	42488	p. 86	l'	DET	DET
+37	mise	hum	42489	p. 86	étendue	-	-
+37	mise	hum	42490	p. 86	qui	PRO	PRO
+37	mise	hum	42491	p. 86	n'	NEG	NEG
+37	mise	hum	42492	p. 86	est	VER:pres	VER:pres
+37	mise	hum	42493	p. 86	rien	PRO	PRO
+37	mise	hum	42494	p. 86	qu'	QUE	QUE
+37	mise	hum	42495	p. 86	un	DET	DET
+37	mise	hum	42496	p. 86	ensemble	-	-
+37	mise	hum	42497	p. 86	de	PRP	PRP
+37	mise	hum	42498	p. 86	points	-	-
+37	mise	hum	42499	p. 86	visibles	-	-
+37	mise	hum	42500	p. 86	ou	CON	CON
+37	mise	hum	42501	p. 86	tangibles	-	-
+37	mise	hum	42502	p. 86	disposés	-	-
+37	mise	hum	42503	p. 86	en	PRP	PRP
+37	mise	hum	42504	p. 86	un	DET	DET
+37	mise	hum	42505	p. 86	certain	IND	IND
+37	mise	hum	42506	p. 86	ordre	-	-
+38	mise	hum	174857	p. 532	je	PRO	PRO
+38	mise	hum	174858	p. 532	ne	NEG	NEG
+38	mise	hum	174859	p. 532	douterais	VER:cond	VER:cond
+38	mise	hum	174860	p. 532	ni	CON	CON
+38	mise	hum	174861	p. 532	de	PRP	PRP
+38	mise	hum	174862	p. 532	la	DET	DET
+38	mise	hum	174863	p. 532	prétendue	-	-
+38	mise	hum	174864	p. 532	mort	-	-
+38	mise	hum	174865	p. 532	de	PRP	PRP
+38	mise	hum	174866	p. 532	cette	DET	DET
+38	mise	hum	174867	p. 532	reine	-	-
+38	mise	hum	174868	p. 532	ni	CON	CON
+38	mise	hum	174869	p. 532	des	DET	DET
+38	mise	hum	174870	p. 532	circonstances	-	-
+38	mise	hum	174871	p. 532	publiques	-	-
+38	mise	hum	174872	p. 532	qui	PRO	PRO
+38	mise	hum	174873	p. 532	l'	PRO	PRO
+38	mise	hum	174874	p. 532	auraient	VER:cond	VER:cond
+38	mise	hum	174875	p. 532	suivie	-	-
+38	mise	hum	174876	p. 532	je	PRO	PRO
+38	mise	hum	174877	p. 532	me	PRO	PRO
+38	mise	hum	174878	p. 532	contenterais	VER:cond	VER:cond
+38	mise	hum	174879	p. 532	de	PRP	PRP
+38	mise	hum	174880	p. 532	soutenir	VER:infi	VER:infi
+38	mise	hum	174881	p. 532	que	QUE	QUE
+38	mise	hum	174882	p. 532	cette	DET	DET
+38	mise	hum	174883	p. 532	mort	-	-
+38	mise	hum	174884	p. 532	n'	NEG	NEG
+38	mise	hum	174885	p. 532	était	VER:impf	VER:impf
+38	mise	hum	174886	p. 532	que	QUE	QUE
+38	mise	hum	174887	p. 532	feinte	-	-
+38	mise	hum	174888	p. 532	et	CON	CON
+38	mise	hum	174889	p. 532	qu'	QUE	QUE
+38	mise	hum	174890	p. 532	elle	PRO	PRO
+38	mise	hum	174891	p. 532	n'	NEG	NEG
+38	mise	hum	174892	p. 532	était	VER:impf	VER:impf
+38	mise	hum	174893	p. 532	ni	CON	CON
+38	mise	hum	174894	p. 532	ne	NEG	NEG
+38	mise	hum	174895	p. 532	pouvait	VER:impf	VER:impf
+38	mise	hum	174896	p. 532	être	VER:infi	VER:infi
+38	mise	hum	174897	p. 532	réelle	-	-
+39	mise	hum	182487	p. 551	or	CON	CON
+39	mise	hum	182488	p. 551	ce	PRO	PRO
+39	mise	hum	182489	p. 551	ne	NEG	NEG
+39	mise	hum	182490	p. 551	serait	VER:cond	VER:cond
+39	mise	hum	182491	p. 551	qu'	QUE	QUE
+39	mise	hum	182492	p. 551	en	PRP	PRP
+39	mise	hum	182493	p. 551	prenant	VER:ppre	VER:ppre
+39	mise	hum	182494	p. 551	de	PRP	PRP
+39	mise	hum	182495	p. 551	pareilles	-	-
+39	mise	hum	182496	p. 551	licences	-	-
+39	mise	hum	182497	p. 551	que	QUE	QUE
+39	mise	hum	182498	p. 551	nous	PRO	PRO
+39	mise	hum	182499	p. 551	pourrions	VER:cond	VER:cond
+39	mise	hum	182500	p. 551	argumenter	VER:infi	VER:infi
+39	mise	hum	182501	p. 551	de	PRP	PRP
+39	mise	hum	182502	p. 551	la	DET	DET
+39	mise	hum	182503	p. 551	cause	-	-
+39	mise	hum	182504	p. 551	et	CON	CON
+39	mise	hum	182505	p. 551	en	PRO	PRO
+39	mise	hum	182506	p. 551	induire	VER:infi	VER:infi
+39	mise	hum	182507	p. 551	des	DET	DET
+39	mise	hum	182508	p. 551	changements	-	-
+39	mise	hum	182509	p. 551	arrivés	-	-
+39	mise	hum	182510	p. 551	dans	PRP	PRP
+39	mise	hum	182511	p. 551	l'	DET	DET
+39	mise	hum	182512	p. 551	effet	-	-
+39	mise	hum	182513	p. 551	que	QUE	QUE
+39	mise	hum	182514	p. 551	nous	PRO	PRO
+39	mise	hum	182515	p. 551	n'	NEG	NEG
+39	mise	hum	182516	p. 551	aurions	VER:cond	VER:cond
+39	mise	hum	182517	p. 551	jamais	ADV	ADV
+39	mise	hum	182518	p. 551	immédiatement	ADV	ADV
+39	mise	hum	182519	p. 551	observés	-	-
+40	mise	esq	69807	t. I, p. 165	elle	PRO	PRO
+40	mise	esq	69808	t. I, p. 165	est	VER:pres	VER:pres
+40	mise	esq	69809	t. I, p. 165	seulement	ADV	ADV
+40	mise	esq	69810	t. I, p. 165	assez	ADV	ADV
+40	mise	esq	69811	t. I, p. 165	étendue	-	-
+40	mise	esq	69812	t. I, p. 165	pour	PRP	PRP
+40	mise	esq	69813	t. I, p. 165	que	QUE	QUE
+40	mise	esq	69814	t. I, p. 165	l'	DET	DET
+40	mise	esq	69815	t. I, p. 165	harmonie	-	-
+40	mise	esq	69816	t. I, p. 165	soit	VER:subp	VER:subp
+40	mise	esq	69817	t. I, p. 165	nécessairement	ADV	ADV
+40	mise	esq	69818	t. I, p. 165	réalisée	-	-
+40	mise	esq	69819	t. I, p. 165	partout	ADV	ADV
+40	mise	esq	69820	t. I, p. 165	dans	PRP	PRP
+40	mise	esq	69821	t. I, p. 165	tous	IND	IND
+40	mise	esq	69822	t. I, p. 165	les	DET	DET
+40	mise	esq	69823	t. I, p. 165	univers	-	-
+40	mise	esq	69824	t. I, p. 165	et	CON	CON
+40	mise	esq	69825	t. I, p. 165	sur	PRP	PRP
+40	mise	esq	69826	t. I, p. 165	tous	IND	IND
+40	mise	esq	69827	t. I, p. 165	les	DET	DET
+40	mise	esq	69828	t. I, p. 165	globes	-	-
+40	mise	esq	69829	t. I, p. 165	durant	PRP	PRP
+40	mise	esq	69830	t. I, p. 165	les	DET	DET
+40	mise	esq	69831	t. I, p. 165	périodes	-	-
+40	mise	esq	69832	t. I, p. 165	comparativement	ADV	ADV
+40	mise	esq	69833	t. I, p. 165	les	DET	DET
+40	mise	esq	69834	t. I, p. 165	plus	ADV	ADV
+40	mise	esq	69835	t. I, p. 165	longues	-	-
+40	mise	esq	69836	t. I, p. 165	et	CON	CON
+40	mise	esq	69837	t. I, p. 165	que	QUE	QUE
+40	mise	esq	69838	t. I, p. 165	les	DET	DET
+40	mise	esq	69839	t. I, p. 165	périodes	-	-
+40	mise	esq	69840	t. I, p. 165	plus	ADV	ADV
+40	mise	esq	69841	t. I, p. 165	ou	CON	CON
+40	mise	esq	69842	t. I, p. 165	moins	ADV	ADV
+40	mise	esq	69843	t. I, p. 165	inharmoniques	-	-
+40	mise	esq	69844	t. I, p. 165	ne	NEG	NEG
+40	mise	esq	69845	t. I, p. 165	soient	VER:subp	VER:subp
+40	mise	esq	69846	t. I, p. 165	que	QUE	QUE
+40	mise	esq	69847	t. I, p. 165	des	DET	DET
+40	mise	esq	69848	t. I, p. 165	temps	-	-
+40	mise	esq	69849	t. I, p. 165	d'	PRP	PRP
+40	mise	esq	69850	t. I, p. 165	exception	-	-
+40	mise	esq	69851	t. I, p. 165	encore	ADV	ADV
+40	mise	esq	69852	t. I, p. 165	bien	ADV	ADV
+40	mise	esq	69853	t. I, p. 165	qu'	QUE	QUE
+40	mise	esq	69854	t. I, p. 165	exigés	-	-
+40	mise	esq	69855	t. I, p. 165	eux-mêmes	PRO	PRO
+40	mise	esq	69856	t. I, p. 165	par	PRP	PRP
+40	mise	esq	69857	t. I, p. 165	la	DET	DET
+40	mise	esq	69858	t. I, p. 165	loi	-	-
+40	mise	esq	69859	t. I, p. 165	universelle	-	-
+41	mise	esq	122500	t. I, p. 289	or	CON	CON
+41	mise	esq	122501	t. I, p. 289	il	PRO	PRO
+41	mise	esq	122502	t. I, p. 289	est	VER:pres	VER:pres
+41	mise	esq	122503	t. I, p. 289	prouvé	-	-
+41	mise	esq	122504	t. I, p. 289	que	QUE	QUE
+41	mise	esq	122505	t. I, p. 289	les	DET	DET
+41	mise	esq	122506	t. I, p. 289	moindres	-	-
+41	mise	esq	122507	t. I, p. 289	forces	-	-
+41	mise	esq	122508	t. I, p. 289	introduites	-	-
+41	mise	esq	122509	t. I, p. 289	troublant	-	-
+41	mise	esq	122510	t. I, p. 289	des	DET	DET
+41	mise	esq	122511	t. I, p. 289	états	-	-
+41	mise	esq	122512	t. I, p. 289	d'	PRP	PRP
+41	mise	esq	122513	t. I, p. 289	équilibre	-	-
+41	mise	esq	122514	t. I, p. 289	ont	VER:pres	VER:pres
+41	mise	esq	122515	t. I, p. 289	le	DET	DET
+41	mise	esq	122516	t. I, p. 289	pouvoir	-	-
+41	mise	esq	122517	t. I, p. 289	de	PRP	PRP
+41	mise	esq	122518	t. I, p. 289	produire	VER:infi	VER:infi
+41	mise	esq	122519	t. I, p. 289	les	DET	DET
+41	mise	esq	122520	t. I, p. 289	révolutions	-	-
+41	mise	esq	122521	t. I, p. 289	mécaniques	-	-
+41	mise	esq	122522	t. I, p. 289	les	DET	DET
+41	mise	esq	122523	t. I, p. 289	plus	ADV	ADV
+41	mise	esq	122524	t. I, p. 289	considérables	-	-
+42	mise	esq	218212	t. II, p. 6	ces	DET	DET
+42	mise	esq	218213	t. II, p. 6	idéalités	-	-
+42	mise	esq	218214	t. II, p. 6	n'	NEG	NEG
+42	mise	esq	218215	t. II, p. 6	ont	VER:pres	VER:pres
+42	mise	esq	218216	t. II, p. 6	de	PRP	PRP
+42	mise	esq	218217	t. II, p. 6	force	-	-
+42	mise	esq	218218	t. II, p. 6	et	CON	CON
+42	mise	esq	218219	t. II, p. 6	de	PRP	PRP
+42	mise	esq	218220	t. II, p. 6	valeur	-	-
+42	mise	esq	218221	t. II, p. 6	que	QUE	QUE
+42	mise	esq	218222	t. II, p. 6	contre	PRP	PRP
+42	mise	esq	218223	t. II, p. 6	l'	DET	DET
+42	mise	esq	218224	t. II, p. 6	hypothèse	-	-
+42	mise	esq	218225	t. II, p. 6	substantialiste	-	-
+42	mise	esq	218226	t. II, p. 6	et	CON	CON
+42	mise	esq	218227	t. II, p. 6	réaliste	-	-
+42	mise	esq	218228	t. II, p. 6	pour	PRP	PRP
+42	mise	esq	218229	t. II, p. 6	laquelle	PRO	PRO
+42	mise	esq	218230	t. II, p. 6	il	PRO	PRO
+42	mise	esq	218231	t. II, p. 6	est	VER:pres	VER:pres
+42	mise	esq	218232	t. II, p. 6	incompréhensible	-	-
+42	mise	esq	218233	t. II, p. 6	qu'	QUE	QUE
+42	mise	esq	218234	t. II, p. 6	une	DET	DET
+42	mise	esq	218235	t. II, p. 6	essence	-	-
+42	mise	esq	218236	t. II, p. 6	se	PRO	PRO
+42	mise	esq	218237	t. II, p. 6	partage	VER:subp	-
+42	mise	esq	218238	t. II, p. 6	entre	PRP	PRP
+42	mise	esq	218239	t. II, p. 6	sa	DET	DET
+42	mise	esq	218240	t. II, p. 6	composition	-	-
+42	mise	esq	218241	t. II, p. 6	avec	PRP	PRP
+42	mise	esq	218242	t. II, p. 6	d'	PRP	PRP
+42	mise	esq	218243	t. II, p. 6	autres	IND	IND
+42	mise	esq	218244	t. II, p. 6	essences	-	-
+42	mise	esq	218245	t. II, p. 6	et	CON	CON
+42	mise	esq	218246	t. II, p. 6	serve	VER:subp	-
+42	mise	esq	218247	t. II, p. 6	à	PRP	PRP
+42	mise	esq	218248	t. II, p. 6	les	PRO	PRO
+42	mise	esq	218249	t. II, p. 6	nommer	VER:infi	VER:infi
+43	mise	ber	8083	p. 21	il	PRO	PRO
+43	mise	ber	8084	p. 21	n'	NEG	NEG
+43	mise	ber	8085	p. 21	y	PRO	PRO
+43	mise	ber	8086	p. 21	aura	VER:futu	VER:futu
+43	mise	ber	8087	p. 21	pas	NEG	NEG
+43	mise	ber	8088	p. 21	pour	PRP	PRP
+43	mise	ber	8089	p. 21	lui	PRO	PRO
+43	mise	ber	8090	p. 21	le	DET	DET
+43	mise	ber	8091	p. 21	moindre	-	-
+43	mise	ber	8092	p. 21	danger	-	-
+43	mise	ber	8093	p. 21	d'	PRP	PRP
+43	mise	ber	8094	p. 21	être	VER:infi	VER:infi
+43	mise	ber	8095	p. 21	trompé	-	-
+43	mise	ber	8096	p. 21	par	PRP	PRP
+43	mise	ber	8097	p. 21	les	DET	DET
+43	mise	ber	8098	p. 21	mots	-	-
+43	mise	ber	8099	p. 21	dont	PRO	PRO
+43	mise	ber	8100	p. 21	je	PRO	PRO
+43	mise	ber	8101	p. 21	me	PRO	PRO
+43	mise	ber	8102	p. 21	sers	VER:pres	-
+43	mise	ber	8103	p. 21	et	CON	CON
+43	mise	ber	8104	p. 21	je	PRO	PRO
+43	mise	ber	8105	p. 21	ne	NEG	NEG
+43	mise	ber	8106	p. 21	vois	VER:pres	-
+43	mise	ber	8107	p. 21	pas	NEG	NEG
+43	mise	ber	8108	p. 21	comment	ADV	ADV
+43	mise	ber	8109	p. 21	il	PRO	PRO
+43	mise	ber	8110	p. 21	pourrait	VER:cond	VER:cond
+43	mise	ber	8111	p. 21	être	VER:infi	VER:infi
+43	mise	ber	8112	p. 21	induit	-	-
+43	mise	ber	8113	p. 21	en	PRP	PRP
+43	mise	ber	8114	p. 21	erreur	-	-
+43	mise	ber	8115	p. 21	s'	CON	CON
+43	mise	ber	8116	p. 21	il	PRO	PRO
+43	mise	ber	8117	p. 21	s'	PRO	PRO
+43	mise	ber	8118	p. 21	applique	VER:pres	-
+43	mise	ber	8119	p. 21	à	PRP	PRP
+43	mise	ber	8120	p. 21	considérer	VER:infi	VER:infi
+43	mise	ber	8121	p. 21	ses	DET	DET
+43	mise	ber	8122	p. 21	propres	-	-
+43	mise	ber	8123	p. 21	idées	-	-
+43	mise	ber	8124	p. 21	à	PRP	PRP
+43	mise	ber	8125	p. 21	nu	-	-
+43	mise	ber	8126	p. 21	sans	PRP	PRP
+43	mise	ber	8127	p. 21	déguisement	-	-
+44	mise	ber	15225	p. 38	c'	PRO	PRO
+44	mise	ber	15226	p. 38	est	VER:pres	VER:pres
+44	mise	ber	15227	p. 38	ce	PRO	PRO
+44	mise	ber	15228	p. 38	qui	PRO	PRO
+44	mise	ber	15229	p. 38	résulte	VER:pres	VER:pres
+44	mise	ber	15230	p. 38	évidemment	ADV	ADV
+44	mise	ber	15231	p. 38	des	DET	DET
+44	mise	ber	15232	p. 38	et	CON	CON
+44	mise	ber	15233	p. 38	où	PRO	PRO
+44	mise	ber	15234	p. 38	nous	PRO	PRO
+44	mise	ber	15235	p. 38	avons	VER:pres	VER:pres
+44	mise	ber	15236	p. 38	montré	-	-
+44	mise	ber	15237	p. 38	ce	PRO	PRO
+44	mise	ber	15238	p. 38	que	QUE	QUE
+44	mise	ber	15239	p. 38	signifient	VER:pres	-
+44	mise	ber	15240	p. 38	ces	DET	DET
+44	mise	ber	15241	p. 38	mots	-	-
+44	mise	ber	15242	p. 38	choses	-	-
+44	mise	ber	15243	p. 38	réelles	-	-
+44	mise	ber	15244	p. 38	par	PRP	PRP
+44	mise	ber	15245	p. 38	opposition	-	-
+44	mise	ber	15246	p. 38	aux	DET	DET
+44	mise	ber	15247	p. 38	chimères	-	-
+44	mise	ber	15248	p. 38	ou	CON	CON
+44	mise	ber	15249	p. 38	idées	-	-
+44	mise	ber	15250	p. 38	de	PRP	PRP
+44	mise	ber	15251	p. 38	notre	DET	DET
+44	mise	ber	15252	p. 38	propre	-	-
+44	mise	ber	15253	p. 38	composition	-	-
+45	mise	ber	35244	p. 90	et	CON	CON
+45	mise	ber	35245	p. 90	quiconque	IND	IND
+45	mise	ber	35246	p. 90	pense	VER:pres	-
+45	mise	ber	35247	p. 90	que	QUE	QUE
+45	mise	ber	35248	p. 90	les	DET	DET
+45	mise	ber	35249	p. 90	objets	-	-
+45	mise	ber	35250	p. 90	des	DET	DET
+45	mise	ber	35251	p. 90	sens	-	-
+45	mise	ber	35252	p. 90	existent	VER:pres	VER:pres
+45	mise	ber	35253	p. 90	hors	PRP	PRP
+45	mise	ber	35254	p. 90	de	PRP	PRP
+45	mise	ber	35255	p. 90	l'	DET	DET
+45	mise	ber	35256	p. 90	esprit	-	-
+45	mise	ber	35257	p. 90	pourra	VER:futu	VER:futu
+45	mise	ber	35258	p. 90	être	VER:infi	VER:infi
+45	mise	ber	35259	p. 90	amené	-	-
+45	mise	ber	35260	p. 90	par	PRP	PRP
+45	mise	ber	35261	p. 90	là	ADV	ADV
+45	mise	ber	35262	p. 90	à	PRP	PRP
+45	mise	ber	35263	p. 90	admettre	VER:infi	VER:infi
+45	mise	ber	35264	p. 90	qu'	QUE	QUE
+45	mise	ber	35265	p. 90	une	DET	DET
+45	mise	ber	35266	p. 90	ligne	-	-
+45	mise	ber	35267	p. 90	qui	PRO	PRO
+45	mise	ber	35268	p. 90	n'	NEG	NEG
+45	mise	ber	35269	p. 90	a	VER:pres	VER:pres
+45	mise	ber	35270	p. 90	qu'	QUE	QUE
+45	mise	ber	35271	p. 90	un	DET	DET
+45	mise	ber	35272	p. 90	pouce	-	-
+45	mise	ber	35273	p. 90	de	PRP	PRP
+45	mise	ber	35274	p. 90	long	-	-
+45	mise	ber	35275	p. 90	peut	VER:pres	VER:pres
+45	mise	ber	35276	p. 90	contenir	VER:infi	VER:infi
+45	mise	ber	35277	p. 90	des	DET	DET
+45	mise	ber	35278	p. 90	parties	-	-
+45	mise	ber	35279	p. 90	innombrables	-	-
+45	mise	ber	35280	p. 90	réellement	ADV	ADV
+45	mise	ber	35281	p. 90	existantes	-	-
+45	mise	ber	35282	p. 90	quoique	CON	CON
+45	mise	ber	35283	p. 90	trop	ADV	ADV
+45	mise	ber	35284	p. 90	petites	-	-
+45	mise	ber	35285	p. 90	pour	PRP	PRP
+45	mise	ber	35286	p. 90	être	VER:infi	VER:infi
+45	mise	ber	35287	p. 90	discernées	-	-
+46	mise	e3b	90786	t. II, p. 12	que	QUE	QUE
+46	mise	e3b	90787	t. II, p. 12	certain	IND	IND
+46	mise	e3b	90788	t. II, p. 12	panthéisme	-	-
+46	mise	e3b	90789	t. II, p. 12	se	PRO	PRO
+46	mise	e3b	90790	t. II, p. 12	contente	VER:subp	-
+46	mise	e3b	90791	t. II, p. 12	d'	PRP	PRP
+46	mise	e3b	90792	t. II, p. 12	une	DET	DET
+46	mise	e3b	90793	t. II, p. 12	loi	-	-
+46	mise	e3b	90794	t. II, p. 12	ainsi	ADV	ADV
+46	mise	e3b	90795	t. II, p. 12	bornée	-	-
+46	mise	e3b	90796	t. II, p. 12	aux	DET	DET
+46	mise	e3b	90797	t. II, p. 12	plus	ADV	ADV
+46	mise	e3b	90798	t. II, p. 12	grossières	-	-
+46	mise	e3b	90799	t. II, p. 12	apparences	-	-
+46	mise	e3b	90800	t. II, p. 12	qu'	QUE	QUE
+46	mise	e3b	90801	t. II, p. 12	il	PRO	PRO
+46	mise	e3b	90802	t. II, p. 12	la	PRO	PRO
+46	mise	e3b	90803	t. II, p. 12	tienne	VER:subp	-
+46	mise	e3b	90804	t. II, p. 12	pour	PRP	PRP
+46	mise	e3b	90805	t. II, p. 12	démontrée	-	-
+46	mise	e3b	90806	t. II, p. 12	avant	PRP	PRP
+46	mise	e3b	90807	t. II, p. 12	l'	DET	DET
+46	mise	e3b	90808	t. II, p. 12	heure	-	-
+46	mise	e3b	90809	t. II, p. 12	et	CON	CON
+46	mise	e3b	90810	t. II, p. 12	se	PRO	PRO
+46	mise	e3b	90811	t. II, p. 12	livre	VER:subp	-
+46	mise	e3b	90812	t. II, p. 12	en	PRP	PRP
+46	mise	e3b	90813	t. II, p. 12	la	PRO	PRO
+46	mise	e3b	90814	t. II, p. 12	contemplant	VER:ppre	VER:ppre
+46	mise	e3b	90815	t. II, p. 12	à	PRP	PRP
+46	mise	e3b	90816	t. II, p. 12	une	PRO	PRO
+46	mise	e3b	90817	t. II, p. 12	de	PRP	PRP
+46	mise	e3b	90818	t. II, p. 12	ces	DET	DET
+46	mise	e3b	90819	t. II, p. 12	effusions	-	-
+46	mise	e3b	90820	t. II, p. 12	d'	PRP	PRP
+46	mise	e3b	90821	t. II, p. 12	enthousiasme	-	-
+46	mise	e3b	90822	t. II, p. 12	et	CON	CON
+46	mise	e3b	90823	t. II, p. 12	d'	PRP	PRP
+46	mise	e3b	90824	t. II, p. 12	orgueil	-	-
+46	mise	e3b	90825	t. II, p. 12	dont	PRO	PRO
+46	mise	e3b	90826	t. II, p. 12	il	PRO	PRO
+46	mise	e3b	90827	t. II, p. 12	s'	PRO	PRO
+46	mise	e3b	90828	t. II, p. 12	est	VER:pres	VER:pres
+46	mise	e3b	90829	t. II, p. 12	fait	-	-
+46	mise	e3b	90830	t. II, p. 12	une	DET	DET
+46	mise	e3b	90831	t. II, p. 12	habitude	-	-
+46	mise	e3b	90832	t. II, p. 12	systématique	-	-
+46	mise	e3b	90833	t. II, p. 12	c'	PRO	PRO
+46	mise	e3b	90834	t. II, p. 12	est	VER:pres	VER:pres
+46	mise	e3b	90835	t. II, p. 12	la	DET	DET
+46	mise	e3b	90836	t. II, p. 12	juste	-	-
+46	mise	e3b	90837	t. II, p. 12	mesure	-	-
+46	mise	e3b	90838	t. II, p. 12	de	PRP	PRP
+46	mise	e3b	90839	t. II, p. 12	sa	DET	DET
+46	mise	e3b	90840	t. II, p. 12	foi	-	-
+47	mise	e3b	115265	t. II, p. 118	que	QUE	QUE
+47	mise	e3b	115266	t. II, p. 118	l'	DET	DET
+47	mise	e3b	115267	t. II, p. 118	ordre	-	-
+47	mise	e3b	115268	t. II, p. 118	ainsi	ADV	ADV
+47	mise	e3b	115269	t. II, p. 118	fait	-	-
+47	mise	e3b	115270	t. II, p. 119	soit	VER:subp	VER:subp
+47	mise	e3b	115271	t. II, p. 119	nécessaire	-	-
+47	mise	e3b	115272	t. II, p. 119	les	DET	DET
+47	mise	e3b	115273	t. II, p. 119	philosophes	-	-
+47	mise	e3b	115274	t. II, p. 119	l'	PRO	DET
+47	mise	e3b	115275	t. II, p. 119	affirment	VER:pres	-
+47	mise	e3b	115276	t. II, p. 119	mais	CON	CON
+47	mise	e3b	115277	t. II, p. 119	ce	PRO	PRO
+47	mise	e3b	115278	t. II, p. 119	n'	NEG	NEG
+47	mise	e3b	115279	t. II, p. 119	est	VER:pres	VER:pres
+47	mise	e3b	115280	t. II, p. 119	rien	PRO	PRO
+47	mise	e3b	115281	t. II, p. 119	de	PRP	PRP
+47	mise	e3b	115282	t. II, p. 119	plus	ADV	ADV
+47	mise	e3b	115283	t. II, p. 119	que	QUE	QUE
+47	mise	e3b	115284	t. II, p. 119	de	PRP	PRP
+47	mise	e3b	115285	t. II, p. 119	dire	VER:infi	VER:infi
+47	mise	e3b	115286	t. II, p. 119	et	CON	CON
+47	mise	e3b	115287	t. II, p. 119	répéter	VER:infi	VER:infi
+47	mise	e3b	115288	t. II, p. 119	qu'	QUE	QUE
+47	mise	e3b	115289	t. II, p. 119	il	PRO	PRO
+47	mise	e3b	115290	t. II, p. 119	est	VER:pres	VER:pres
+47	mise	e3b	115291	t. II, p. 119	ainsi	ADV	ADV
+47	mise	e3b	115292	t. II, p. 119	fait	-	-
+48	mise	e3b	155258	t. II, p. 291	c'	PRO	PRO
+48	mise	e3b	155259	t. II, p. 291	est	VER:pres	VER:pres
+48	mise	e3b	155260	t. II, p. 291	dire	VER:infi	VER:infi
+48	mise	e3b	155261	t. II, p. 291	que	QUE	QUE
+48	mise	e3b	155262	t. II, p. 291	le	DET	DET
+48	mise	e3b	155263	t. II, p. 291	panthéisme	-	-
+48	mise	e3b	155264	t. II, p. 291	et	CON	CON
+48	mise	e3b	155265	t. II, p. 291	le	DET	DET
+48	mise	e3b	155266	t. II, p. 291	déterminisme	-	-
+48	mise	e3b	155267	t. II, p. 291	y	PRO	PRO
+48	mise	e3b	155268	t. II, p. 291	trouvèrent	VER:simp	VER:simp
+48	mise	e3b	155269	t. II, p. 291	leur	DET	DET
+48	mise	e3b	155270	t. II, p. 291	bible	-	-
+48	mise	e3b	155271	t. II, p. 291	jusqu'	PRP	PRP
+48	mise	e3b	155272	t. II, p. 291	au	DET	DET
+48	mise	e3b	155273	t. II, p. 291	moment	-	-
+48	mise	e3b	155274	t. II, p. 291	où	PRO	PRO
+48	mise	e3b	155275	t. II, p. 291	la	DET	DET
+48	mise	e3b	155276	t. II, p. 291	croyance	-	-
+48	mise	e3b	155277	t. II, p. 291	au	DET	DET
+48	mise	e3b	155278	t. II, p. 291	progrès	-	-
+48	mise	e3b	155279	t. II, p. 291	universel	-	-
+48	mise	e3b	155280	t. II, p. 291	s'	PRO	PRO
+48	mise	e3b	155281	t. II, p. 291	introduisant	-	-
+48	mise	e3b	155282	t. II, p. 291	dans	PRP	PRP
+48	mise	e3b	155283	t. II, p. 291	les	DET	DET
+48	mise	e3b	155284	t. II, p. 291	esprits	-	-
+48	mise	e3b	155285	t. II, p. 291	vint	VER:simp	VER:simp
+48	mise	e3b	155286	t. II, p. 291	modifier	VER:infi	VER:infi
+48	mise	e3b	155287	t. II, p. 291	les	DET	DET
+48	mise	e3b	155288	t. II, p. 291	vues	-	-
+48	mise	e3b	155289	t. II, p. 291	sur	PRP	PRP
+48	mise	e3b	155290	t. II, p. 291	la	DET	DET
+48	mise	e3b	155291	t. II, p. 291	nature	-	-
+48	mise	e3b	155292	t. II, p. 291	du	DET	DET
+48	mise	e3b	155293	t. II, p. 291	tout	IND	IND
+48	mise	e3b	155294	t. II, p. 291	dans	PRP	PRP
+48	mise	e3b	155295	t. II, p. 291	un	DET	DET
+48	mise	e3b	155296	t. II, p. 291	sens	-	-
+48	mise	e3b	155297	t. II, p. 291	évolutioniste	-	-
+49	mise	vhp	6810	p. 31	on	PRO	PRO
+49	mise	vhp	6811	p. 31	doute	VER:pres	-
+49	mise	vhp	6812	p. 31	avec	PRP	PRP
+49	mise	vhp	6813	p. 31	raison	-	-
+49	mise	vhp	6814	p. 31	que	QUE	QUE
+49	mise	vhp	6815	p. 31	le	DET	DET
+49	mise	vhp	6816	p. 31	désespoir	-	-
+49	mise	vhp	6817	p. 31	ou	CON	CON
+49	mise	vhp	6818	p. 31	les	DET	DET
+49	mise	vhp	6819	p. 31	supplications	-	-
+49	mise	vhp	6820	p. 31	soient	VER:subp	VER:subp
+49	mise	vhp	6821	p. 31	esthétiquement	ADV	ADV
+49	mise	vhp	6822	p. 31	bien	ADV	ADV
+49	mise	vhp	6823	p. 31	traduits	-	-
+49	mise	vhp	6824	p. 31	par	PRP	PRP
+49	mise	vhp	6825	p. 31	l'	DET	DET
+49	mise	vhp	6826	p. 31	imitation	-	-
+49	mise	vhp	6827	p. 31	pour	PRP	PRP
+49	mise	vhp	6828	p. 31	ainsi	ADV	ADV
+49	mise	vhp	6829	p. 31	dire	VER:infi	VER:infi
+49	mise	vhp	6830	p. 31	matérielle	-	-
+49	mise	vhp	6831	p. 31	et	CON	CON
+49	mise	vhp	6832	p. 31	matériellement	ADV	ADV
+49	mise	vhp	6833	p. 31	émouvante	-	-
+49	mise	vhp	6834	p. 31	des	DET	DET
+49	mise	vhp	6835	p. 31	larmes	-	-
+49	mise	vhp	6836	p. 31	et	CON	CON
+49	mise	vhp	6837	p. 31	des	DET	DET
+49	mise	vhp	6838	p. 31	cris	-	-
+49	mise	vhp	6839	p. 31	par	PRP	PRP
+49	mise	vhp	6840	p. 31	la	DET	DET
+49	mise	vhp	6841	p. 31	parole	-	-
+49	mise	vhp	6842	p. 31	comme	CON	CON
+49	mise	vhp	6843	p. 31	dans	PRP	PRP
+49	mise	vhp	6844	p. 31	les	DET	DET
+49	mise	vhp	6845	p. 31	éjaculations	-	-
+49	mise	vhp	6846	p. 31	insensées	-	-
+49	mise	vhp	6847	p. 31	du	DET	DET
+49	mise	vhp	6848	p. 31	prêtre	-	-
+49	mise	vhp	6849	p. 31	et	CON	CON
+49	mise	vhp	6850	p. 31	puis	ADV	ADV
+49	mise	vhp	6851	p. 31	de	PRP	PRP
+49	mise	vhp	6852	p. 31	la	DET	DET
+49	mise	vhp	6853	p. 31	mère	-	-
+49	mise	vhp	6854	p. 31	dans	PRP	PRP
+49	mise	vhp	6855	p. 31	le	DET	DET
+49	mise	vhp	6856	p. 31	fameux	-	-
+49	mise	vhp	6857	p. 31	chapitre	-	-
+49	mise	vhp	6858	p. 31	du	DET	DET
+49	mise	vhp	6859	p. 31	petit	-	-
+49	mise	vhp	6860	p. 31	soulier	-	-
+50	mise	vhp	51116	p. 281	ainsi	ADV	ADV
+50	mise	vhp	51117	p. 281	dans	PRP	PRP
+50	mise	vhp	51118	p. 281	la	DET	DET
+50	mise	vhp	51119	p. 281	forêt	-	-
+50	mise	vhp	51120	p. 281	la	DET	DET
+50	mise	vhp	51121	p. 281	séve	-	-
+50	mise	vhp	51122	p. 281	en	PRP	PRP
+50	mise	vhp	51123	p. 281	mai	-	-
+50	mise	vhp	51124	p. 281	gonflant	-	-
+50	mise	vhp	51125	p. 281	les	DET	DET
+50	mise	vhp	51126	p. 281	aubépines	-	-
+50	mise	vhp	51127	p. 281	blanches	-	-
+50	mise	vhp	51128	p. 281	s'	PRO	PRO
+50	mise	vhp	51129	p. 281	enfle	VER:pres	-
+50	mise	vhp	51130	p. 281	et	CON	CON
+50	mise	vhp	51131	p. 281	sort	VER:pres	-
+50	mise	vhp	51132	p. 281	en	PRP	PRP
+50	mise	vhp	51133	p. 281	salive	-	-
+50	mise	vhp	51134	p. 281	à	PRP	PRP
+50	mise	vhp	51135	p. 281	la	DET	DET
+50	mise	vhp	51136	p. 281	pointe	-	-
+50	mise	vhp	51137	p. 281	des	DET	DET
+50	mise	vhp	51138	p. 281	branches	-	-
+51	mise	vhp	66140	p. 354	il	PRO	PRO
+51	mise	vhp	66141	p. 354	s'	PRO	PRO
+51	mise	vhp	66142	p. 354	indigne	VER:pres	-
+51	mise	vhp	66143	p. 354	contre	PRP	PRP
+51	mise	vhp	66144	p. 354	ces	DET	DET
+51	mise	vhp	66145	p. 354	ombres	-	-
+51	mise	vhp	66146	p. 354	de	PRP	PRP
+51	mise	vhp	66147	p. 354	la	DET	DET
+51	mise	vhp	66148	p. 354	nature	-	-
+51	mise	vhp	66149	p. 354	et	CON	CON
+51	mise	vhp	66150	p. 354	de	PRP	PRP
+51	mise	vhp	66151	p. 354	la	DET	DET
+51	mise	vhp	66152	p. 354	vie	-	-
+51	mise	vhp	66153	p. 354	qui	PRO	PRO
+51	mise	vhp	66154	p. 354	arrêtent	VER:pres	-
+51	mise	vhp	66155	p. 354	l'	DET	DET
+51	mise	vhp	66156	p. 354	essor	-	-
+51	mise	vhp	66157	p. 354	de	PRP	PRP
+51	mise	vhp	66158	p. 354	la	DET	DET
+51	mise	vhp	66159	p. 354	pensée	-	-
+51	mise	vhp	66160	p. 354	vers	PRP	PRP
+51	mise	vhp	66161	p. 354	la	DET	DET
+51	mise	vhp	66162	p. 354	lumière	-	-
+51	mise	vhp	66163	p. 354	et	CON	CON
+51	mise	vhp	66164	p. 354	confondent	VER:pres	-
+51	mise	vhp	66165	p. 354	le	DET	DET
+51	mise	vhp	66166	p. 354	penseur	-	-
+52	mise	e4b	98762	p. 215	les	DET	DET
+52	mise	e4b	98763	p. 215	polynésiens	-	-
+52	mise	e4b	98764	p. 215	nous	PRO	PRO
+52	mise	e4b	98765	p. 215	présentent	VER:pres	-
+52	mise	e4b	98766	p. 215	en	PRP	PRP
+52	mise	e4b	98767	p. 215	effet	-	-
+52	mise	e4b	98768	p. 215	un	DET	DET
+52	mise	e4b	98769	p. 215	fond	-	-
+52	mise	e4b	98770	p. 215	de	PRP	PRP
+52	mise	e4b	98771	p. 215	pratiques	-	-
+52	mise	e4b	98772	p. 215	et	CON	CON
+52	mise	e4b	98773	p. 215	d'	PRP	PRP
+52	mise	e4b	98774	p. 215	idées	-	-
+52	mise	e4b	98775	p. 215	tout	IND	IND
+52	mise	e4b	98776	p. 215	semblable	-	-
+52	mise	e4b	98777	p. 215	à	PRP	PRP
+52	mise	e4b	98778	p. 215	celui	PRO	PRO
+52	mise	e4b	98779	p. 215	des	DET	DET
+52	mise	e4b	98780	p. 215	tribus	-	-
+52	mise	e4b	98781	p. 215	africaines	-	-
+52	mise	e4b	98782	p. 215	australiennes	-	-
+52	mise	e4b	98783	p. 215	boréales	-	-
+52	mise	e4b	98784	p. 215	américaines	-	-
+53	mise	e4b	200867	p. 447	le	DET	DET
+53	mise	e4b	200868	p. 447	kronos	-	-
+53	mise	e4b	200869	p. 447	pélasgique	-	-
+53	mise	e4b	200870	p. 447	est	VER:pres	VER:pres
+53	mise	e4b	200871	p. 447	comme	CON	CON
+53	mise	e4b	200872	p. 447	on	PRO	PRO
+53	mise	e4b	200873	p. 447	sait	VER:pres	VER:pres
+53	mise	e4b	200874	p. 447	le	DET	DET
+53	mise	e4b	200875	p. 447	vieillard	-	-
+53	mise	e4b	200876	p. 447	divin	-	-
+53	mise	e4b	200877	p. 447	et	CON	CON
+53	mise	e4b	200878	p. 447	on	PRO	PRO
+53	mise	e4b	200879	p. 447	n'	NEG	NEG
+53	mise	e4b	200880	p. 447	ignore	VER:pres	-
+53	mise	e4b	200881	p. 447	pas	NEG	NEG
+53	mise	e4b	200882	p. 447	non	ADV	ADV
+53	mise	e4b	200883	p. 447	plus	ADV	ADV
+53	mise	e4b	200884	p. 447	l'	DET	DET
+53	mise	e4b	200885	p. 447	identification	-	-
+53	mise	e4b	200886	p. 447	que	QUE	QUE
+53	mise	e4b	200887	p. 447	tous	IND	IND
+53	mise	e4b	200888	p. 447	les	DET	DET
+53	mise	e4b	200889	p. 447	mythologues	-	-
+53	mise	e4b	200890	p. 447	de	PRP	PRP
+53	mise	e4b	200891	p. 447	l'	DET	DET
+53	mise	e4b	200892	p. 447	antiquité	-	-
+53	mise	e4b	200893	p. 447	front	-	-
+53	mise	e4b	200894	p. 447	de	PRP	PRP
+53	mise	e4b	200895	p. 447	bel	-	-
+53	mise	e4b	200896	p. 447	et	CON	CON
+53	mise	e4b	200897	p. 447	de	PRP	PRP
+53	mise	e4b	200898	p. 447	baal	-	-
+53	mise	e4b	200899	p. 447	avec	PRP	PRP
+53	mise	e4b	200900	p. 447	kronos	-	-
+53	mise	e4b	200901	p. 447	à	PRP	PRP
+53	mise	e4b	200902	p. 447	l'	DET	DET
+53	mise	e4b	200903	p. 447	époque	-	-
+53	mise	e4b	200904	p. 447	où	PRO	PRO
+53	mise	e4b	200905	p. 447	les	DET	DET
+53	mise	e4b	200906	p. 447	différents	-	-
+53	mise	e4b	200907	p. 447	systèmes	-	-
+53	mise	e4b	200908	p. 447	polythéistes	-	-
+53	mise	e4b	200909	p. 447	commencèrent	VER:simp	VER:simp
+53	mise	e4b	200910	p. 447	de	PRP	PRP
+53	mise	e4b	200911	p. 447	se	PRO	PRO
+53	mise	e4b	200912	p. 447	fusionner	VER:infi	VER:infi
+54	mise	e4b	215003	p. 479	en	PRP	PRP
+54	mise	e4b	215004	p. 479	résumé	-	-
+54	mise	e4b	215005	p. 479	nous	PRO	PRO
+54	mise	e4b	215006	p. 479	avons	VER:pres	VER:pres
+54	mise	e4b	215007	p. 479	un	DET	DET
+54	mise	e4b	215008	p. 479	motif	-	-
+54	mise	e4b	215009	p. 479	général	-	-
+54	mise	e4b	215010	p. 479	pour	PRP	PRP
+54	mise	e4b	215011	p. 479	assurer	VER:infi	VER:infi
+54	mise	e4b	215012	p. 479	que	QUE	QUE
+54	mise	e4b	215013	p. 479	les	DET	DET
+54	mise	e4b	215014	p. 479	sacrifices	-	-
+54	mise	e4b	215015	p. 479	sanglants	-	-
+54	mise	e4b	215016	p. 479	ont	VER:pres	VER:pres
+54	mise	e4b	215017	p. 479	dû	-	-
+54	mise	e4b	215018	p. 479	appartenir	VER:infi	VER:infi
+54	mise	e4b	215019	p. 479	aux	DET	DET
+54	mise	e4b	215020	p. 479	deux	NUM	NUM
+54	mise	e4b	215021	p. 479	traditions	-	-
+54	mise	e4b	215022	p. 479	nous	PRO	PRO
+54	mise	e4b	215023	p. 479	en	PRO	PRO
+54	mise	e4b	215024	p. 479	avons	VER:pres	VER:pres
+54	mise	e4b	215025	p. 479	de	PRP	PRP
+54	mise	e4b	215026	p. 479	particuliers	-	-
+54	mise	e4b	215027	p. 479	pour	PRP	PRP
+54	mise	e4b	215028	p. 479	croire	VER:infi	VER:infi
+54	mise	e4b	215029	p. 479	que	QUE	QUE
+54	mise	e4b	215030	p. 479	la	DET	DET
+54	mise	e4b	215031	p. 479	tradition	-	-
+54	mise	e4b	215032	p. 479	élohiste	-	-
+54	mise	e4b	215033	p. 479	les	PRO	PRO
+54	mise	e4b	215034	p. 479	a	VER:pres	VER:pres
+54	mise	e4b	215035	p. 479	sus	-	-
+54	mise	e4b	215036	p. 479	peut-être	ADV	ADV
+54	mise	e4b	215037	p. 479	mieux	ADV	ADV
+54	mise	e4b	215038	p. 479	connaître	VER:infi	VER:infi
+54	mise	e4b	215039	p. 479	moins	ADV	ADV
+54	mise	e4b	215040	p. 479	organisés	-	-
+54	mise	e4b	215041	p. 479	et	CON	CON
+54	mise	e4b	215042	p. 479	s'	PRO	PRO
+54	mise	e4b	215043	p. 479	est	VER:pres	VER:pres
+54	mise	e4b	215044	p. 479	vue	-	-
+54	mise	e4b	215045	p. 479	plus	ADV	ADV
+54	mise	e4b	215046	p. 479	impuissante	-	-
+54	mise	e4b	215047	p. 479	à	PRP	PRP
+54	mise	e4b	215048	p. 479	les	PRO	PRO
+54	mise	e4b	215049	p. 479	rendre	VER:infi	VER:infi
+54	mise	e4b	215050	p. 479	plus	ADV	ADV
+54	mise	e4b	215051	p. 479	atroces	-	-
+55	mise	pah	292719	t. II, p. 138	l'	DET	DET
+55	mise	pah	292720	t. II, p. 138	article	-	-
+55	mise	pah	292721	t. II, p. 138	qui	PRO	PRO
+55	mise	pah	292722	t. II, p. 138	suit	VER:pres	VER:pres
+55	mise	pah	292723	t. II, p. 138	montre	VER:pres	-
+55	mise	pah	292724	t. II, p. 138	clairement	ADV	ADV
+55	mise	pah	292725	t. II, p. 138	qu'	QUE	QUE
+55	mise	pah	292726	t. II, p. 138	il	PRO	PRO
+55	mise	pah	292727	t. II, p. 138	s'	PRO	PRO
+55	mise	pah	292728	t. II, p. 138	agit	VER:pres	-
+55	mise	pah	292729	t. II, p. 138	là	ADV	ADV
+55	mise	pah	292730	t. II, p. 138	de	PRP	PRP
+55	mise	pah	292731	t. II, p. 138	toute	IND	IND
+55	mise	pah	292732	t. II, p. 138	imagination	-	-
+55	mise	pah	292733	t. II, p. 138	qu'	QUE	QUE
+55	mise	pah	292734	t. II, p. 138	on	PRO	PRO
+55	mise	pah	292735	t. II, p. 138	a	VER:pres	VER:pres
+55	mise	pah	292736	t. II, p. 138	de	PRP	PRP
+55	mise	pah	292737	t. II, p. 138	choses	-	-
+55	mise	pah	292738	t. II, p. 138	comme	CON	CON
+55	mise	pah	292739	t. II, p. 138	réellement	ADV	ADV
+55	mise	pah	292740	t. II, p. 138	existantes	-	-
+56	mise	pah	445415	t. II, p. 523	l'	DET	DET
+56	mise	pah	445416	t. II, p. 523	effet	-	-
+56	mise	pah	445417	t. II, p. 523	de	PRP	PRP
+56	mise	pah	445418	t. II, p. 523	l'	DET	DET
+56	mise	pah	445419	t. II, p. 523	élection	-	-
+56	mise	pah	445420	t. II, p. 523	est	VER:pres	VER:pres
+56	mise	pah	445421	t. II, p. 523	présenté	-	-
+56	mise	pah	445422	t. II, p. 523	comme	CON	CON
+56	mise	pah	445423	t. II, p. 523	la	DET	DET
+56	mise	pah	445424	t. II, p. 523	suite	-	-
+56	mise	pah	445425	t. II, p. 523	immédiate	-	-
+56	mise	pah	445426	t. II, p. 523	de	PRP	PRP
+56	mise	pah	445427	t. II, p. 523	la	DET	DET
+56	mise	pah	445428	t. II, p. 523	parole	-	-
+56	mise	pah	445429	t. II, p. 523	du	DET	DET
+56	mise	pah	445430	t. II, p. 523	christ	-	-
+56	mise	pah	445431	t. II, p. 523	quand	CON	CON
+56	mise	pah	445432	t. II, p. 523	elle	PRO	PRO
+56	mise	pah	445433	t. II, p. 523	est	VER:pres	VER:pres
+56	mise	pah	445434	t. II, p. 523	reçue	-	-
+56	mise	pah	445435	t. II, p. 523	par	PRP	PRP
+56	mise	pah	445436	t. II, p. 523	l'	DET	DET
+56	mise	pah	445437	t. II, p. 523	auditeur	-	-
+57	mise	pah	822775	t. IV, p. 66	l'	DET	DET
+57	mise	pah	822776	t. IV, p. 66	évolution	-	-
+57	mise	pah	822777	t. IV, p. 66	religieuse	-	-
+57	mise	pah	822778	t. IV, p. 66	de	PRP	PRP
+57	mise	pah	822779	t. IV, p. 66	la	DET	DET
+57	mise	pah	822780	t. IV, p. 66	bruyère	-	-
+57	mise	pah	822781	t. IV, p. 66	dans	PRP	PRP
+57	mise	pah	822782	t. IV, p. 66	sa	DET	DET
+57	mise	pah	822783	t. IV, p. 66	vie	-	-
+57	mise	pah	822784	t. IV, p. 66	ne	NEG	NEG
+57	mise	pah	822785	t. IV, p. 66	pouvait	VER:impf	VER:impf
+57	mise	pah	822786	t. IV, p. 66	sous	PRP	PRP
+57	mise	pah	822787	t. IV, p. 66	louis	-	-
+57	mise	pah	822788	t. IV, p. 66	l'	PRO	DET
+57	mise	pah	822789	t. IV, p. 66	éloigner	VER:infi	-
+57	mise	pah	822790	t. IV, p. 66	de	PRP	PRP
+57	mise	pah	822791	t. IV, p. 66	la	DET	DET
+57	mise	pah	822792	t. IV, p. 66	libre	-	-
+57	mise	pah	822793	t. IV, p. 66	examen	-	-
+58	mise	nm	1408	p. 6	le	DET	DET
+58	mise	nm	1409	p. 6	troisième	-	-
+58	mise	nm	1410	p. 6	des	DET	DET
+58	mise	nm	1411	p. 6	rapports	-	-
+58	mise	nm	1412	p. 6	généraux	-	-
+58	mise	nm	1413	p. 6	compris	-	-
+58	mise	nm	1414	p. 6	dans	PRP	PRP
+58	mise	nm	1415	p. 6	la	DET	DET
+58	mise	nm	1416	p. 6	représentation	-	-
+58	mise	nm	1417	p. 6	est	VER:pres	VER:pres
+58	mise	nm	1418	p. 6	la	DET	DET
+58	mise	nm	1419	p. 6	perception	-	-
+58	mise	nm	1420	p. 6	externe	-	-
+58	mise	nm	1421	p. 6	qui	PRO	PRO
+58	mise	nm	1422	p. 6	suppose	VER:pres	-
+58	mise	nm	1423	p. 6	à	PRP	PRP
+58	mise	nm	1424	p. 6	la	DET	DET
+58	mise	nm	1425	p. 6	fois	-	-
+58	mise	nm	1426	p. 6	le	DET	DET
+58	mise	nm	1427	p. 6	sujet	-	-
+58	mise	nm	1428	p. 6	percevant	-	-
+58	mise	nm	1429	p. 6	et	CON	CON
+58	mise	nm	1430	p. 6	l'	DET	DET
+58	mise	nm	1431	p. 6	objet	-	-
+58	mise	nm	1432	p. 6	perçu	-	-
+58	mise	nm	1433	p. 6	c'est-à-dire	CON	CON
+58	mise	nm	1434	p. 6	d'	PRP	PRP
+58	mise	nm	1435	p. 6	une	DET	DET
+58	mise	nm	1436	p. 6	part	-	-
+58	mise	nm	1437	p. 6	la	DET	DET
+58	mise	nm	1438	p. 6	monade	-	-
+58	mise	nm	1439	p. 6	son	DET	DET
+58	mise	nm	1440	p. 6	activité	-	-
+58	mise	nm	1441	p. 6	principe	-	-
+58	mise	nm	1442	p. 6	de	PRP	PRP
+58	mise	nm	1443	p. 6	l'	DET	DET
+58	mise	nm	1444	p. 6	activité	-	-
+58	mise	nm	1445	p. 6	des	DET	DET
+58	mise	nm	1446	p. 6	substances	-	-
+58	mise	nm	1447	p. 6	composées	-	-
+58	mise	nm	1448	p. 6	et	CON	CON
+58	mise	nm	1449	p. 6	de	PRP	PRP
+58	mise	nm	1450	p. 6	l'	DET	DET
+58	mise	nm	1451	p. 6	autre	IND	IND
+58	mise	nm	1452	p. 6	la	DET	DET
+58	mise	nm	1453	p. 6	pluralité	-	-
+58	mise	nm	1454	p. 6	des	DET	DET
+58	mise	nm	1455	p. 6	monades	-	-
+58	mise	nm	1456	p. 6	leur	DET	DET
+58	mise	nm	1457	p. 6	état	-	-
+58	mise	nm	1458	p. 6	de	PRP	PRP
+58	mise	nm	1459	p. 6	dépendance	-	-
+58	mise	nm	1460	p. 6	mutuelle	-	-
+59	mise	nm	6999	p. 25	c'	PRO	PRO
+59	mise	nm	7000	p. 25	est	VER:pres	VER:pres
+59	mise	nm	7001	p. 25	ainsi	ADV	ADV
+59	mise	nm	7002	p. 25	que	QUE	QUE
+59	mise	nm	7003	p. 25	l'	PRO	DET
+59	mise	nm	7004	p. 25	envisage	VER:pres	-
+59	mise	nm	7005	p. 25	constamment	ADV	ADV
+59	mise	nm	7006	p. 25	une	DET	DET
+59	mise	nm	7007	p. 25	perception	-	-
+59	mise	nm	7008	p. 25	d'	PRP	PRP
+59	mise	nm	7009	p. 25	ordre	-	-
+59	mise	nm	7010	p. 25	supérieur	-	-
+59	mise	nm	7011	p. 25	et	CON	CON
+59	mise	nm	7012	p. 25	qu'	QUE	QUE
+59	mise	nm	7013	p. 25	elle	PRO	PRO
+59	mise	nm	7014	p. 25	l'	PRO	PRO
+59	mise	nm	7015	p. 25	embrasse	VER:pres	-
+59	mise	nm	7016	p. 25	d'	PRP	PRP
+59	mise	nm	7017	p. 25	une	DET	DET
+59	mise	nm	7018	p. 25	seule	-	-
+59	mise	nm	7019	p. 25	vue	-	-
+60	mise	nm	131020	p. 367	mais	CON	CON
+60	mise	nm	131021	p. 367	l'	DET	DET
+60	mise	nm	131022	p. 367	idée	-	-
+60	mise	nm	131023	p. 367	dominante	-	-
+60	mise	nm	131024	p. 367	est	VER:pres	VER:pres
+60	mise	nm	131025	p. 367	celle	PRO	PRO
+60	mise	nm	131026	p. 367	de	PRP	PRP
+60	mise	nm	131027	p. 367	la	DET	DET
+60	mise	nm	131028	p. 367	nécessité	-	-
+60	mise	nm	131029	p. 367	du	DET	DET
+60	mise	nm	131030	p. 367	sacrifice	-	-
+60	mise	nm	131031	p. 367	en	PRP	PRP
+60	mise	nm	131032	p. 367	lui-même	PRO	PRO
+60	mise	nm	131033	p. 367	avec	PRP	PRP
+60	mise	nm	131034	p. 367	l'	DET	DET
+60	mise	nm	131035	p. 367	intérêt	-	-
+60	mise	nm	131036	p. 367	de	PRP	PRP
+60	mise	nm	131037	p. 367	la	DET	DET
+60	mise	nm	131038	p. 367	chose	-	-
+60	mise	nm	131039	p. 367	publique	-	-
+61	mise	vhf	28426	p. 172	c'	PRO	PRO
+61	mise	vhf	28427	p. 172	est	VER:pres	VER:pres
+61	mise	vhf	28428	p. 172	ce	PRO	PRO
+61	mise	vhf	28429	p. 172	que	QUE	QUE
+61	mise	vhf	28430	p. 172	victor	-	-
+61	mise	vhf	28431	p. 172	hugo	-	-
+61	mise	vhf	28432	p. 172	a	VER:pres	VER:pres
+61	mise	vhf	28433	p. 172	malheureusement	ADV	ADV
+61	mise	vhf	28434	p. 172	ignoré	-	-
+61	mise	vhf	28435	p. 172	dans	PRP	PRP
+61	mise	vhf	28436	p. 172	la	DET	DET
+61	mise	vhf	28437	p. 172	plupart	-	-
+61	mise	vhf	28438	p. 172	de	PRP	PRP
+61	mise	vhf	28439	p. 172	ses	DET	DET
+61	mise	vhf	28440	p. 172	ouvrages	-	-
+61	mise	vhf	28441	p. 172	dont	PRO	PRO
+61	mise	vhf	28442	p. 172	l'	DET	DET
+61	mise	vhf	28443	p. 172	enseignement	-	-
+61	mise	vhf	28444	p. 172	moral	-	-
+61	mise	vhf	28445	p. 172	a	VER:pres	VER:pres
+61	mise	vhf	28446	p. 172	été	VER:pper	VER:pper
+61	mise	vhf	28447	p. 172	on	PRO	PRO
+61	mise	vhf	28448	p. 172	peut	VER:pres	VER:pres
+61	mise	vhf	28449	p. 172	dire	VER:infi	VER:infi
+61	mise	vhf	28450	p. 172	nul	IND	IND
+61	mise	vhf	28451	p. 172	pour	PRP	PRP
+61	mise	vhf	28452	p. 172	cette	DET	DET
+61	mise	vhf	28453	p. 172	raison	-	-
+62	mise	vhf	60654	p. 351	on	PRO	PRO
+62	mise	vhf	60655	p. 351	n'	NEG	NEG
+62	mise	vhf	60656	p. 351	y	PRO	PRO
+62	mise	vhf	60657	p. 351	voit	VER:pres	VER:pres
+62	mise	vhf	60658	p. 351	pas	NEG	NEG
+62	mise	vhf	60659	p. 351	le	DET	DET
+62	mise	vhf	60660	p. 351	point	-	-
+62	mise	vhf	60661	p. 351	noir	-	-
+62	mise	vhf	60662	p. 351	s'	PRO	PRO
+62	mise	vhf	60663	p. 351	y	PRO	PRO
+62	mise	vhf	60664	p. 351	développer	VER:infi	VER:infi
+62	mise	vhf	60665	p. 351	en	PRP	PRP
+62	mise	vhf	60666	p. 351	une	DET	DET
+62	mise	vhf	60667	p. 351	figure	-	-
+62	mise	vhf	60668	p. 351	symbolique	-	-
+62	mise	vhf	60669	p. 351	chargée	-	-
+62	mise	vhf	60670	p. 351	d'	PRP	PRP
+62	mise	vhf	60671	p. 351	une	DET	DET
+62	mise	vhf	60672	p. 351	révélation	-	-
+63	mise	vhf	62467	p. 359	cependant	ADV	ADV
+63	mise	vhf	62468	p. 359	il	PRO	PRO
+63	mise	vhf	62469	p. 359	y	PRO	PRO
+63	mise	vhf	62470	p. 359	a	VER:pres	VER:pres
+63	mise	vhf	62471	p. 359	généralement	ADV	ADV
+63	mise	vhf	62472	p. 359	de	PRP	PRP
+63	mise	vhf	62473	p. 359	l'	DET	DET
+63	mise	vhf	62474	p. 359	utopie	-	-
+63	mise	vhf	62475	p. 359	à	PRP	PRP
+63	mise	vhf	62476	p. 359	demander	VER:infi	VER:infi
+63	mise	vhf	62477	p. 359	que	QUE	QUE
+63	mise	vhf	62478	p. 359	les	DET	DET
+63	mise	vhf	62479	p. 359	grands	-	-
+63	mise	vhf	62480	p. 359	hommes	-	-
+63	mise	vhf	62481	p. 359	réunissent	VER:subp	-
+63	mise	vhf	62482	p. 359	à	PRP	PRP
+63	mise	vhf	62483	p. 359	un	DET	DET
+63	mise	vhf	62484	p. 359	très	ADV	ADV
+63	mise	vhf	62485	p. 359	haut	-	-
+63	mise	vhf	62486	p. 359	degré	-	-
+63	mise	vhf	62487	p. 359	des	DET	DET
+63	mise	vhf	62488	p. 359	qualités	-	-
+63	mise	vhf	62489	p. 359	contraires	-	-
+64	mise	dil	5438	p. 21	c'	PRO	PRO
+64	mise	dil	5439	p. 21	est	VER:pres	VER:pres
+64	mise	dil	5440	p. 21	une	DET	DET
+64	mise	dil	5441	p. 21	sorte	-	-
+64	mise	dil	5442	p. 21	de	PRP	PRP
+64	mise	dil	5443	p. 21	respiration	-	-
+64	mise	dil	5444	p. 21	cosmique	-	-
+64	mise	dil	5445	p. 21	d'	PRP	PRP
+64	mise	dil	5446	p. 21	où	PRO	PRO
+64	mise	dil	5447	p. 21	procède	VER:pres	-
+64	mise	dil	5448	p. 21	l'	DET	DET
+64	mise	dil	5449	p. 21	évolution	-	-
+64	mise	dil	5450	p. 21	divine	-	-
+64	mise	dil	5451	p. 21	sous	PRP	PRP
+64	mise	dil	5452	p. 21	l'	DET	DET
+64	mise	dil	5453	p. 21	action	-	-
+64	mise	dil	5454	p. 21	des	DET	DET
+64	mise	dil	5455	p. 21	contraires	-	-
+65	mise	dil	23565	p. 86	il	PRO	PRO
+65	mise	dil	23566	p. 86	définissait	VER:impf	VER:impf
+65	mise	dil	23567	p. 86	par	PRP	PRP
+65	mise	dil	23568	p. 86	la	DET	DET
+65	mise	dil	23569	p. 86	volonté	-	-
+65	mise	dil	23570	p. 86	et	CON	CON
+65	mise	dil	23571	p. 86	l'	DET	DET
+65	mise	dil	23572	p. 86	entendement	-	-
+65	mise	dil	23573	p. 86	réunis	-	-
+65	mise	dil	23574	p. 86	la	DET	DET
+65	mise	dil	23575	p. 86	notion	-	-
+65	mise	dil	23576	p. 86	d'	PRP	PRP
+65	mise	dil	23577	p. 86	esprit	-	-
+65	mise	dil	23578	p. 86	en	PRP	PRP
+65	mise	dil	23579	p. 86	son	DET	DET
+65	mise	dil	23580	p. 86	sens	-	-
+65	mise	dil	23581	p. 86	le	DET	DET
+65	mise	dil	23582	p. 86	plus	ADV	ADV
+65	mise	dil	23583	p. 86	rigoureux	-	-
+65	mise	dil	23584	p. 86	et	CON	CON
+65	mise	dil	23585	p. 86	dieu	-	-
+65	mise	dil	23586	p. 86	comme	CON	CON
+65	mise	dil	23587	p. 86	l'	DET	DET
+65	mise	dil	23588	p. 86	esprit	-	-
+65	mise	dil	23589	p. 86	parfait	-	-
+65	mise	dil	23590	p. 86	connaissant	-	-
+65	mise	dil	23591	p. 86	toutes	IND	IND
+65	mise	dil	23592	p. 86	choses	-	-
+65	mise	dil	23593	p. 86	et	CON	CON
+65	mise	dil	23594	p. 86	cause	-	-
+65	mise	dil	23595	p. 86	par	PRP	PRP
+65	mise	dil	23596	p. 86	son	DET	DET
+65	mise	dil	23597	p. 86	action	-	-
+65	mise	dil	23598	p. 86	volontaire	-	-
+65	mise	dil	23599	p. 86	de	PRP	PRP
+65	mise	dil	23600	p. 86	la	DET	DET
+65	mise	dil	23601	p. 86	perception	-	-
+65	mise	dil	23602	p. 86	que	QUE	QUE
+65	mise	dil	23603	p. 86	nous	PRO	PRO
+65	mise	dil	23604	p. 86	avons	VER:pres	VER:pres
+65	mise	dil	23605	p. 86	des	DET	DET
+65	mise	dil	23606	p. 86	idées	-	-
+66	mise	dil	46344	p. 165	la	DET	DET
+66	mise	dil	46345	p. 165	force	-	-
+66	mise	dil	46346	p. 165	est	VER:pres	VER:pres
+66	mise	dil	46347	p. 165	une	DET	DET
+66	mise	dil	46348	p. 165	fiction	-	-
+66	mise	dil	46349	p. 165	réaliste	-	-
+66	mise	dil	46350	p. 165	et	CON	CON
+66	mise	dil	46351	p. 165	non	ADV	ADV
+66	mise	dil	46352	p. 165	pas	NEG	NEG
+66	mise	dil	46353	p. 165	la	DET	DET
+66	mise	dil	46354	p. 165	cause	-	-
+66	mise	dil	46355	p. 165	du	DET	DET
+66	mise	dil	46356	p. 165	mouvement	-	-
+66	mise	dil	46357	p. 165	dans	PRP	PRP
+66	mise	dil	46358	p. 165	le	DET	DET
+66	mise	dil	46359	p. 165	sens	-	-
+66	mise	dil	46360	p. 165	purement	ADV	ADV
+66	mise	dil	46361	p. 165	mécanique	-	-
+66	mise	dil	46362	p. 165	de	PRP	PRP
+66	mise	dil	46363	p. 165	ce	DET	DET
+66	mise	dil	46364	p. 165	mot	-	-
+66	mise	dil	46365	p. 165	qu'	QUE	QUE
+66	mise	dil	46366	p. 165	en	PRP	PRP
+66	mise	dil	46367	p. 165	mécanique	-	-
+66	mise	dil	46368	p. 165	rationnelle	-	-
+66	mise	dil	46369	p. 165	on	PRO	PRO
+66	mise	dil	46370	p. 165	regarde	VER:pres	-
+66	mise	dil	46371	p. 165	depuis	PRP	PRP
+66	mise	dil	46372	p. 165	longtemps	ADV	ADV
+66	mise	dil	46373	p. 165	comme	CON	CON
+66	mise	dil	46374	p. 165	ne	NEG	NEG
+66	mise	dil	46375	p. 165	répondant	-	-
+66	mise	dil	46376	p. 165	qu'	QUE	QUE
+66	mise	dil	46377	p. 165	à	PRP	PRP
+66	mise	dil	46378	p. 165	une	DET	DET
+66	mise	dil	46379	p. 165	abstraction	-	-
+66	mise	dil	46380	p. 165	scientifique	-	-
+67	mise	hs	14342	p. 48	protagoras	-	-
+67	mise	hs	14343	p. 48	n'	NEG	NEG
+67	mise	hs	14344	p. 48	aurait	VER:cond	VER:cond
+67	mise	hs	14345	p. 48	pu	-	-
+67	mise	hs	14346	p. 48	en	PRO	PRO
+67	mise	hs	14347	p. 48	soutenir	VER:infi	VER:infi
+67	mise	hs	14348	p. 48	sérieusement	ADV	ADV
+67	mise	hs	14349	p. 48	la	DET	DET
+67	mise	hs	14350	p. 48	thèse	-	-
+67	mise	hs	14351	p. 48	sans	PRP	PRP
+67	mise	hs	14352	p. 48	accorder	VER:infi	VER:infi
+67	mise	hs	14353	p. 48	à	PRP	PRP
+67	mise	hs	14354	p. 48	l'	DET	DET
+67	mise	hs	14355	p. 48	opinion	-	-
+67	mise	hs	14356	p. 48	d'	PRP	PRP
+67	mise	hs	14357	p. 48	un	DET	DET
+67	mise	hs	14358	p. 48	adversaire	-	-
+67	mise	hs	14359	p. 48	autant	ADV	ADV
+67	mise	hs	14360	p. 48	de	PRP	PRP
+67	mise	hs	14361	p. 48	vérité	-	-
+67	mise	hs	14362	p. 48	qu'	QUE	QUE
+67	mise	hs	14363	p. 48	à	PRP	PRP
+67	mise	hs	14364	p. 48	la	DET	DET
+67	mise	hs	14365	p. 48	sienne	PRO	PRO
+67	mise	hs	14366	p. 48	propre	-	-
+67	mise	hs	14367	p. 48	ce	PRO	PRO
+67	mise	hs	14368	p. 48	qui	PRO	PRO
+67	mise	hs	14369	p. 48	eût	VER:subi	VER:subi
+67	mise	hs	14370	p. 48	été	VER:pper	VER:pper
+67	mise	hs	14371	p. 48	la	DET	DET
+67	mise	hs	14372	p. 48	ruine	-	-
+67	mise	hs	14373	p. 48	de	PRP	PRP
+67	mise	hs	14374	p. 48	son	DET	DET
+67	mise	hs	14375	p. 48	enseignement	-	-
+68	mise	hs	20930	p. 69	dieu	-	-
+68	mise	hs	20931	p. 69	a	VER:pres	VER:pres
+68	mise	hs	20932	p. 69	toujours	ADV	ADV
+68	mise	hs	20933	p. 69	été	VER:pper	VER:pper
+68	mise	hs	20934	p. 69	pour	PRP	PRP
+68	mise	hs	20935	p. 69	elle	PRO	PRO
+68	mise	hs	20936	p. 69	l'	DET	DET
+68	mise	hs	20937	p. 69	agent	-	-
+68	mise	hs	20938	p. 69	réel	-	-
+68	mise	hs	20939	p. 69	unique	-	-
+68	mise	hs	20940	p. 69	partout	ADV	ADV
+68	mise	hs	20941	p. 69	où	PRO	PRO
+68	mise	hs	20942	p. 69	se	PRO	PRO
+68	mise	hs	20943	p. 69	doit	VER:pres	VER:pres
+68	mise	hs	20944	p. 69	reconnaître	VER:infi	VER:infi
+68	mise	hs	20945	p. 69	une	DET	DET
+68	mise	hs	20946	p. 69	action	-	-
+68	mise	hs	20947	p. 69	réelle	-	-
+69	mise	hs	122528	p. 401	le	DET	DET
+69	mise	hs	122529	p. 401	sophisme	-	-
+69	mise	hs	122530	p. 401	repose	VER:pres	-
+69	mise	hs	122531	p. 401	sur	PRP	PRP
+69	mise	hs	122532	p. 401	la	DET	DET
+69	mise	hs	122533	p. 401	supposition	-	-
+69	mise	hs	122534	p. 401	que	QUE	QUE
+69	mise	hs	122535	p. 401	l'	DET	DET
+69	mise	hs	122536	p. 401	objet	-	-
+69	mise	hs	122537	p. 401	et	CON	CON
+69	mise	hs	122538	p. 401	le	DET	DET
+69	mise	hs	122539	p. 401	sujet	-	-
+69	mise	hs	122540	p. 401	sont	VER:pres	VER:pres
+69	mise	hs	122541	p. 401	deux	NUM	NUM
+69	mise	hs	122542	p. 401	choses	-	-
+69	mise	hs	122543	p. 401	car	CON	CON
+69	mise	hs	122544	p. 401	il	PRO	PRO
+69	mise	hs	122545	p. 401	en	PRO	PRO
+69	mise	hs	122546	p. 401	faut	VER:pres	VER:pres
+69	mise	hs	122547	p. 401	une	DET	DET
+69	mise	hs	122548	p. 401	troisième	-	-
+69	mise	hs	122549	p. 401	et	CON	CON
+69	mise	hs	122550	p. 401	celle-ci	PRO	PRO
+69	mise	hs	122551	p. 401	fait	VER:pres	-
+69	mise	hs	122552	p. 401	évanouir	VER:infi	VER:infi
+69	mise	hs	122553	p. 401	les	DET	DET
+69	mise	hs	122554	p. 401	deux	NUM	NUM
+69	mise	hs	122555	p. 401	autres	IND	IND
+69	mise	hs	122556	p. 401	en	PRP	PRP
+69	mise	hs	122557	p. 401	les	PRO	PRO
+69	mise	hs	122558	p. 401	identifiant	VER:ppre	VER:ppre
+70	mise	per	93782	p. 296	enfin	ADV	ADV
+70	mise	per	93783	p. 296	la	DET	DET
+70	mise	per	93784	p. 296	solidité	-	-
+70	mise	per	93785	p. 296	la	DET	DET
+70	mise	per	93786	p. 296	dureté	-	-
+70	mise	per	93787	p. 296	la	DET	DET
+70	mise	per	93788	p. 296	résistance	-	-
+70	mise	per	93789	p. 296	sont	VER:pres	VER:pres
+70	mise	per	93790	p. 296	des	DET	DET
+70	mise	per	93791	p. 296	qualités	-	-
+70	mise	per	93792	p. 296	sensibles	-	-
+70	mise	per	93793	p. 296	qui	PRO	PRO
+70	mise	per	93794	p. 296	ne	NEG	NEG
+70	mise	per	93795	p. 296	sauraient	VER:cond	VER:cond
+70	mise	per	93796	p. 296	s'	PRO	PRO
+70	mise	per	93797	p. 296	extérioriser	VER:infi	VER:infi
+70	mise	per	93798	p. 296	sans	PRP	PRP
+70	mise	per	93799	p. 296	supposer	VER:infi	VER:infi
+70	mise	per	93800	p. 296	l'	DET	DET
+70	mise	per	93801	p. 296	étendue	-	-
+70	mise	per	93802	p. 296	et	CON	CON
+70	mise	per	93803	p. 296	le	DET	DET
+70	mise	per	93804	p. 296	mouvement	-	-
+70	mise	per	93805	p. 296	qui	PRO	PRO
+70	mise	per	93806	p. 296	sont	VER:pres	VER:pres
+70	mise	per	93807	p. 296	des	DET	DET
+70	mise	per	93808	p. 296	relations	-	-
+71	mise	per	123808	p. 392	on	PRO	PRO
+71	mise	per	123809	p. 392	a	VER:pres	VER:pres
+71	mise	per	123810	p. 392	d'	PRP	PRP
+71	mise	per	123811	p. 392	abord	ADV	ADV
+71	mise	per	123812	p. 392	imaginé	-	-
+71	mise	per	123813	p. 392	cet	DET	DET
+71	mise	per	123814	p. 392	insensible	-	-
+71	mise	per	123815	p. 392	agent	-	-
+71	mise	per	123816	p. 392	universel	-	-
+71	mise	per	123817	p. 392	comme	CON	CON
+71	mise	per	123818	p. 392	le	DET	DET
+71	mise	per	123819	p. 392	fluide	-	-
+71	mise	per	123820	p. 392	par	PRP	PRP
+71	mise	per	123821	p. 392	excellence	-	-
+71	mise	per	123822	p. 392	et	CON	CON
+71	mise	per	123823	p. 392	comme	CON	CON
+71	mise	per	123824	p. 392	parfaitement	ADV	ADV
+71	mise	per	123825	p. 392	élastique	-	-
+71	mise	per	123826	p. 392	et	CON	CON
+71	mise	per	123827	p. 392	extrêmement	ADV	ADV
+71	mise	per	123828	p. 392	subtil	-	-
+72	mise	per	136317	p. 432	kant	-	-
+72	mise	per	136318	p. 432	entend	VER:pres	-
+72	mise	per	136319	p. 432	par	PRP	PRP
+72	mise	per	136320	p. 432	là	ADV	ADV
+72	mise	per	136321	p. 432	que	QUE	QUE
+72	mise	per	136322	p. 432	l'	DET	DET
+72	mise	per	136323	p. 432	action	-	-
+72	mise	per	136324	p. 432	s'	PRO	PRO
+72	mise	per	136325	p. 432	exerce	VER:pres	-
+72	mise	per	136326	p. 432	indépendamment	ADV	ADV
+72	mise	per	136327	p. 432	du	DET	DET
+72	mise	per	136328	p. 432	fait	-	-
+72	mise	per	136329	p. 432	d'	PRP	PRP
+72	mise	per	136330	p. 432	un	DET	DET
+72	mise	per	136331	p. 432	espace	-	-
+72	mise	per	136332	p. 432	interposé	-	-
+72	mise	per	136333	p. 432	et	CON	CON
+72	mise	per	136334	p. 432	aussi	ADV	ADV
+72	mise	per	136335	p. 432	sans	PRP	PRP
+72	mise	per	136336	p. 432	qu'	QUE	QUE
+72	mise	per	136337	p. 432	aucune	IND	IND
+72	mise	per	136338	p. 432	matière	-	-
+72	mise	per	136339	p. 432	intermédiaire	-	-
+72	mise	per	136340	p. 432	y	PRO	PRO
+72	mise	per	136341	p. 432	puisse	VER:subp	VER:subp
+72	mise	per	136342	p. 432	faire	VER:infi	VER:infi
+72	mise	per	136343	p. 432	obstacle	-	-
+73	mise	de	2534	p. 22	l'	DET	DET
+73	mise	de	2535	p. 22	idée	-	-
+73	mise	de	2536	p. 22	de	PRP	PRP
+73	mise	de	2537	p. 22	l'	DET	DET
+73	mise	de	2538	p. 22	espace	-	-
+73	mise	de	2539	p. 22	est	VER:pres	VER:pres
+73	mise	de	2540	p. 22	comme	CON	CON
+73	mise	de	2541	p. 22	on	PRO	PRO
+73	mise	de	2542	p. 22	disait	VER:impf	VER:impf
+73	mise	de	2543	p. 22	autrefois	ADV	ADV
+73	mise	de	2544	p. 22	une	DET	DET
+73	mise	de	2545	p. 22	idée	-	-
+73	mise	de	2546	p. 22	innée	-	-
+73	mise	de	2547	p. 22	innée	-	-
+73	mise	de	2548	p. 22	comme	CON	CON
+73	mise	de	2549	p. 22	l'	DET	DET
+73	mise	de	2550	p. 22	entendement	-	-
+73	mise	de	2551	p. 22	est	VER:pres	VER:pres
+73	mise	de	2552	p. 22	inné	-	-
+73	mise	de	2553	p. 22	c'est-à-dire	CON	CON
+73	mise	de	2554	p. 22	une	DET	DET
+73	mise	de	2555	p. 22	puissance	-	-
+73	mise	de	2556	p. 22	de	PRP	PRP
+73	mise	de	2557	p. 22	la	DET	DET
+73	mise	de	2558	p. 22	personne	-	-
+73	mise	de	2559	p. 22	humaine	-	-
+73	mise	de	2560	p. 22	née	-	-
+73	mise	de	2561	p. 22	et	CON	CON
+73	mise	de	2562	p. 22	développée	-	-
+73	mise	de	2563	p. 22	dans	PRP	PRP
+73	mise	de	2564	p. 22	les	DET	DET
+73	mise	de	2565	p. 22	conditions	-	-
+73	mise	de	2566	p. 22	de	PRP	PRP
+73	mise	de	2567	p. 22	la	DET	DET
+73	mise	de	2568	p. 22	nature	-	-
+74	mise	de	11140	p. 86	si	CON	CON
+74	mise	de	11141	p. 86	le	DET	DET
+74	mise	de	11142	p. 86	catholicisme	-	-
+74	mise	de	11143	p. 86	devait	VER:impf	VER:impf
+74	mise	de	11144	p. 86	disparaître	VER:infi	VER:infi
+74	mise	de	11145	p. 86	et	CON	CON
+74	mise	de	11146	p. 86	il	PRO	PRO
+74	mise	de	11147	p. 86	n'	NEG	NEG
+74	mise	de	11148	p. 86	est	VER:pres	VER:pres
+74	mise	de	11149	p. 86	pas	NEG	NEG
+74	mise	de	11150	p. 86	près	ADV	ADV
+74	mise	de	11151	p. 86	de	PRP	PRP
+74	mise	de	11152	p. 86	disparaître	VER:infi	VER:infi
+74	mise	de	11153	p. 86	un	DET	DET
+74	mise	de	11154	p. 86	néobouddhisme	-	-
+74	mise	de	11155	p. 86	aurait	VER:cond	VER:cond
+74	mise	de	11156	p. 86	quelques	IND	IND
+74	mise	de	11157	p. 86	chances	-	-
+74	mise	de	11158	p. 86	de	PRP	PRP
+74	mise	de	11159	p. 86	le	PRO	PRO
+74	mise	de	11160	p. 86	remplacer	VER:infi	VER:infi
+74	mise	de	11161	p. 86	un	DET	DET
+74	mise	de	11162	p. 86	néobouddhisme	-	-
+74	mise	de	11163	p. 86	qui	PRO	PRO
+74	mise	de	11164	p. 86	ne	NEG	NEG
+74	mise	de	11165	p. 86	serait	VER:cond	VER:cond
+74	mise	de	11166	p. 86	pas	NEG	NEG
+74	mise	de	11167	p. 86	philosophique	-	-
+75	mise	de	13297	p. 104	on	PRO	PRO
+75	mise	de	13298	p. 104	comprend	VER:pres	VER:pres
+75	mise	de	13299	p. 104	maintenant	ADV	ADV
+75	mise	de	13300	p. 104	le	DET	DET
+75	mise	de	13301	p. 104	danger	-	-
+75	mise	de	13302	p. 104	clérical	-	-
+75	mise	de	13303	p. 104	mais	CON	CON
+75	mise	de	13304	p. 104	on	PRO	PRO
+75	mise	de	13305	p. 104	ne	NEG	NEG
+75	mise	de	13306	p. 104	voudra	VER:futu	VER:futu
+75	mise	de	13307	p. 104	pas	NEG	NEG
+75	mise	de	13308	p. 104	plus	ADV	ADV
+75	mise	de	13309	p. 104	aujourd'hui	ADV	ADV
+75	mise	de	13310	p. 104	qu'	QUE	QUE
+75	mise	de	13311	p. 104	on	PRO	PRO
+75	mise	de	13312	p. 104	ne	NEG	NEG
+75	mise	de	13313	p. 104	l'	PRO	PRO
+75	mise	de	13314	p. 104	a	VER:pres	VER:pres
+75	mise	de	13315	p. 104	voulu	-	-
+75	mise	de	13316	p. 104	en	PRP	PRP
+75	mise	de	13317	p. 104	s'	PRO	PRO
+75	mise	de	13318	p. 104	inféoder	VER:infi	VER:infi
+75	mise	de	13319	p. 104	au	DET	DET
+75	mise	de	13320	p. 104	protestantisme	-	-
+75	mise	de	13321	p. 104	pour	PRP	PRP
+75	mise	de	13322	p. 104	échapper	VER:infi	VER:infi
+75	mise	de	13323	p. 104	au	DET	DET
+75	mise	de	13324	p. 104	papisme	-	-
+76	mise	cdk	61	p. 1	nous	PRO	PRO
+76	mise	cdk	62	p. 1	nommerons	VER:futu	VER:futu
+76	mise	cdk	63	p. 1	pour	PRP	PRP
+76	mise	cdk	64	p. 1	la	DET	DET
+76	mise	cdk	65	p. 1	seconde	-	-
+76	mise	cdk	66	p. 1	la	DET	DET
+76	mise	cdk	67	p. 1	thèse	-	-
+76	mise	cdk	68	p. 1	que	QUE	QUE
+76	mise	cdk	69	p. 1	kant	-	-
+76	mise	cdk	70	p. 1	a	VER:pres	VER:pres
+76	mise	cdk	71	p. 1	formulée	-	-
+76	mise	cdk	72	p. 1	dans	PRP	PRP
+76	mise	cdk	73	p. 1	ce	PRO	PRO
+76	mise	cdk	74	p. 1	qu'	QUE	QUE
+76	mise	cdk	75	p. 1	il	PRO	PRO
+76	mise	cdk	76	p. 1	nommait	VER:impf	VER:impf
+76	mise	cdk	77	p. 1	l'	DET	DET
+76	mise	cdk	78	p. 1	esthétique	-	-
+76	mise	cdk	79	p. 1	transcendantale	-	-
+76	mise	cdk	80	p. 1	mais	CON	CON
+76	mise	cdk	81	p. 1	qui	PRO	PRO
+76	mise	cdk	82	p. 1	est	VER:pres	VER:pres
+76	mise	cdk	83	p. 1	simplement	ADV	ADV
+76	mise	cdk	84	p. 1	le	DET	DET
+76	mise	cdk	85	p. 1	premier	-	-
+76	mise	cdk	86	p. 1	principe	-	-
+76	mise	cdk	87	p. 1	de	PRP	PRP
+76	mise	cdk	88	p. 1	la	DET	DET
+76	mise	cdk	89	p. 1	sensibilité	-	-
+76	mise	cdk	90	p. 1	quand	CON	CON
+76	mise	cdk	91	p. 1	on	PRO	PRO
+76	mise	cdk	92	p. 1	considère	VER:pres	-
+76	mise	cdk	93	p. 1	la	DET	DET
+76	mise	cdk	94	p. 1	perception	-	-
+76	mise	cdk	95	p. 1	chez	PRP	PRP
+76	mise	cdk	96	p. 1	l'	DET	DET
+76	mise	cdk	97	p. 1	être	-	-
+76	mise	cdk	98	p. 1	sensible	-	-
+76	mise	cdk	99	p. 1	et	CON	CON
+76	mise	cdk	100	p. 1	non	ADV	ADV
+76	mise	cdk	101	p. 1	dans	PRP	PRP
+76	mise	cdk	102	p. 1	son	DET	DET
+76	mise	cdk	103	p. 1	objet	-	-
+76	mise	cdk	104	p. 1	projeté	-	-
+76	mise	cdk	105	p. 1	extérieurement	ADV	ADV
+77	mise	cdk	34692	p. 117	ainsi	ADV	ADV
+77	mise	cdk	34693	p. 117	kant	-	-
+77	mise	cdk	34694	p. 117	prend	VER:pres	VER:pres
+77	mise	cdk	34695	p. 117	en	PRP	PRP
+77	mise	cdk	34696	p. 117	compte	-	-
+77	mise	cdk	34697	p. 117	de	PRP	PRP
+77	mise	cdk	34698	p. 117	sa	DET	DET
+77	mise	cdk	34699	p. 117	propre	-	-
+77	mise	cdk	34700	p. 117	nocologie	-	-
+77	mise	cdk	34701	p. 117	métaphysique	-	-
+77	mise	cdk	34702	p. 117	si	CON	CON
+77	mise	cdk	34703	p. 117	ce	DET	DET
+77	mise	cdk	34704	p. 117	mot	-	-
+77	mise	cdk	34705	p. 117	m'	PRO	PRO
+77	mise	cdk	34706	p. 117	est	VER:pres	VER:pres
+77	mise	cdk	34707	p. 117	permis	-	-
+77	mise	cdk	34708	p. 117	les	DET	DET
+77	mise	cdk	34709	p. 117	vues	-	-
+77	mise	cdk	34710	p. 117	infinitistes	-	-
+77	mise	cdk	34711	p. 117	de	PRP	PRP
+77	mise	cdk	34712	p. 117	la	DET	DET
+77	mise	cdk	34713	p. 117	théologie	-	-
+77	mise	cdk	34714	p. 117	de	PRP	PRP
+77	mise	cdk	34715	p. 117	l'	DET	DET
+77	mise	cdk	34716	p. 117	école	-	-
+77	mise	cdk	34717	p. 117	l'	DET	DET
+77	mise	cdk	34718	p. 117	omniprésence	-	-
+77	mise	cdk	34719	p. 117	et	CON	CON
+77	mise	cdk	34720	p. 117	l'	DET	DET
+77	mise	cdk	34721	p. 117	éternité	-	-
+77	mise	cdk	34722	p. 117	indépendantes	-	-
+77	mise	cdk	34723	p. 117	des	DET	DET
+77	mise	cdk	34724	p. 117	relations	-	-
+77	mise	cdk	34725	p. 117	de	PRP	PRP
+77	mise	cdk	34726	p. 117	temps	-	-
+77	mise	cdk	34727	p. 117	et	CON	CON
+77	mise	cdk	34728	p. 117	d'	PRP	PRP
+77	mise	cdk	34729	p. 117	espace	-	-
+77	mise	cdk	34730	p. 117	et	CON	CON
+77	mise	cdk	34731	p. 117	unies	-	-
+77	mise	cdk	34732	p. 117	à	PRP	PRP
+77	mise	cdk	34733	p. 117	la	DET	DET
+77	mise	cdk	34734	p. 117	toute-puissance	-	-
+77	mise	cdk	34735	p. 117	dans	PRP	PRP
+77	mise	cdk	34736	p. 117	la	DET	DET
+77	mise	cdk	34737	p. 117	personne	-	-
+77	mise	cdk	34738	p. 117	de	PRP	PRP
+77	mise	cdk	34739	p. 117	l'	DET	DET
+77	mise	cdk	34740	p. 117	être	-	-
+77	mise	cdk	34741	p. 117	suprême	-	-
+78	mise	cdk	127459	p. 430	il	PRO	PRO
+78	mise	cdk	127460	p. 430	il	PRO	PRO
+78	mise	cdk	127461	p. 430	a	VER:pres	VER:pres
+78	mise	cdk	127462	p. 430	accordé	-	-
+78	mise	cdk	127463	p. 430	au	DET	DET
+78	mise	cdk	127464	p. 430	monde	-	-
+78	mise	cdk	127465	p. 430	phénoménal	-	-
+78	mise	cdk	127466	p. 430	d'	PRP	PRP
+78	mise	cdk	127467	p. 430	être	VER:infi	VER:infi
+78	mise	cdk	127468	p. 430	un	DET	DET
+78	mise	cdk	127469	p. 430	monde	-	-
+78	mise	cdk	127470	p. 430	réel	-	-
+78	mise	cdk	127471	p. 430	parce	CON	CON
+78	mise	cdk	127472	p. 430	qu'	QUE	QUE
+78	mise	cdk	127473	p. 430	il	PRO	PRO
+78	mise	cdk	127474	p. 430	est	VER:pres	VER:pres
+78	mise	cdk	127475	p. 430	perçu	-	-
+78	mise	cdk	127476	p. 430	tout	IND	IND
+78	mise	cdk	127477	p. 430	en	PRP	PRP
+78	mise	cdk	127478	p. 430	n'	NEG	NEG
+78	mise	cdk	127479	p. 430	étant	VER:ppre	VER:ppre
+78	mise	cdk	127480	p. 430	rien	PRO	PRO
+78	mise	cdk	127481	p. 430	en	PRP	PRP
+78	mise	cdk	127482	p. 430	soi	PRO	PRO
+79	epreuve	mpm	74418	p. 186	cela	PRO	PRO
+79	epreuve	mpm	74419	p. 186	présuppose	VER:pres	-
+79	epreuve	mpm	74420	p. 186	de	PRP	PRP
+79	epreuve	mpm	74421	p. 186	grands	-	-
+79	epreuve	mpm	74422	p. 186	changements	-	-
+79	epreuve	mpm	74423	p. 186	en	PRP	PRP
+79	epreuve	mpm	74424	p. 186	l'	DET	DET
+79	epreuve	mpm	74425	p. 186	ordre	-	-
+79	epreuve	mpm	74426	p. 186	des	DET	DET
+79	epreuve	mpm	74427	p. 186	choses	-	-
+79	epreuve	mpm	74428	p. 186	et	CON	CON
+79	epreuve	mpm	74429	p. 186	il	PRO	PRO
+79	epreuve	mpm	74430	p. 186	faudrait	VER:cond	VER:cond
+79	epreuve	mpm	74431	p. 186	que	QUE	QUE
+79	epreuve	mpm	74432	p. 186	tout	IND	IND
+79	epreuve	mpm	74433	p. 186	le	DET	DET
+79	epreuve	mpm	74434	p. 186	monde	-	-
+79	epreuve	mpm	74435	p. 186	ne	NEG	NEG
+79	epreuve	mpm	74436	p. 186	fût	VER:subi	VER:subi
+79	epreuve	mpm	74437	p. 186	qu'	QUE	QUE
+79	epreuve	mpm	74438	p. 186	un	DET	DET
+79	epreuve	mpm	74439	p. 186	paradis	-	-
+79	epreuve	mpm	74440	p. 186	terrestre	-	-
+79	epreuve	mpm	74441	p. 186	ce	PRO	PRO
+79	epreuve	mpm	74442	p. 186	qui	PRO	PRO
+79	epreuve	mpm	74443	p. 186	n'	NEG	NEG
+79	epreuve	mpm	74444	p. 186	est	VER:pres	VER:pres
+79	epreuve	mpm	74445	p. 186	bon	-	-
+79	epreuve	mpm	74446	p. 186	à	PRP	PRP
+79	epreuve	mpm	74447	p. 186	proposer	VER:infi	VER:infi
+79	epreuve	mpm	74448	p. 186	que	QUE	QUE
+79	epreuve	mpm	74449	p. 186	dans	PRP	PRP
+79	epreuve	mpm	74450	p. 186	le	DET	DET
+79	epreuve	mpm	74451	p. 186	pays	-	-
+79	epreuve	mpm	74452	p. 186	des	DET	DET
+79	epreuve	mpm	74453	p. 186	romans	-	-
+80	epreuve	mpm	86857	p. 218	comme	CON	CON
+80	epreuve	mpm	86858	p. 218	un	DET	DET
+80	epreuve	mpm	86859	p. 218	descartes	-	-
+80	epreuve	mpm	86860	p. 218	ou	CON	CON
+80	epreuve	mpm	86861	p. 218	comme	CON	CON
+80	epreuve	mpm	86862	p. 218	un	DET	DET
+80	epreuve	mpm	86863	p. 218	leibnitz	-	-
+80	epreuve	mpm	86864	p. 218	il	PRO	PRO
+80	epreuve	mpm	86865	p. 218	n'	NEG	NEG
+80	epreuve	mpm	86866	p. 218	eut	VER:simp	VER:simp
+80	epreuve	mpm	86867	p. 218	pas	NEG	NEG
+80	epreuve	mpm	86868	p. 218	la	DET	DET
+80	epreuve	mpm	86869	p. 218	force	-	-
+80	epreuve	mpm	86870	p. 218	d'	PRP	PRP
+80	epreuve	mpm	86871	p. 218	esprit	-	-
+80	epreuve	mpm	86872	p. 218	de	PRP	PRP
+80	epreuve	mpm	86873	p. 218	s'	PRO	PRO
+80	epreuve	mpm	86874	p. 218	en	PRO	PRO
+80	epreuve	mpm	86875	p. 218	tenir	VER:infi	VER:infi
+80	epreuve	mpm	86876	p. 218	à	PRP	PRP
+80	epreuve	mpm	86877	p. 218	la	DET	DET
+80	epreuve	mpm	86878	p. 218	vue	-	-
+80	epreuve	mpm	86879	p. 218	du	DET	DET
+80	epreuve	mpm	86880	p. 218	certain	-	-
+80	epreuve	mpm	86881	p. 218	de	PRP	PRP
+80	epreuve	mpm	86882	p. 218	déterminer	VER:infi	VER:infi
+80	epreuve	mpm	86883	p. 218	les	DET	DET
+80	epreuve	mpm	86884	p. 218	limites	-	-
+80	epreuve	mpm	86885	p. 218	de	PRP	PRP
+80	epreuve	mpm	86886	p. 218	l'	DET	DET
+80	epreuve	mpm	86887	p. 218	avenir	-	-
+80	epreuve	mpm	86888	p. 218	et	CON	CON
+80	epreuve	mpm	86889	p. 218	du	DET	DET
+80	epreuve	mpm	86890	p. 218	possible	-	-
+80	epreuve	mpm	86891	p. 218	et	CON	CON
+80	epreuve	mpm	86892	p. 218	de	PRP	PRP
+80	epreuve	mpm	86893	p. 218	s'	PRO	PRO
+80	epreuve	mpm	86894	p. 218	en	PRO	PRO
+80	epreuve	mpm	86895	p. 218	remettre	VER:infi	VER:infi
+80	epreuve	mpm	86896	p. 218	pour	PRP	PRP
+80	epreuve	mpm	86897	p. 218	le	DET	DET
+80	epreuve	mpm	86898	p. 218	reste	-	-
+80	epreuve	mpm	86899	p. 218	à	PRP	PRP
+80	epreuve	mpm	86900	p. 218	l'	DET	DET
+80	epreuve	mpm	86901	p. 218	espoir	-	-
+80	epreuve	mpm	86902	p. 218	à	PRP	PRP
+80	epreuve	mpm	86903	p. 218	la	DET	DET
+80	epreuve	mpm	86904	p. 218	croyance	-	-
+80	epreuve	mpm	86905	p. 218	et	CON	CON
+80	epreuve	mpm	86906	p. 218	à	PRP	PRP
+80	epreuve	mpm	86907	p. 218	la	DET	DET
+80	epreuve	mpm	86908	p. 218	grâce	-	-
+80	epreuve	mpm	86909	p. 218	de	PRP	PRP
+80	epreuve	mpm	86910	p. 218	dieu	-	-
+81	epreuve	mpa	37605	t. I, p. 91	on	PRO	PRO
+81	epreuve	mpa	37606	t. I, p. 91	sait	VER:pres	VER:pres
+81	epreuve	mpa	37607	t. I, p. 91	en	PRP	PRP
+81	epreuve	mpa	37608	t. I, p. 91	effet	-	-
+81	epreuve	mpa	37609	t. I, p. 91	combien	ADV	ADV
+81	epreuve	mpa	37610	t. I, p. 91	les	DET	DET
+81	epreuve	mpa	37611	t. I, p. 91	républiques	-	-
+81	epreuve	mpa	37612	t. I, p. 91	de	PRP	PRP
+81	epreuve	mpa	37613	t. I, p. 91	la	DET	DET
+81	epreuve	mpa	37614	t. I, p. 91	grande-grèce	-	-
+81	epreuve	mpa	37615	t. I, p. 91	et	CON	CON
+81	epreuve	mpa	37616	t. I, p. 91	les	DET	DET
+81	epreuve	mpa	37617	t. I, p. 91	cités	-	-
+81	epreuve	mpa	37618	t. I, p. 91	même	IND	IND
+81	epreuve	mpa	37619	t. I, p. 91	de	PRP	PRP
+81	epreuve	mpa	37620	t. I, p. 91	la	DET	DET
+81	epreuve	mpa	37621	t. I, p. 91	sicile	-	-
+81	epreuve	mpa	37622	t. I, p. 91	où	PRO	PRO
+81	epreuve	mpa	37623	t. I, p. 91	l'	DET	DET
+81	epreuve	mpa	37624	t. I, p. 91	aristocratie	-	-
+81	epreuve	mpa	37625	t. I, p. 91	dut	VER:simp	VER:simp
+81	epreuve	mpa	37626	t. I, p. 91	céder	VER:infi	VER:infi
+81	epreuve	mpa	37627	t. I, p. 91	au	DET	DET
+81	epreuve	mpa	37628	t. I, p. 91	gouvernement	-	-
+81	epreuve	mpa	37629	t. I, p. 91	d'	PRP	PRP
+81	epreuve	mpa	37630	t. I, p. 91	un	DET	DET
+81	epreuve	mpa	37631	t. I, p. 91	seul	-	-
+81	epreuve	mpa	37632	t. I, p. 91	à	PRP	PRP
+81	epreuve	mpa	37633	t. I, p. 91	la	DET	DET
+81	epreuve	mpa	37634	t. I, p. 91	tyrannie	-	-
+81	epreuve	mpa	37635	t. I, p. 91	devinrent	VER:simp	VER:simp
+81	epreuve	mpa	37636	t. I, p. 91	alors	ADV	ADV
+81	epreuve	mpa	37637	t. I, p. 91	florissantes	-	-
+81	epreuve	mpa	37638	t. I, p. 91	sous	PRP	PRP
+81	epreuve	mpa	37639	t. I, p. 91	le	DET	DET
+81	epreuve	mpa	37640	t. I, p. 91	rapport	-	-
+81	epreuve	mpa	37641	t. I, p. 91	des	DET	DET
+81	epreuve	mpa	37642	t. I, p. 91	sciences	-	-
+81	epreuve	mpa	37643	t. I, p. 91	et	CON	CON
+81	epreuve	mpa	37644	t. I, p. 91	des	DET	DET
+81	epreuve	mpa	37645	t. I, p. 91	arts	-	-
+82	epreuve	mpa	276589	t. II, p. 366	l'	DET	DET
+82	epreuve	mpa	276590	t. II, p. 366	école	-	-
+82	epreuve	mpa	276591	t. II, p. 367	des	DET	DET
+82	epreuve	mpa	276592	t. II, p. 367	mathématiciens	-	-
+82	epreuve	mpa	276593	t. II, p. 367	finit	VER:simp	-
+82	epreuve	mpa	276594	t. II, p. 367	par	PRP	PRP
+82	epreuve	mpa	276595	t. II, p. 367	l'	PRO	PRO
+82	epreuve	mpa	276596	t. II, p. 367	emporter	VER:infi	VER:infi
+82	epreuve	mpa	276597	t. II, p. 367	sur	PRP	PRP
+82	epreuve	mpa	276598	t. II, p. 367	les	DET	DET
+82	epreuve	mpa	276599	t. II, p. 367	aveugles	-	-
+82	epreuve	mpa	276600	t. II, p. 367	théories	-	-
+82	epreuve	mpa	276601	t. II, p. 367	d'	PRP	PRP
+82	epreuve	mpa	276602	t. II, p. 367	aristoxène	-	-
+82	epreuve	mpa	276603	t. II, p. 367	et	CON	CON
+82	epreuve	mpa	276604	t. II, p. 367	de	PRP	PRP
+82	epreuve	mpa	276605	t. II, p. 367	ses	DET	DET
+82	epreuve	mpa	276606	t. II, p. 367	élèves	-	-
+82	epreuve	mpa	276607	t. II, p. 367	qui	PRO	PRO
+82	epreuve	mpa	276608	t. II, p. 367	prétendaient	VER:impf	VER:impf
+82	epreuve	mpa	276609	t. II, p. 367	s'	PRO	PRO
+82	epreuve	mpa	276610	t. II, p. 367	appuyer	VER:infi	VER:infi
+82	epreuve	mpa	276611	t. II, p. 367	sur	PRP	PRP
+82	epreuve	mpa	276612	t. II, p. 367	l'	DET	DET
+82	epreuve	mpa	276613	t. II, p. 367	expérience	-	-
+82	epreuve	mpa	276614	t. II, p. 367	et	CON	CON
+82	epreuve	mpa	276615	t. II, p. 367	qui	PRO	PRO
+82	epreuve	mpa	276616	t. II, p. 367	consacraient	VER:impf	VER:impf
+82	epreuve	mpa	276617	t. II, p. 367	l'	DET	DET
+82	epreuve	mpa	276618	t. II, p. 367	arbitraire	-	-
+83	epreuve	mr	6869	p. 26	elle	PRO	PRO
+83	epreuve	mr	6870	p. 26	doit	VER:pres	VER:pres
+83	epreuve	mr	6871	p. 26	pratiquer	VER:infi	VER:infi
+83	epreuve	mr	6872	p. 26	la	DET	DET
+83	epreuve	mr	6873	p. 26	fraternité	-	-
+83	epreuve	mr	6874	p. 26	au	DET	DET
+83	epreuve	mr	6875	p. 26	delà	-	-
+83	epreuve	mr	6876	p. 26	même	IND	IND
+83	epreuve	mr	6877	p. 26	des	DET	DET
+83	epreuve	mr	6878	p. 26	limites	-	-
+83	epreuve	mr	6879	p. 26	de	PRP	PRP
+83	epreuve	mr	6880	p. 26	son	DET	DET
+83	epreuve	mr	6881	p. 26	empire	-	-
+83	epreuve	mr	6882	p. 26	car	CON	CON
+83	epreuve	mr	6883	p. 26	celui	PRO	PRO
+83	epreuve	mr	6884	p. 26	qui	PRO	PRO
+83	epreuve	mr	6885	p. 26	opprime	VER:pres	-
+83	epreuve	mr	6886	p. 26	un	DET	DET
+83	epreuve	mr	6887	p. 26	peuple	-	-
+83	epreuve	mr	6888	p. 26	est	VER:pres	VER:pres
+83	epreuve	mr	6889	p. 26	l'	DET	DET
+83	epreuve	mr	6890	p. 26	ennemi	-	-
+83	epreuve	mr	6891	p. 26	de	PRP	PRP
+83	epreuve	mr	6892	p. 26	tous	IND	IND
+83	epreuve	mr	6893	p. 26	les	DET	DET
+83	epreuve	mr	6894	p. 26	peuples	-	-
+84	epreuve	mr	6969	p. 27	elles	PRO	PRO
+84	epreuve	mr	6970	p. 27	ont	VER:pres	VER:pres
+84	epreuve	mr	6971	p. 27	toujours	ADV	ADV
+84	epreuve	mr	6972	p. 27	été	VER:pper	VER:pper
+84	epreuve	mr	6973	p. 27	vraies	-	-
+84	epreuve	mr	6974	p. 27	les	DET	DET
+84	epreuve	mr	6975	p. 27	vérités	-	-
+84	epreuve	mr	6976	p. 27	que	QUE	QUE
+84	epreuve	mr	6977	p. 27	je	PRO	PRO
+84	epreuve	mr	6978	p. 27	vous	PRO	PRO
+84	epreuve	mr	6979	p. 27	ai	VER:pres	VER:pres
+84	epreuve	mr	6980	p. 27	dites	-	-
+84	epreuve	mr	6981	p. 27	mais	CON	CON
+84	epreuve	mr	6982	p. 27	elles	PRO	PRO
+84	epreuve	mr	6983	p. 27	n'	NEG	NEG
+84	epreuve	mr	6984	p. 27	ont	VER:pres	VER:pres
+84	epreuve	mr	6985	p. 27	pas	NEG	NEG
+84	epreuve	mr	6986	p. 27	toujours	ADV	ADV
+84	epreuve	mr	6987	p. 27	été	VER:pper	VER:pper
+84	epreuve	mr	6988	p. 27	reconnues	-	-
+84	epreuve	mr	6989	p. 27	ou	CON	CON
+84	epreuve	mr	6990	p. 27	pour	PRP	PRP
+84	epreuve	mr	6991	p. 27	mieux	ADV	ADV
+84	epreuve	mr	6992	p. 27	dire	VER:infi	VER:infi
+84	epreuve	mr	6993	p. 27	elles	PRO	PRO
+84	epreuve	mr	6994	p. 27	ne	NEG	NEG
+84	epreuve	mr	6995	p. 27	l'	PRO	PRO
+84	epreuve	mr	6996	p. 27	ont	VER:pres	VER:pres
+84	epreuve	mr	6997	p. 27	jamais	ADV	ADV
+84	epreuve	mr	6998	p. 27	été	VER:pper	VER:pper
+84	epreuve	mr	6999	p. 27	complétement	ADV	ADV
+84	epreuve	mr	7000	p. 27	jusqu'	PRP	PRP
+84	epreuve	mr	7001	p. 27	à	PRP	PRP
+84	epreuve	mr	7002	p. 27	ce	DET	DET
+84	epreuve	mr	7003	p. 27	jour	-	-
+84	epreuve	mr	7004	p. 27	en	PRP	PRP
+84	epreuve	mr	7005	p. 27	aucun	IND	IND
+84	epreuve	mr	7006	p. 27	lieu	-	-
+84	epreuve	mr	7007	p. 27	de	PRP	PRP
+84	epreuve	mr	7008	p. 27	la	DET	DET
+84	epreuve	mr	7009	p. 27	terre	-	-
+85	epreuve	gd	36901	p. 116	dès	PRP	PRP
+85	epreuve	gd	36902	p. 116	aujourd'hui	ADV	ADV
+85	epreuve	gd	36903	p. 116	des	DET	DET
+85	epreuve	gd	36904	p. 116	enfants	-	-
+85	epreuve	gd	36905	p. 116	de	PRP	PRP
+85	epreuve	gd	36906	p. 116	ans	-	-
+85	epreuve	gd	36907	p. 116	qui	PRO	PRO
+85	epreuve	gd	36908	p. 116	lisent	VER:pres	-
+85	epreuve	gd	36909	p. 116	un	DET	DET
+85	epreuve	gd	36910	p. 116	recueil	-	-
+85	epreuve	gd	36911	p. 116	bien	ADV	ADV
+85	epreuve	gd	36912	p. 116	modeste	-	-
+85	epreuve	gd	36913	p. 116	le	DET	DET
+85	epreuve	gd	36914	p. 116	magasin	-	-
+85	epreuve	gd	36915	p. 116	pittoresque	-	-
+85	epreuve	gd	36916	p. 116	sont	VER:pres	VER:pres
+85	epreuve	gd	36917	p. 116	en	PRP	PRP
+85	epreuve	gd	36918	p. 116	état	-	-
+85	epreuve	gd	36919	p. 116	d'	PRP	PRP
+85	epreuve	gd	36920	p. 116	en	PRO	PRO
+85	epreuve	gd	36921	p. 116	remontrer	VER:infi	VER:infi
+85	epreuve	gd	36922	p. 116	à	PRP	PRP
+85	epreuve	gd	36923	p. 116	leurs	DET	DET
+85	epreuve	gd	36924	p. 116	parents	-	-
+85	epreuve	gd	36925	p. 116	sur	PRP	PRP
+85	epreuve	gd	36926	p. 116	le	DET	DET
+85	epreuve	gd	36927	p. 116	système	-	-
+85	epreuve	gd	36928	p. 116	du	DET	DET
+85	epreuve	gd	36929	p. 116	monde	-	-
+86	epreuve	gd	68544	p. 213	comment	ADV	ADV
+86	epreuve	gd	68545	p. 213	distingueriez	VER:cond	-
+86	epreuve	gd	68546	p. 213	vous	PRO	PRO
+86	epreuve	gd	68547	p. 213	d'	PRP	PRP
+86	epreuve	gd	68548	p. 213	ailleurs	ADV	ADV
+86	epreuve	gd	68549	p. 213	après	PRP	PRP
+86	epreuve	gd	68550	p. 213	plusieurs	IND	IND
+86	epreuve	gd	68551	p. 213	générations	-	-
+86	epreuve	gd	68552	p. 213	les	DET	DET
+86	epreuve	gd	68553	p. 213	richesses	-	-
+86	epreuve	gd	68554	p. 213	acquises	-	-
+86	epreuve	gd	68555	p. 213	par	PRP	PRP
+86	epreuve	gd	68556	p. 213	l'	DET	DET
+86	epreuve	gd	68557	p. 213	injustice	-	-
+86	epreuve	gd	68558	p. 213	de	PRP	PRP
+86	epreuve	gd	68559	p. 213	celles	PRO	PRO
+86	epreuve	gd	68560	p. 213	qui	PRO	PRO
+86	epreuve	gd	68561	p. 213	sont	VER:pres	VER:pres
+86	epreuve	gd	68562	p. 213	venues	-	-
+86	epreuve	gd	68563	p. 213	d'	PRP	PRP
+86	epreuve	gd	68564	p. 213	un	DET	DET
+86	epreuve	gd	68565	p. 213	travail	-	-
+86	epreuve	gd	68566	p. 213	honnête	-	-
+87	epreuve	e1a	8430	p. 26	si	CON	CON
+87	epreuve	e1a	8431	p. 26	l'	PRO	PRO
+87	epreuve	e1a	8432	p. 26	on	PRO	PRO
+87	epreuve	e1a	8433	p. 26	entend	VER:pres	-
+87	epreuve	e1a	8434	p. 26	par	PRP	PRP
+87	epreuve	e1a	8435	p. 26	matière	-	-
+87	epreuve	e1a	8436	p. 26	une	DET	DET
+87	epreuve	e1a	8437	p. 26	chose	-	-
+87	epreuve	e1a	8438	p. 26	en	PRP	PRP
+87	epreuve	e1a	8439	p. 26	soi	PRO	PRO
+87	epreuve	e1a	8440	p. 26	étendue	-	-
+87	epreuve	e1a	8441	p. 26	figurée	-	-
+87	epreuve	e1a	8442	p. 26	et	CON	CON
+87	epreuve	e1a	8443	p. 26	divisible	-	-
+87	epreuve	e1a	8444	p. 26	la	DET	DET
+87	epreuve	e1a	8445	p. 26	matière	-	-
+87	epreuve	e1a	8446	p. 26	n'	NEG	NEG
+87	epreuve	e1a	8447	p. 26	existe	VER:pres	VER:pres
+87	epreuve	e1a	8448	p. 26	pas	NEG	NEG
+88	epreuve	e1a	28641	p. 109	il	PRO	PRO
+88	epreuve	e1a	28642	p. 109	en	PRO	PRO
+88	epreuve	e1a	28643	p. 109	est	VER:pres	VER:pres
+88	epreuve	e1a	28644	p. 109	de	PRP	PRP
+88	epreuve	e1a	28645	p. 109	même	IND	IND
+88	epreuve	e1a	28646	p. 109	de	PRP	PRP
+88	epreuve	e1a	28647	p. 109	certaines	IND	IND
+88	epreuve	e1a	28648	p. 109	propositions	-	-
+88	epreuve	e1a	28649	p. 109	moins	ADV	ADV
+88	epreuve	e1a	28650	p. 109	simples	-	-
+88	epreuve	e1a	28651	p. 109	par	PRP	PRP
+88	epreuve	e1a	28652	p. 109	exemple	-	-
+88	epreuve	e1a	28653	p. 109	deux	NUM	NUM
+88	epreuve	e1a	28654	p. 109	choses	-	-
+88	epreuve	e1a	28655	p. 109	identiques	-	-
+88	epreuve	e1a	28656	p. 109	avec	PRP	PRP
+88	epreuve	e1a	28657	p. 109	une	DET	DET
+88	epreuve	e1a	28658	p. 109	troisième	-	-
+88	epreuve	e1a	28659	p. 109	sont	VER:pres	VER:pres
+88	epreuve	e1a	28660	p. 109	identiques	-	-
+88	epreuve	e1a	28661	p. 109	entre	PRP	PRP
+88	epreuve	e1a	28662	p. 109	elles	PRO	PRO
+88	epreuve	e1a	28663	p. 109	car	CON	CON
+88	epreuve	e1a	28664	p. 109	il	PRO	PRO
+88	epreuve	e1a	28665	p. 109	n'	NEG	NEG
+88	epreuve	e1a	28666	p. 109	est	VER:pres	VER:pres
+88	epreuve	e1a	28667	p. 109	pas	NEG	NEG
+88	epreuve	e1a	28668	p. 109	possible	-	-
+88	epreuve	e1a	28669	p. 109	de	PRP	PRP
+88	epreuve	e1a	28670	p. 109	se	PRO	PRO
+88	epreuve	e1a	28671	p. 109	représenter	VER:infi	VER:infi
+88	epreuve	e1a	28672	p. 109	simultanément	ADV	ADV
+88	epreuve	e1a	28673	p. 109	la	DET	DET
+88	epreuve	e1a	28674	p. 109	double	-	-
+88	epreuve	e1a	28675	p. 109	identité	-	-
+88	epreuve	e1a	28676	p. 109	énoncée	-	-
+88	epreuve	e1a	28677	p. 109	dans	PRP	PRP
+88	epreuve	e1a	28678	p. 109	le	DET	DET
+88	epreuve	e1a	28679	p. 109	premier	-	-
+88	epreuve	e1a	28680	p. 109	terme	-	-
+88	epreuve	e1a	28681	p. 109	sans	PRP	PRP
+88	epreuve	e1a	28682	p. 109	se	PRO	PRO
+88	epreuve	e1a	28683	p. 109	représenter	VER:infi	VER:infi
+88	epreuve	e1a	28684	p. 109	la	DET	DET
+88	epreuve	e1a	28685	p. 109	conséquence	-	-
+88	epreuve	e1a	28686	p. 109	exprimée	-	-
+88	epreuve	e1a	28687	p. 109	par	PRP	PRP
+88	epreuve	e1a	28688	p. 109	le	DET	DET
+88	epreuve	e1a	28689	p. 109	second	-	-
+89	epreuve	e2a	148775	p. 539	si	CON	CON
+89	epreuve	e2a	148776	p. 539	l'	PRO	PRO
+89	epreuve	e2a	148777	p. 539	on	PRO	PRO
+89	epreuve	e2a	148778	p. 539	y	PRO	PRO
+89	epreuve	e2a	148779	p. 539	joignait	VER:impf	VER:impf
+89	epreuve	e2a	148780	p. 539	les	DET	DET
+89	epreuve	e2a	148781	p. 539	arts	-	-
+89	epreuve	e2a	148782	p. 539	ce	PRO	PRO
+89	epreuve	e2a	148783	p. 539	qui	PRO	PRO
+89	epreuve	e2a	148784	p. 539	serait	VER:cond	VER:cond
+89	epreuve	e2a	148785	p. 539	l'	DET	DET
+89	epreuve	e2a	148786	p. 539	objet	-	-
+89	epreuve	e2a	148787	p. 539	d'	PRP	PRP
+89	epreuve	e2a	148788	p. 539	un	DET	DET
+89	epreuve	e2a	148789	p. 539	travail	-	-
+89	epreuve	e2a	148790	p. 539	nouveau	-	-
+89	epreuve	e2a	148791	p. 539	on	PRO	PRO
+89	epreuve	e2a	148792	p. 539	pourrait	VER:cond	VER:cond
+89	epreuve	e2a	148793	p. 539	les	PRO	PRO
+89	epreuve	e2a	148794	p. 539	considérer	VER:infi	VER:infi
+89	epreuve	e2a	148795	p. 539	parallèlement	ADV	ADV
+89	epreuve	e2a	148796	p. 539	aux	DET	DET
+89	epreuve	e2a	148797	p. 539	sciences	-	-
+89	epreuve	e2a	148798	p. 539	dont	PRO	PRO
+89	epreuve	e2a	148799	p. 539	ils	PRO	PRO
+89	epreuve	e2a	148800	p. 539	supposent	VER:pres	-
+89	epreuve	e2a	148801	p. 539	toujours	ADV	ADV
+89	epreuve	e2a	148802	p. 539	une	DET	DET
+89	epreuve	e2a	148803	p. 539	application	-	-
+89	epreuve	e2a	148804	p. 539	quelconque	-	-
+89	epreuve	e2a	148805	p. 539	et	CON	CON
+89	epreuve	e2a	148806	p. 539	de	PRP	PRP
+89	epreuve	e2a	148807	p. 539	plus	ADV	ADV
+89	epreuve	e2a	148808	p. 539	comme	CON	CON
+89	epreuve	e2a	148809	p. 539	des	DET	DET
+89	epreuve	e2a	148810	p. 539	dépendances	-	-
+89	epreuve	e2a	148811	p. 539	particulières	-	-
+89	epreuve	e2a	148812	p. 539	des	DET	DET
+89	epreuve	e2a	148813	p. 539	catégories	-	-
+89	epreuve	e2a	148814	p. 539	de	PRP	PRP
+89	epreuve	e2a	148815	p. 539	causalité	-	-
+89	epreuve	e2a	148816	p. 539	et	CON	CON
+89	epreuve	e2a	148817	p. 539	de	PRP	PRP
+89	epreuve	e2a	148818	p. 539	finalité	-	-
+90	epreuve	e2a	185913	p. 676	et	CON	CON
+90	epreuve	e2a	185914	p. 676	il	PRO	PRO
+90	epreuve	e2a	185915	p. 676	disposera	VER:futu	VER:futu
+90	epreuve	e2a	185916	p. 676	des	DET	DET
+90	epreuve	e2a	185917	p. 676	causes	-	-
+90	epreuve	e2a	185918	p. 676	et	CON	CON
+90	epreuve	e2a	185919	p. 676	des	DET	DET
+90	epreuve	e2a	185920	p. 676	fins	-	-
+90	epreuve	e2a	185921	p. 676	de	PRP	PRP
+90	epreuve	e2a	185922	p. 676	notre	DET	DET
+90	epreuve	e2a	185923	p. 676	monde	-	-
+90	epreuve	e2a	185924	p. 676	autant	ADV	ADV
+90	epreuve	e2a	185925	p. 676	que	QUE	QUE
+90	epreuve	e2a	185926	p. 676	le	PRO	PRO
+90	epreuve	e2a	185927	p. 676	permettent	VER:pres	VER:pres
+90	epreuve	e2a	185928	p. 676	la	DET	DET
+90	epreuve	e2a	185929	p. 676	liberté	-	-
+90	epreuve	e2a	185930	p. 676	et	CON	CON
+90	epreuve	e2a	185931	p. 676	l'	DET	DET
+90	epreuve	e2a	185932	p. 676	individualité	-	-
+90	epreuve	e2a	185933	p. 676	des	DET	DET
+90	epreuve	e2a	185934	p. 676	personnes	-	-
+90	epreuve	e2a	185935	p. 676	qui	PRO	PRO
+90	epreuve	e2a	185936	p. 676	ne	NEG	NEG
+90	epreuve	e2a	185937	p. 676	sont	VER:pres	VER:pres
+90	epreuve	e2a	185938	p. 676	pas	NEG	NEG
+90	epreuve	e2a	185939	p. 676	lui	PRO	PRO
+90	epreuve	e2a	185940	p. 676	et	CON	CON
+90	epreuve	e2a	185941	p. 676	les	DET	DET
+90	epreuve	e2a	185942	p. 676	lois	-	-
+90	epreuve	e2a	185943	p. 676	générales	-	-
+90	epreuve	e2a	185944	p. 676	sous	PRP	PRP
+90	epreuve	e2a	185945	p. 676	lesquelles	PRO	PRO
+90	epreuve	e2a	185946	p. 676	il	PRO	PRO
+90	epreuve	e2a	185947	p. 676	se	PRO	PRO
+90	epreuve	e2a	185948	p. 676	représente	VER:pres	-
+90	epreuve	e2a	185949	p. 676	sa	DET	DET
+90	epreuve	e2a	185950	p. 676	propre	-	-
+90	epreuve	e2a	185951	p. 676	existence	-	-
+90	epreuve	e2a	185952	p. 676	enveloppée	-	-
+91	epreuve	e3a	16178	p. LXXIV	mais	CON	CON
+91	epreuve	e3a	16179	p. LXXIV	d'	PRP	PRP
+91	epreuve	e3a	16180	p. LXXIV	un	DET	DET
+91	epreuve	e3a	16181	p. LXXIV	autre	IND	IND
+91	epreuve	e3a	16182	p. LXXIV	côté	-	-
+91	epreuve	e3a	16183	p. LXXIV	relativement	ADV	ADV
+91	epreuve	e3a	16184	p. LXXIV	à	PRP	PRP
+91	epreuve	e3a	16185	p. LXXIV	nous	PRO	PRO
+91	epreuve	e3a	16186	p. LXXIV	bornée	-	-
+91	epreuve	e3a	16187	p. LXXIV	à	PRP	PRP
+91	epreuve	e3a	16188	p. LXXIV	la	DET	DET
+91	epreuve	e3a	16189	p. LXXIV	loi	-	-
+91	epreuve	e3a	16190	p. LXXIV	qui	PRO	PRO
+91	epreuve	e3a	16191	p. LXXIV	nous	PRO	PRO
+91	epreuve	e3a	16192	p. LXXIV	intéresse	VER:pres	-
+91	epreuve	e3a	16193	p. LXXIV	entre	PRP	PRP
+91	epreuve	e3a	16194	p. LXXIV	toutes	IND	IND
+91	epreuve	e3a	16195	p. LXXIV	et	CON	CON
+91	epreuve	e3a	16196	p. LXXIV	dont	PRO	PRO
+91	epreuve	e3a	16197	p. LXXIV	l'	DET	DET
+91	epreuve	e3a	16198	p. LXXIV	extrême	-	-
+91	epreuve	e3a	16199	p. LXXIV	généralisation	-	-
+91	epreuve	e3a	16200	p. LXXIV	n'	NEG	NEG
+91	epreuve	e3a	16201	p. LXXIV	énonce	VER:pres	-
+91	epreuve	e3a	16202	p. LXXIV	jamais	ADV	ADV
+91	epreuve	e3a	16203	p. LXXIV	qu'	QUE	QUE
+91	epreuve	e3a	16204	p. LXXIV	un	DET	DET
+91	epreuve	e3a	16205	p. LXXIV	rapport	-	-
+91	epreuve	e3a	16206	p. LXXIV	et	CON	CON
+91	epreuve	e3a	16207	p. LXXIV	un	DET	DET
+91	epreuve	e3a	16208	p. LXXIV	ordre	-	-
+91	epreuve	e3a	16209	p. LXXIV	et	CON	CON
+91	epreuve	e3a	16210	p. LXXIV	ne	NEG	NEG
+91	epreuve	e3a	16211	p. LXXV	peut	VER:pres	VER:pres
+91	epreuve	e3a	16212	p. LXXV	tomber	VER:infi	VER:infi
+91	epreuve	e3a	16213	p. LXXV	dans	PRP	PRP
+91	epreuve	e3a	16214	p. LXXV	l'	DET	DET
+91	epreuve	e3a	16215	p. LXXV	absolu	-	-
+91	epreuve	e3a	16216	p. LXXV	la	DET	DET
+91	epreuve	e3a	16217	p. LXXV	thèse	-	-
+91	epreuve	e3a	16218	p. LXXV	divine	-	-
+91	epreuve	e3a	16219	p. LXXV	est	VER:pres	VER:pres
+91	epreuve	e3a	16220	p. LXXV	parfaitement	ADV	ADV
+91	epreuve	e3a	16221	p. LXXV	définie	-	-
+91	epreuve	e3a	16222	p. LXXV	et	CON	CON
+91	epreuve	e3a	16223	p. LXXV	déterminée	-	-
+92	epreuve	e3a	65277	p. 179	au	DET	DET
+92	epreuve	e3a	65278	p. 179	contraire	-	-
+92	epreuve	e3a	65279	p. 179	persistons	VER:pres	-
+92	epreuve	e3a	65280	p. 179	nous	PRO	PRO
+92	epreuve	e3a	65281	p. 179	malgré	PRP	PRP
+92	epreuve	e3a	65282	p. 179	les	DET	DET
+92	epreuve	e3a	65283	p. 179	déclarations	-	-
+92	epreuve	e3a	65284	p. 179	des	DET	DET
+92	epreuve	e3a	65285	p. 179	docteurs	-	-
+92	epreuve	e3a	65286	p. 179	à	PRP	PRP
+92	epreuve	e3a	65287	p. 179	regarder	VER:infi	VER:infi
+92	epreuve	e3a	65288	p. 179	comme	CON	CON
+92	epreuve	e3a	65289	p. 179	un	DET	DET
+92	epreuve	e3a	65290	p. 179	mal	-	-
+92	epreuve	e3a	65291	p. 179	positif	-	-
+92	epreuve	e3a	65292	p. 179	inexplicable	-	-
+92	epreuve	e3a	65293	p. 179	l'	DET	DET
+92	epreuve	e3a	65294	p. 179	espèce	-	-
+92	epreuve	e3a	65295	p. 179	des	DET	DET
+92	epreuve	e3a	65296	p. 179	limites	-	-
+92	epreuve	e3a	65297	p. 179	que	QUE	QUE
+92	epreuve	e3a	65298	p. 179	nous	PRO	PRO
+92	epreuve	e3a	65299	p. 179	voyons	VER:pres	VER:pres
+92	epreuve	e3a	65300	p. 179	établie	-	-
+92	epreuve	e3a	65301	p. 179	en	PRP	PRP
+92	epreuve	e3a	65302	p. 179	ce	DET	DET
+92	epreuve	e3a	65303	p. 179	monde	-	-
+93	epreuve	e4a	12877	p. 48	il	PRO	PRO
+93	epreuve	e4a	12878	p. 48	tendra	VER:futu	VER:futu
+93	epreuve	e4a	12879	p. 48	à	PRP	PRP
+93	epreuve	e4a	12880	p. 48	s'	PRO	PRO
+93	epreuve	e4a	12881	p. 48	unir	VER:infi	VER:infi
+93	epreuve	e4a	12882	p. 49	à	PRP	PRP
+93	epreuve	e4a	12883	p. 49	lui	PRO	PRO
+93	epreuve	e4a	12884	p. 49	par	PRP	PRP
+93	epreuve	e4a	12885	p. 49	l'	DET	DET
+93	epreuve	e4a	12886	p. 49	abnégation	-	-
+93	epreuve	e4a	12887	p. 49	par	PRP	PRP
+93	epreuve	e4a	12888	p. 49	le	DET	DET
+93	epreuve	e4a	12889	p. 49	renoncement	-	-
+93	epreuve	e4a	12890	p. 49	à	PRP	PRP
+93	epreuve	e4a	12891	p. 49	la	DET	DET
+93	epreuve	e4a	12892	p. 49	volonté	-	-
+93	epreuve	e4a	12893	p. 49	c'est-à-dire	CON	CON
+93	epreuve	e4a	12894	p. 49	enfin	ADV	ADV
+93	epreuve	e4a	12895	p. 49	par	PRP	PRP
+93	epreuve	e4a	12896	p. 49	l'	DET	DET
+93	epreuve	e4a	12897	p. 49	anéantissement	-	-
+93	epreuve	e4a	12898	p. 49	du	DET	DET
+93	epreuve	e4a	12899	p. 49	moi	-	-
+94	epreuve	e4a	21703	p. 80	par	PRP	PRP
+94	epreuve	e4a	21704	p. 80	tout	IND	IND
+94	epreuve	e4a	21705	p. 80	ce	PRO	PRO
+94	epreuve	e4a	21706	p. 80	qui	PRO	PRO
+94	epreuve	e4a	21707	p. 80	précède	VER:pres	-
+94	epreuve	e4a	21708	p. 80	on	PRO	PRO
+94	epreuve	e4a	21709	p. 80	voit	VER:pres	VER:pres
+94	epreuve	e4a	21710	p. 80	de	PRP	PRP
+94	epreuve	e4a	21711	p. 80	combien	ADV	ADV
+94	epreuve	e4a	21712	p. 80	de	PRP	PRP
+94	epreuve	e4a	21713	p. 80	causes	-	-
+94	epreuve	e4a	21714	p. 80	ou	CON	CON
+94	epreuve	e4a	21715	p. 80	d'	PRP	PRP
+94	epreuve	e4a	21716	p. 80	occasions	-	-
+94	epreuve	e4a	21717	p. 80	ont	VER:pres	VER:pres
+94	epreuve	e4a	21718	p. 80	dû	-	-
+94	epreuve	e4a	21719	p. 80	résulter	VER:infi	VER:infi
+94	epreuve	e4a	21720	p. 80	les	DET	DET
+94	epreuve	e4a	21721	p. 80	scissions	-	-
+94	epreuve	e4a	21722	p. 80	morales	-	-
+94	epreuve	e4a	21723	p. 80	et	CON	CON
+94	epreuve	e4a	21724	p. 80	matérielles	-	-
+94	epreuve	e4a	21725	p. 80	de	PRP	PRP
+94	epreuve	e4a	21726	p. 80	l'	DET	DET
+94	epreuve	e4a	21727	p. 80	humanité	-	-
+94	epreuve	e4a	21728	p. 80	dans	PRP	PRP
+94	epreuve	e4a	21729	p. 80	le	DET	DET
+94	epreuve	e4a	21730	p. 80	développement	-	-
+94	epreuve	e4a	21731	p. 80	de	PRP	PRP
+94	epreuve	e4a	21732	p. 80	la	DET	DET
+94	epreuve	e4a	21733	p. 80	liberté	-	-
+94	epreuve	e4a	21734	p. 80	et	CON	CON
+94	epreuve	e4a	21735	p. 80	de	PRP	PRP
+94	epreuve	e4a	21736	p. 80	combien	ADV	ADV
+94	epreuve	e4a	21737	p. 80	de	PRP	PRP
+94	epreuve	e4a	21738	p. 80	manières	-	-
+94	epreuve	e4a	21739	p. 80	a	VER:pres	VER:pres
+94	epreuve	e4a	21740	p. 80	dû	-	-
+94	epreuve	e4a	21741	p. 80	se	PRO	PRO
+94	epreuve	e4a	21742	p. 80	produire	VER:infi	VER:infi
+94	epreuve	e4a	21743	p. 80	la	DET	DET
+94	epreuve	e4a	21744	p. 81	guerre	-	-
+94	epreuve	e4a	21745	p. 81	une	PRO	PRO
+94	epreuve	e4a	21746	p. 81	des	DET	DET
+94	epreuve	e4a	21747	p. 81	formes	-	-
+94	epreuve	e4a	21748	p. 81	essentielles	-	-
+94	epreuve	e4a	21749	p. 81	du	DET	DET
+94	epreuve	e4a	21750	p. 81	mal	-	-
+95	epreuve	sm	1219	t. I, p. 3	en	PRP	PRP
+95	epreuve	sm	1220	t. I, p. 3	outre	PRP	PRP
+95	epreuve	sm	1221	t. I, p. 3	les	DET	DET
+95	epreuve	sm	1222	t. I, p. 3	règles	-	-
+95	epreuve	sm	1223	t. I, p. 3	de	PRP	PRP
+95	epreuve	sm	1224	t. I, p. 3	la	DET	DET
+95	epreuve	sm	1225	t. I, p. 3	logique	-	-
+95	epreuve	sm	1226	t. I, p. 3	permettent	VER:pres	VER:pres
+95	epreuve	sm	1227	t. I, p. 3	toujours	ADV	ADV
+95	epreuve	sm	1228	t. I, p. 4	de	PRP	PRP
+95	epreuve	sm	1229	t. I, p. 4	ramener	VER:infi	VER:infi
+95	epreuve	sm	1230	t. I, p. 4	une	DET	DET
+95	epreuve	sm	1231	t. I, p. 4	disjonction	-	-
+95	epreuve	sm	1232	t. I, p. 4	de	PRP	PRP
+95	epreuve	sm	1233	t. I, p. 4	cette	DET	DET
+95	epreuve	sm	1234	t. I, p. 4	forme	-	-
+95	epreuve	sm	1235	t. I, p. 4	faire	VER:infi	-
+95	epreuve	sm	1236	t. I, p. 4	cela	PRO	PRO
+95	epreuve	sm	1237	t. I, p. 4	ou	CON	CON
+95	epreuve	sm	1238	t. I, p. 4	faire	VER:infi	VER:infi
+95	epreuve	sm	1239	t. I, p. 4	ceci	PRO	PRO
+95	epreuve	sm	1240	t. I, p. 4	à	PRP	PRP
+95	epreuve	sm	1241	t. I, p. 4	cette	DET	DET
+95	epreuve	sm	1242	t. I, p. 4	autre	IND	IND
+95	epreuve	sm	1243	t. I, p. 4	disjonction	-	-
+95	epreuve	sm	1244	t. I, p. 4	précise	-	-
+95	epreuve	sm	1245	t. I, p. 4	faire	VER:infi	-
+95	epreuve	sm	1246	t. I, p. 4	cela	PRO	PRO
+95	epreuve	sm	1247	t. I, p. 4	ou	CON	CON
+95	epreuve	sm	1248	t. I, p. 4	ne	NEG	NEG
+95	epreuve	sm	1249	t. I, p. 4	pas	NEG	NEG
+95	epreuve	sm	1250	t. I, p. 4	le	PRO	PRO
+95	epreuve	sm	1251	t. I, p. 4	faire	VER:infi	VER:infi
+96	epreuve	sm	133969	t. I, p. 562	d'	PRP	PRP
+96	epreuve	sm	133970	t. I, p. 562	une	DET	DET
+96	epreuve	sm	133971	t. I, p. 562	autre	IND	IND
+96	epreuve	sm	133972	t. I, p. 562	manière	-	-
+96	epreuve	sm	133973	t. I, p. 562	on	PRO	PRO
+96	epreuve	sm	133974	t. I, p. 562	peut	VER:pres	VER:pres
+96	epreuve	sm	133975	t. I, p. 562	se	PRO	PRO
+96	epreuve	sm	133976	t. I, p. 562	placer	VER:infi	VER:infi
+96	epreuve	sm	133977	t. I, p. 562	dans	PRP	PRP
+96	epreuve	sm	133978	t. I, p. 562	les	DET	DET
+96	epreuve	sm	133979	t. I, p. 562	conditions	-	-
+96	epreuve	sm	133980	t. I, p. 562	actuelles	-	-
+96	epreuve	sm	133981	t. I, p. 562	des	DET	DET
+96	epreuve	sm	133982	t. I, p. 562	hommes	-	-
+96	epreuve	sm	133983	t. I, p. 562	sur	PRP	PRP
+96	epreuve	sm	133984	t. I, p. 562	le	DET	DET
+96	epreuve	sm	133985	t. I, p. 562	théâtre	-	-
+96	epreuve	sm	133986	t. I, p. 562	du	DET	DET
+96	epreuve	sm	133987	t. I, p. 562	droit	-	-
+96	epreuve	sm	133988	t. I, p. 562	et	CON	CON
+96	epreuve	sm	133989	t. I, p. 562	du	DET	DET
+96	epreuve	sm	133990	t. I, p. 562	devoir	-	-
+96	epreuve	sm	133991	t. I, p. 562	de	PRP	PRP
+96	epreuve	sm	133992	t. I, p. 562	la	DET	DET
+96	epreuve	sm	133993	t. I, p. 562	division	-	-
+96	epreuve	sm	133994	t. I, p. 562	et	CON	CON
+96	epreuve	sm	133995	t. I, p. 562	de	PRP	PRP
+96	epreuve	sm	133996	t. I, p. 562	la	DET	DET
+96	epreuve	sm	133997	t. I, p. 562	responsabilité	-	-
+96	epreuve	sm	133998	t. I, p. 562	et	CON	CON
+96	epreuve	sm	133999	t. I, p. 562	aussi	ADV	ADV
+96	epreuve	sm	134000	t. I, p. 562	des	DET	DET
+96	epreuve	sm	134001	t. I, p. 562	passions	-	-
+96	epreuve	sm	134002	t. I, p. 562	variables	-	-
+96	epreuve	sm	134003	t. I, p. 562	des	DET	DET
+96	epreuve	sm	134004	t. I, p. 562	erreurs	-	-
+96	epreuve	sm	134005	t. I, p. 563	et	CON	CON
+96	epreuve	sm	134006	t. I, p. 563	des	DET	DET
+96	epreuve	sm	134007	t. I, p. 563	fautes	-	-
+97	epreuve	e1b	34294	t. I, p. 146	développons	VER:impe	-
+97	epreuve	e1b	34295	t. I, p. 146	notre	DET	DET
+97	epreuve	e1b	34296	t. I, p. 146	définition	-	-
+97	epreuve	e1b	34297	t. I, p. 146	comme	CON	CON
+97	epreuve	e1b	34298	t. I, p. 146	représentés	-	-
+97	epreuve	e1b	34299	t. I, p. 146	objectivement	ADV	ADV
+97	epreuve	e1b	34300	t. I, p. 146	les	DET	DET
+97	epreuve	e1b	34301	t. I, p. 146	corps	-	-
+97	epreuve	e1b	34302	t. I, p. 146	sont	VER:pres	VER:pres
+97	epreuve	e1b	34303	t. I, p. 146	des	DET	DET
+97	epreuve	e1b	34304	t. I, p. 146	fonctions	-	-
+97	epreuve	e1b	34305	t. I, p. 146	de	PRP	PRP
+97	epreuve	e1b	34306	t. I, p. 146	l'	DET	DET
+97	epreuve	e1b	34307	t. I, p. 146	espace	-	-
+97	epreuve	e1b	34308	t. I, p. 146	et	CON	CON
+97	epreuve	e1b	34309	t. I, p. 146	du	DET	DET
+97	epreuve	e1b	34310	t. I, p. 146	temps	-	-
+97	epreuve	e1b	34311	t. I, p. 146	conditions	-	-
+97	epreuve	e1b	34312	t. I, p. 146	d'	PRP	PRP
+97	epreuve	e1b	34313	t. I, p. 146	existence	-	-
+97	epreuve	e1b	34314	t. I, p. 146	de	PRP	PRP
+97	epreuve	e1b	34315	t. I, p. 146	tous	IND	IND
+97	epreuve	e1b	34316	t. I, p. 146	les	DET	DET
+97	epreuve	e1b	34317	t. I, p. 146	phénomènes	-	-
+97	epreuve	e1b	34318	t. I, p. 146	et	CON	CON
+97	epreuve	e1b	34319	t. I, p. 146	ces	DET	DET
+97	epreuve	e1b	34320	t. I, p. 146	fonctions	-	-
+97	epreuve	e1b	34321	t. I, p. 146	sont	VER:pres	VER:pres
+97	epreuve	e1b	34322	t. I, p. 146	mathématiques	-	-
+97	epreuve	e1b	34323	t. I, p. 146	c'est-à-dire	CON	CON
+97	epreuve	e1b	34324	t. I, p. 146	exactement	ADV	ADV
+97	epreuve	e1b	34325	t. I, p. 146	mesurables	-	-
+97	epreuve	e1b	34326	t. I, p. 146	et	CON	CON
+97	epreuve	e1b	34327	t. I, p. 146	traductibles	-	-
+97	epreuve	e1b	34328	t. I, p. 146	en	PRP	PRP
+97	epreuve	e1b	34329	t. I, p. 146	équations	-	-
+98	epreuve	e1b	215162	t. II, p. 458	mais	CON	CON
+98	epreuve	e1b	215163	t. II, p. 458	en	PRP	PRP
+98	epreuve	e1b	215164	t. II, p. 458	ne	NEG	NEG
+98	epreuve	e1b	215165	t. II, p. 458	laissant	VER:ppre	VER:ppre
+98	epreuve	e1b	215166	t. II, p. 458	ainsi	ADV	ADV
+98	epreuve	e1b	215167	t. II, p. 458	subsister	VER:infi	VER:infi
+98	epreuve	e1b	215168	t. II, p. 458	aucun	IND	IND
+98	epreuve	e1b	215169	t. II, p. 458	fondement	-	-
+98	epreuve	e1b	215170	t. II, p. 458	de	PRP	PRP
+98	epreuve	e1b	215171	t. II, p. 458	raison	-	-
+98	epreuve	e1b	215172	t. II, p. 458	pour	PRP	PRP
+98	epreuve	e1b	215173	t. II, p. 458	la	DET	DET
+98	epreuve	e1b	215174	t. II, p. 458	définition	-	-
+98	epreuve	e1b	215175	t. II, p. 458	du	DET	DET
+98	epreuve	e1b	215176	t. II, p. 458	rapport	-	-
+98	epreuve	e1b	215177	t. II, p. 458	spécifique	-	-
+98	epreuve	e1b	215178	t. II, p. 458	donnant	VER:ppre	-
+98	epreuve	e1b	215179	t. II, p. 458	la	DET	DET
+98	epreuve	e1b	215180	t. II, p. 458	mesure	-	-
+98	epreuve	e1b	215181	t. II, p. 458	de	PRP	PRP
+98	epreuve	e1b	215182	t. II, p. 458	la	DET	DET
+98	epreuve	e1b	215183	t. II, p. 458	probabilité	-	-
+98	epreuve	e1b	215184	t. II, p. 458	on	PRO	PRO
+98	epreuve	e1b	215185	t. II, p. 458	se	PRO	PRO
+98	epreuve	e1b	215186	t. II, p. 458	prive	VER:pres	-
+98	epreuve	e1b	215187	t. II, p. 458	de	PRP	PRP
+98	epreuve	e1b	215188	t. II, p. 458	toute	IND	IND
+98	epreuve	e1b	215189	t. II, p. 458	ressource	-	-
+98	epreuve	e1b	215190	t. II, p. 458	pour	PRP	PRP
+98	epreuve	e1b	215191	t. II, p. 458	expliquer	VER:infi	VER:infi
+98	epreuve	e1b	215192	t. II, p. 458	et	CON	CON
+98	epreuve	e1b	215193	t. II, p. 458	garantir	VER:infi	VER:infi
+98	epreuve	e1b	215194	t. II, p. 458	le	DET	DET
+98	epreuve	e1b	215195	t. II, p. 458	fait	-	-
+98	epreuve	e1b	215196	t. II, p. 458	empirique	-	-
+98	epreuve	e1b	215197	t. II, p. 458	de	PRP	PRP
+98	epreuve	e1b	215198	t. II, p. 458	l'	DET	DET
+98	epreuve	e1b	215199	t. II, p. 458	établissement	-	-
+98	epreuve	e1b	215200	t. II, p. 458	des	DET	DET
+98	epreuve	e1b	215201	t. II, p. 458	moyennes	-	-
+98	epreuve	e1b	215202	t. II, p. 458	et	CON	CON
+98	epreuve	e1b	215203	t. II, p. 458	de	PRP	PRP
+98	epreuve	e1b	215204	t. II, p. 458	la	DET	DET
+98	epreuve	e1b	215205	t. II, p. 458	neutralisation	-	-
+98	epreuve	e1b	215206	t. II, p. 458	des	DET	DET
+98	epreuve	e1b	215207	t. II, p. 458	causes	-	-
+98	epreuve	e1b	215208	t. II, p. 458	indépendantes	-	-
+99	epreuve	e2b	42017	t. I, p. 191	on	PRO	PRO
+99	epreuve	e2b	42018	t. I, p. 191	ne	NEG	NEG
+99	epreuve	e2b	42019	t. I, p. 191	peut	VER:pres	VER:pres
+99	epreuve	e2b	42020	t. I, p. 191	que	QUE	QUE
+99	epreuve	e2b	42021	t. I, p. 191	louer	VER:infi	VER:infi
+99	epreuve	e2b	42022	t. I, p. 191	la	DET	DET
+99	epreuve	e2b	42023	t. I, p. 191	conclusion	-	-
+99	epreuve	e2b	42024	t. I, p. 191	d'	PRP	PRP
+99	epreuve	e2b	42025	t. I, p. 191	un	DET	DET
+99	epreuve	e2b	42026	t. I, p. 191	auteur	-	-
+99	epreuve	e2b	42027	t. I, p. 191	qui	PRO	PRO
+99	epreuve	e2b	42028	t. I, p. 191	a	VER:pres	VER:pres
+99	epreuve	e2b	42029	t. I, p. 191	le	DET	DET
+99	epreuve	e2b	42030	t. I, p. 192	sentiment	-	-
+99	epreuve	e2b	42031	t. I, p. 192	si	ADV	ADV
+99	epreuve	e2b	42032	t. I, p. 192	profond	-	-
+99	epreuve	e2b	42033	t. I, p. 192	de	PRP	PRP
+99	epreuve	e2b	42034	t. I, p. 192	la	DET	DET
+99	epreuve	e2b	42035	t. I, p. 192	poésie	-	-
+99	epreuve	e2b	42036	t. I, p. 192	créatrice	-	-
+99	epreuve	e2b	42037	t. I, p. 192	des	DET	DET
+99	epreuve	e2b	42038	t. I, p. 192	langues	-	-
+99	epreuve	e2b	42039	t. I, p. 192	et	CON	CON
+99	epreuve	e2b	42040	t. I, p. 192	que	QUE	QUE
+99	epreuve	e2b	42041	t. I, p. 192	la	DET	DET
+99	epreuve	e2b	42042	t. I, p. 192	sécheresse	-	-
+99	epreuve	e2b	42043	t. I, p. 192	croissante	-	-
+99	epreuve	e2b	42044	t. I, p. 192	du	DET	DET
+99	epreuve	e2b	42045	t. I, p. 192	temps	-	-
+99	epreuve	e2b	42046	t. I, p. 192	présent	-	-
+99	epreuve	e2b	42047	t. I, p. 192	serait	VER:cond	VER:cond
+99	epreuve	e2b	42048	t. I, p. 192	bien	ADV	ADV
+99	epreuve	e2b	42049	t. I, p. 192	faite	-	-
+99	epreuve	e2b	42050	t. I, p. 192	pour	PRP	PRP
+99	epreuve	e2b	42051	t. I, p. 192	rebuter	VER:infi	VER:infi
+100	epreuve	e2b	111729	t. II, p. 86	loin	ADV	ADV
+100	epreuve	e2b	111730	t. II, p. 86	donc	CON	CON
+100	epreuve	e2b	111731	t. II, p. 86	que	QUE	QUE
+100	epreuve	e2b	111732	t. II, p. 86	la	DET	DET
+100	epreuve	e2b	111733	t. II, p. 86	causalité	-	-
+100	epreuve	e2b	111734	t. II, p. 86	soit	VER:subp	VER:subp
+100	epreuve	e2b	111735	t. II, p. 86	moins	ADV	ADV
+100	epreuve	e2b	111736	t. II, p. 86	obscure	-	-
+100	epreuve	e2b	111737	t. II, p. 86	dans	PRP	PRP
+100	epreuve	e2b	111738	t. II, p. 86	l'	DET	DET
+100	epreuve	e2b	111739	t. II, p. 86	hypothèse	-	-
+100	epreuve	e2b	111740	t. II, p. 86	nécessitaire	-	-
+100	epreuve	e2b	111741	t. II, p. 86	que	QUE	QUE
+100	epreuve	e2b	111742	t. II, p. 86	dans	PRP	PRP
+100	epreuve	e2b	111743	t. II, p. 86	celle	PRO	PRO
+100	epreuve	e2b	111744	t. II, p. 86	de	PRP	PRP
+100	epreuve	e2b	111745	t. II, p. 86	la	DET	DET
+100	epreuve	e2b	111746	t. II, p. 86	liberté	-	-
+100	epreuve	e2b	111747	t. II, p. 86	on	PRO	PRO
+100	epreuve	e2b	111748	t. II, p. 86	peut	VER:pres	VER:pres
+100	epreuve	e2b	111749	t. II, p. 86	dire	VER:infi	VER:infi
+100	epreuve	e2b	111750	t. II, p. 86	qu'	QUE	QUE
+100	epreuve	e2b	111751	t. II, p. 86	elle	PRO	PRO
+100	epreuve	e2b	111752	t. II, p. 86	s'	PRO	PRO
+100	epreuve	e2b	111753	t. II, p. 86	y	PRO	PRO
+100	epreuve	e2b	111754	t. II, p. 86	efface	VER:pres	-
+100	epreuve	e2b	111755	t. II, p. 86	entièrement	ADV	ADV
+100	epreuve	e2b	111756	t. II, p. 86	car	CON	CON
+100	epreuve	e2b	111757	t. II, p. 86	alors	ADV	ADV
+100	epreuve	e2b	111758	t. II, p. 86	tout	IND	IND
+100	epreuve	e2b	111759	t. II, p. 86	est	VER:pres	VER:pres
+100	epreuve	e2b	111760	t. II, p. 86	et	CON	CON
+100	epreuve	e2b	111761	t. II, p. 86	rien	PRO	PRO
+100	epreuve	e2b	111762	t. II, p. 86	ne	NEG	NEG
+100	epreuve	e2b	111763	t. II, p. 86	commence	VER:pres	-
+101	epreuve	uch	2381	p. XI	nous	PRO	PRO
+101	epreuve	uch	2382	p. XI	avons	VER:pres	VER:pres
+101	epreuve	uch	2383	p. XI	demandé	-	-
+101	epreuve	uch	2384	p. XI	des	DET	DET
+101	epreuve	uch	2385	p. XI	prodiges	-	-
+101	epreuve	uch	2386	p. XI	on	PRO	PRO
+101	epreuve	uch	2387	p. XI	nous	PRO	PRO
+101	epreuve	uch	2388	p. XI	a	VER:pres	VER:pres
+101	epreuve	uch	2389	p. XI	rendu	-	-
+101	epreuve	uch	2390	p. XI	les	DET	DET
+101	epreuve	uch	2391	p. XI	miracles	-	-
+101	epreuve	uch	2392	p. XI	le	DET	DET
+101	epreuve	uch	2393	p. XI	miracle	-	-
+101	epreuve	uch	2394	p. XI	des	DET	DET
+101	epreuve	uch	2395	p. XI	voûtes	-	-
+101	epreuve	uch	2396	p. XI	gothiques	-	-
+101	epreuve	uch	2397	p. XI	a	VER:pres	VER:pres
+101	epreuve	uch	2398	p. XI	remis	-	-
+101	epreuve	uch	2399	p. XI	en	PRP	PRP
+101	epreuve	uch	2400	p. XI	faveur	-	-
+101	epreuve	uch	2401	p. XI	celui	PRO	PRO
+101	epreuve	uch	2402	p. XI	des	DET	DET
+101	epreuve	uch	2403	p. XI	sacrements	-	-
+101	epreuve	uch	2404	p. XI	et	CON	CON
+101	epreuve	uch	2405	p. XI	des	DET	DET
+101	epreuve	uch	2406	p. XI	créations	-	-
+101	epreuve	uch	2407	p. XI	épiscopales	-	-
+101	epreuve	uch	2408	p. XI	et	CON	CON
+101	epreuve	uch	2409	p. XI	monacales	-	-
+101	epreuve	uch	2410	p. XI	et	CON	CON
+101	epreuve	uch	2411	p. XI	tout	IND	IND
+101	epreuve	uch	2412	p. XI	le	DET	DET
+101	epreuve	uch	2413	p. XI	cortége	-	-
+101	epreuve	uch	2414	p. XI	tant	ADV	ADV
+101	epreuve	uch	2415	p. XI	gracieux	-	-
+101	epreuve	uch	2416	p. XI	que	QUE	QUE
+101	epreuve	uch	2417	p. XI	bouffon	-	-
+101	epreuve	uch	2418	p. XI	des	DET	DET
+101	epreuve	uch	2419	p. XI	revenants	-	-
+101	epreuve	uch	2420	p. XI	de	PRP	PRP
+101	epreuve	uch	2421	p. XI	la	DET	DET
+101	epreuve	uch	2422	p. XI	légende	-	-
+101	epreuve	uch	2423	p. XI	dorée	-	-
+102	epreuve	uch	47706	p. 132	on	PRO	PRO
+102	epreuve	uch	47707	p. 132	y	PRO	PRO
+102	epreuve	uch	47708	p. 132	voyait	VER:impf	VER:impf
+102	epreuve	uch	47709	p. 132	enfin	ADV	ADV
+102	epreuve	uch	47710	p. 132	comme	CON	CON
+102	epreuve	uch	47711	p. 132	délégués	-	-
+102	epreuve	uch	47712	p. 132	des	DET	DET
+102	epreuve	uch	47713	p. 132	intérêts	-	-
+102	epreuve	uch	47714	p. 132	commerciaux	-	-
+102	epreuve	uch	47715	p. 132	un	DET	DET
+102	epreuve	uch	47716	p. 132	certain	IND	IND
+102	epreuve	uch	47717	p. 132	nombre	-	-
+102	epreuve	uch	47718	p. 132	d'	PRP	PRP
+102	epreuve	uch	47719	p. 132	affranchis	-	-
+102	epreuve	uch	47720	p. 132	et	CON	CON
+102	epreuve	uch	47721	p. 132	des	DET	DET
+102	epreuve	uch	47722	p. 132	plus	ADV	ADV
+102	epreuve	uch	47723	p. 132	nouveaux	-	-
+102	epreuve	uch	47724	p. 132	au	DET	DET
+102	epreuve	uch	47725	p. 132	grand	-	-
+102	epreuve	uch	47726	p. 132	scandale	-	-
+102	epreuve	uch	47727	p. 132	de	PRP	PRP
+102	epreuve	uch	47728	p. 132	ceux	PRO	PRO
+102	epreuve	uch	47729	p. 132	des	DET	DET
+102	epreuve	uch	47730	p. 132	sénateurs	-	-
+102	epreuve	uch	47731	p. 132	qui	PRO	PRO
+102	epreuve	uch	47732	p. 132	résistaient	VER:impf	VER:impf
+102	epreuve	uch	47733	p. 132	au	DET	DET
+102	epreuve	uch	47734	p. 132	mouvement	-	-
+102	epreuve	uch	47735	p. 132	général	-	-
+102	epreuve	uch	47736	p. 132	des	DET	DET
+102	epreuve	uch	47737	p. 132	esprits	-	-
+103	epreuve	hum	25923	p. 31	donc	CON	CON
+103	epreuve	hum	25924	p. 31	pour	PRP	PRP
+103	epreuve	hum	25925	p. 31	savoir	VER:infi	VER:infi
+103	epreuve	hum	25926	p. 31	si	CON	CON
+103	epreuve	hum	25927	p. 31	l'	DET	DET
+103	epreuve	hum	25928	p. 31	abstraction	-	-
+103	epreuve	hum	25929	p. 31	implique	VER:pres	-
+103	epreuve	hum	25930	p. 31	une	DET	DET
+103	epreuve	hum	25931	p. 31	séparation	-	-
+103	epreuve	hum	25932	p. 31	nous	PRO	PRO
+103	epreuve	hum	25933	p. 31	n'	NEG	NEG
+103	epreuve	hum	25934	p. 31	avons	VER:pres	VER:pres
+103	epreuve	hum	25935	p. 31	besoin	-	-
+103	epreuve	hum	25936	p. 31	que	QUE	QUE
+103	epreuve	hum	25937	p. 31	de	PRP	PRP
+103	epreuve	hum	25938	p. 31	la	PRO	PRO
+103	epreuve	hum	25939	p. 31	considérer	VER:infi	VER:infi
+103	epreuve	hum	25940	p. 31	à	PRP	PRP
+103	epreuve	hum	25941	p. 31	ce	DET	DET
+103	epreuve	hum	25942	p. 31	point	-	-
+103	epreuve	hum	25943	p. 31	de	PRP	PRP
+103	epreuve	hum	25944	p. 31	vue	-	-
+103	epreuve	hum	25945	p. 31	et	CON	CON
+103	epreuve	hum	25946	p. 31	d'	PRP	PRP
+103	epreuve	hum	25947	p. 31	examiner	VER:infi	VER:infi
+103	epreuve	hum	25948	p. 31	si	CON	CON
+103	epreuve	hum	25949	p. 31	toutes	IND	IND
+103	epreuve	hum	25950	p. 31	les	DET	DET
+103	epreuve	hum	25951	p. 31	particularités	-	-
+103	epreuve	hum	25952	p. 31	dont	PRO	PRO
+103	epreuve	hum	25953	p. 31	nous	PRO	PRO
+103	epreuve	hum	25954	p. 31	faisons	VER:pres	VER:pres
+103	epreuve	hum	25955	p. 31	abstraction	-	-
+103	epreuve	hum	25956	p. 31	dans	PRP	PRP
+103	epreuve	hum	25957	p. 31	nos	DET	DET
+103	epreuve	hum	25958	p. 31	idées	-	-
+103	epreuve	hum	25959	p. 31	générales	-	-
+103	epreuve	hum	25960	p. 31	sont	VER:pres	VER:pres
+103	epreuve	hum	25961	p. 31	discernables	-	-
+103	epreuve	hum	25962	p. 31	et	CON	CON
+103	epreuve	hum	25963	p. 31	différentes	-	-
+103	epreuve	hum	25964	p. 31	de	PRP	PRP
+103	epreuve	hum	25965	p. 31	celles	PRO	PRO
+103	epreuve	hum	25966	p. 31	que	QUE	QUE
+103	epreuve	hum	25967	p. 31	nous	PRO	PRO
+103	epreuve	hum	25968	p. 31	y	PRO	PRO
+103	epreuve	hum	25969	p. 31	retenons	VER:pres	-
+103	epreuve	hum	25970	p. 31	comme	CON	CON
+103	epreuve	hum	25971	p. 31	éléments	-	-
+103	epreuve	hum	25972	p. 31	essentiels	-	-
+104	epreuve	hum	182538	p. 551	les	DET	DET
+104	epreuve	hum	182539	p. 551	récompenses	-	-
+104	epreuve	hum	182540	p. 551	et	CON	CON
+104	epreuve	hum	182541	p. 551	les	DET	DET
+104	epreuve	hum	182542	p. 551	punitions	-	-
+104	epreuve	hum	182543	p. 551	seront	VER:futu	VER:futu
+104	epreuve	hum	182544	p. 551	distribuées	-	-
+104	epreuve	hum	182545	p. 551	avec	PRP	PRP
+104	epreuve	hum	182546	p. 551	moins	ADV	ADV
+104	epreuve	hum	182547	p. 551	de	PRP	PRP
+104	epreuve	hum	182548	p. 551	partialité	-	-
+104	epreuve	hum	182549	p. 551	cela	PRO	PRO
+104	epreuve	hum	182550	p. 551	prouve	VER:pres	-
+104	epreuve	hum	182551	p. 551	une	DET	DET
+104	epreuve	hum	182552	p. 551	justice	-	-
+104	epreuve	hum	182553	p. 551	et	CON	CON
+104	epreuve	hum	182554	p. 551	une	DET	DET
+104	epreuve	hum	182555	p. 551	équité	-	-
+104	epreuve	hum	182556	p. 551	supérieure	-	-
+105	epreuve	esq	151507	t. I, p. 355	mais	CON	CON
+105	epreuve	esq	151508	t. I, p. 355	après	PRP	PRP
+105	epreuve	esq	151509	t. I, p. 355	s'	PRO	PRO
+105	epreuve	esq	151510	t. I, p. 355	être	VER:infi	VER:infi
+105	epreuve	esq	151511	t. I, p. 355	ainsi	ADV	ADV
+105	epreuve	esq	151512	t. I, p. 355	réduit	-	-
+105	epreuve	esq	151513	t. I, p. 355	comme	CON	CON
+105	epreuve	esq	151514	t. I, p. 355	aristippe	-	-
+105	epreuve	esq	151515	t. I, p. 355	aux	DET	DET
+105	epreuve	esq	151516	t. I, p. 355	impressions	-	-
+105	epreuve	esq	151517	t. I, p. 355	individuelles	-	-
+105	epreuve	esq	151518	t. I, p. 355	il	PRO	PRO
+105	epreuve	esq	151519	t. I, p. 355	prend	VER:pres	VER:pres
+105	epreuve	esq	151520	t. I, p. 355	le	DET	DET
+105	epreuve	esq	151521	t. I, p. 355	contre-pied	-	-
+105	epreuve	esq	151522	t. I, p. 355	pour	PRP	PRP
+105	epreuve	esq	151523	t. I, p. 355	en	PRO	PRO
+105	epreuve	esq	151524	t. I, p. 355	juger	VER:infi	VER:infi
+106	epreuve	esq	238870	t. II, p. 55	mais	CON	CON
+106	epreuve	esq	238871	t. II, p. 55	il	PRO	PRO
+106	epreuve	esq	238872	t. II, p. 55	faut	VER:pres	VER:pres
+106	epreuve	esq	238873	t. II, p. 55	avouer	VER:infi	VER:infi
+106	epreuve	esq	238874	t. II, p. 55	que	QUE	QUE
+106	epreuve	esq	238875	t. II, p. 55	pascal	-	-
+106	epreuve	esq	238876	t. II, p. 55	est	VER:pres	VER:pres
+106	epreuve	esq	238877	t. II, p. 55	plus	ADV	ADV
+106	epreuve	esq	238878	t. II, p. 55	avancé	-	-
+106	epreuve	esq	238879	t. II, p. 55	s'	CON	CON
+106	epreuve	esq	238880	t. II, p. 55	il	PRO	PRO
+106	epreuve	esq	238881	t. II, p. 55	parvient	VER:pres	-
+106	epreuve	esq	238882	t. II, p. 55	à	PRP	PRP
+106	epreuve	esq	238883	t. II, p. 55	imprimer	VER:infi	VER:infi
+106	epreuve	esq	238884	t. II, p. 55	par	PRP	PRP
+106	epreuve	esq	238885	t. II, p. 55	la	DET	DET
+106	epreuve	esq	238886	t. II, p. 55	peur	-	-
+106	epreuve	esq	238887	t. II, p. 55	appuyée	-	-
+106	epreuve	esq	238888	t. II, p. 55	d'	PRP	PRP
+106	epreuve	esq	238889	t. II, p. 55	un	DET	DET
+106	epreuve	esq	238890	t. II, p. 55	raisonnement	-	-
+106	epreuve	esq	238891	t. II, p. 55	mathématique	-	-
+106	epreuve	esq	238892	t. II, p. 55	la	DET	DET
+106	epreuve	esq	238893	t. II, p. 55	nécessité	-	-
+106	epreuve	esq	238894	t. II, p. 55	du	DET	DET
+106	epreuve	esq	238895	t. II, p. 55	pari	-	-
+106	epreuve	esq	238896	t. II, p. 55	dans	PRP	PRP
+106	epreuve	esq	238897	t. II, p. 55	l'	DET	DET
+106	epreuve	esq	238898	t. II, p. 55	âme	-	-
+106	epreuve	esq	238899	t. II, p. 55	du	DET	DET
+106	epreuve	esq	238900	t. II, p. 55	pyrrhonien	-	-
+107	epreuve	ber	20511	p. 51	dixièmement	ADV	ADV
+107	epreuve	ber	20512	p. 51	on	PRO	PRO
+107	epreuve	ber	20513	p. 51	demandera	VER:futu	VER:futu
+107	epreuve	ber	20514	p. 51	à	PRP	PRP
+107	epreuve	ber	20515	p. 51	quoi	PRO	PRO
+107	epreuve	ber	20516	p. 51	servent	VER:pres	-
+107	epreuve	ber	20517	p. 51	la	DET	DET
+107	epreuve	ber	20518	p. 51	curieuse	-	-
+107	epreuve	ber	20519	p. 51	organisation	-	-
+107	epreuve	ber	20520	p. 51	des	DET	DET
+107	epreuve	ber	20521	p. 51	plantes	-	-
+107	epreuve	ber	20522	p. 51	et	CON	CON
+107	epreuve	ber	20523	p. 51	le	DET	DET
+107	epreuve	ber	20524	p. 51	mécanisme	-	-
+107	epreuve	ber	20525	p. 51	vital	-	-
+107	epreuve	ber	20526	p. 51	dans	PRP	PRP
+107	epreuve	ber	20527	p. 51	les	DET	DET
+107	epreuve	ber	20528	p. 51	parties	-	-
+107	epreuve	ber	20529	p. 51	des	DET	DET
+107	epreuve	ber	20530	p. 51	animaux	-	-
+107	epreuve	ber	20531	p. 51	les	DET	DET
+107	epreuve	ber	20532	p. 51	végétaux	-	-
+107	epreuve	ber	20533	p. 51	ne	NEG	NEG
+107	epreuve	ber	20534	p. 51	pourraient	VER:cond	VER:cond
+107	epreuve	ber	20535	p. 51	ils	PRO	PRO
+107	epreuve	ber	20536	p. 51	croître	VER:infi	VER:infi
+107	epreuve	ber	20537	p. 51	et	CON	CON
+107	epreuve	ber	20538	p. 51	produire	VER:infi	VER:infi
+107	epreuve	ber	20539	p. 51	leurs	DET	DET
+107	epreuve	ber	20540	p. 51	feuilles	-	-
+107	epreuve	ber	20541	p. 51	et	CON	CON
+107	epreuve	ber	20542	p. 51	leurs	DET	DET
+107	epreuve	ber	20543	p. 51	fleurs	-	-
+107	epreuve	ber	20544	p. 51	les	DET	DET
+107	epreuve	ber	20545	p. 51	animaux	-	-
+107	epreuve	ber	20546	p. 51	accomplir	VER:infi	VER:infi
+107	epreuve	ber	20547	p. 51	tous	IND	IND
+107	epreuve	ber	20548	p. 51	leurs	DET	DET
+107	epreuve	ber	20549	p. 51	mouvements	-	-
+107	epreuve	ber	20550	p. 51	sans	PRP	PRP
+107	epreuve	ber	20551	p. 51	toute	IND	IND
+107	epreuve	ber	20552	p. 51	cette	DET	DET
+107	epreuve	ber	20553	p. 51	variété	-	-
+107	epreuve	ber	20554	p. 51	des	DET	DET
+107	epreuve	ber	20555	p. 51	parties	-	-
+107	epreuve	ber	20556	p. 51	internes	-	-
+107	epreuve	ber	20557	p. 51	si	ADV	ADV
+107	epreuve	ber	20558	p. 51	ingénieusement	ADV	ADV
+107	epreuve	ber	20559	p. 51	imaginées	-	-
+107	epreuve	ber	20560	p. 51	et	CON	CON
+107	epreuve	ber	20561	p. 51	composées	-	-
+108	epreuve	ber	34570	p. 88	il	PRO	PRO
+108	epreuve	ber	34571	p. 88	suit	VER:pres	VER:pres
+108	epreuve	ber	34572	p. 88	de	PRP	PRP
+108	epreuve	ber	34573	p. 88	là	ADV	ADV
+108	epreuve	ber	34574	p. 88	que	QUE	QUE
+108	epreuve	ber	34575	p. 88	de	PRP	PRP
+108	epreuve	ber	34576	p. 88	les	PRO	PRO
+108	epreuve	ber	34577	p. 88	étudier	VER:infi	VER:infi
+108	epreuve	ber	34578	p. 88	pour	PRP	PRP
+108	epreuve	ber	34579	p. 88	eux-mêmes	PRO	PRO
+108	epreuve	ber	34580	p. 88	serait	VER:cond	VER:cond
+108	epreuve	ber	34581	p. 88	tout	IND	IND
+108	epreuve	ber	34582	p. 88	juste	-	-
+108	epreuve	ber	34583	p. 88	aussi	ADV	ADV
+108	epreuve	ber	34584	p. 88	sage	-	-
+108	epreuve	ber	34585	p. 88	et	CON	CON
+108	epreuve	ber	34586	p. 88	bien	ADV	ADV
+108	epreuve	ber	34587	p. 88	entendu	-	-
+108	epreuve	ber	34588	p. 88	que	QUE	QUE
+108	epreuve	ber	34589	p. 88	si	CON	CON
+108	epreuve	ber	34590	p. 88	négligeant	VER:ppre	-
+108	epreuve	ber	34591	p. 88	l'	DET	DET
+108	epreuve	ber	34592	p. 88	emploi	-	-
+108	epreuve	ber	34593	p. 88	véritable	-	-
+108	epreuve	ber	34594	p. 88	l'	DET	DET
+108	epreuve	ber	34595	p. 88	intention	-	-
+108	epreuve	ber	34596	p. 88	première	-	-
+108	epreuve	ber	34597	p. 88	et	CON	CON
+108	epreuve	ber	34598	p. 88	le	DET	DET
+108	epreuve	ber	34599	p. 88	service	-	-
+108	epreuve	ber	34600	p. 88	d'	PRP	PRP
+108	epreuve	ber	34601	p. 88	utilité	-	-
+108	epreuve	ber	34602	p. 88	du	DET	DET
+108	epreuve	ber	34603	p. 88	langage	-	-
+108	epreuve	ber	34604	p. 88	on	PRO	PRO
+108	epreuve	ber	34605	p. 88	consacrait	VER:impf	VER:impf
+108	epreuve	ber	34606	p. 88	son	DET	DET
+108	epreuve	ber	34607	p. 88	temps	-	-
+108	epreuve	ber	34608	p. 88	à	PRP	PRP
+108	epreuve	ber	34609	p. 88	des	DET	DET
+108	epreuve	ber	34610	p. 88	critiques	-	-
+108	epreuve	ber	34611	p. 88	déplacées	-	-
+108	epreuve	ber	34612	p. 88	sur	PRP	PRP
+108	epreuve	ber	34613	p. 88	les	DET	DET
+108	epreuve	ber	34614	p. 88	mots	-	-
+108	epreuve	ber	34615	p. 88	ou	CON	CON
+108	epreuve	ber	34616	p. 88	à	PRP	PRP
+108	epreuve	ber	34617	p. 88	des	DET	DET
+108	epreuve	ber	34618	p. 88	raisonnements	-	-
+108	epreuve	ber	34619	p. 88	et	CON	CON
+108	epreuve	ber	34620	p. 88	à	PRP	PRP
+108	epreuve	ber	34621	p. 88	des	DET	DET
+108	epreuve	ber	34622	p. 88	controverses	-	-
+108	epreuve	ber	34623	p. 88	purement	ADV	ADV
+108	epreuve	ber	34624	p. 88	verbales	-	-
+109	epreuve	e3b	44268	t. I, p. 120	la	DET	DET
+109	epreuve	e3b	44269	t. I, p. 120	seule	-	-
+109	epreuve	e3b	44270	t. I, p. 120	différence	-	-
+109	epreuve	e3b	44271	t. I, p. 120	qui	PRO	PRO
+109	epreuve	e3b	44272	t. I, p. 120	subsiste	VER:pres	-
+109	epreuve	e3b	44273	t. I, p. 120	entre	PRP	PRP
+109	epreuve	e3b	44274	t. I, p. 120	les	DET	DET
+109	epreuve	e3b	44275	t. I, p. 120	états	-	-
+109	epreuve	e3b	44276	t. I, p. 120	des	DET	DET
+109	epreuve	e3b	44277	t. I, p. 120	corps	-	-
+109	epreuve	e3b	44278	t. I, p. 120	à	PRP	PRP
+109	epreuve	e3b	44279	t. I, p. 120	fonctions	-	-
+109	epreuve	e3b	44280	t. I, p. 120	magnétiques	-	-
+109	epreuve	e3b	44281	t. I, p. 120	et	CON	CON
+109	epreuve	e3b	44282	t. I, p. 120	des	DET	DET
+109	epreuve	e3b	44283	t. I, p. 120	corps	-	-
+109	epreuve	e3b	44284	t. I, p. 120	qui	PRO	PRO
+109	epreuve	e3b	44285	t. I, p. 120	traversent	VER:pres	-
+109	epreuve	e3b	44286	t. I, p. 120	des	DET	DET
+109	epreuve	e3b	44287	t. I, p. 120	courants	-	-
+109	epreuve	e3b	44288	t. I, p. 120	est	VER:pres	VER:pres
+109	epreuve	e3b	44289	t. I, p. 120	celle	PRO	PRO
+109	epreuve	e3b	44290	t. I, p. 120	qui	PRO	PRO
+109	epreuve	e3b	44291	t. I, p. 120	peut	VER:pres	VER:pres
+109	epreuve	e3b	44292	t. I, p. 120	appartenir	VER:infi	VER:infi
+109	epreuve	e3b	44293	t. I, p. 120	aux	DET	DET
+109	epreuve	e3b	44294	t. I, p. 120	effets	-	-
+109	epreuve	e3b	44295	t. I, p. 120	des	DET	DET
+109	epreuve	e3b	44296	t. I, p. 120	mêmes	IND	IND
+109	epreuve	e3b	44297	t. I, p. 120	forces	-	-
+109	epreuve	e3b	44298	t. I, p. 120	tantôt	ADV	ADV
+109	epreuve	e3b	44299	t. I, p. 120	statiques	-	-
+109	epreuve	e3b	44300	t. I, p. 120	tantôt	ADV	ADV
+109	epreuve	e3b	44301	t. I, p. 120	dynamiques	-	-
+110	epreuve	e3b	178034	t. II, p. 385	on	PRO	PRO
+110	epreuve	e3b	178035	t. II, p. 385	peut	VER:pres	VER:pres
+110	epreuve	e3b	178036	t. II, p. 385	encore	ADV	ADV
+110	epreuve	e3b	178037	t. II, p. 385	étendre	VER:infi	VER:infi
+110	epreuve	e3b	178038	t. II, p. 385	ces	DET	DET
+110	epreuve	e3b	178039	t. II, p. 385	aperçus	-	-
+110	epreuve	e3b	178040	t. II, p. 385	sur	PRP	PRP
+110	epreuve	e3b	178041	t. II, p. 385	la	DET	DET
+110	epreuve	e3b	178042	t. II, p. 385	pitié	-	-
+110	epreuve	e3b	178043	t. II, p. 385	divine	-	-
+110	epreuve	e3b	178044	t. II, p. 385	en	PRP	PRP
+110	epreuve	e3b	178045	t. II, p. 385	considérant	VER:ppre	VER:ppre
+110	epreuve	e3b	178046	t. II, p. 385	qu'	QUE	QUE
+110	epreuve	e3b	178047	t. II, p. 385	à	PRP	PRP
+110	epreuve	e3b	178048	t. II, p. 385	part	-	-
+110	epreuve	e3b	178049	t. II, p. 385	les	DET	DET
+110	epreuve	e3b	178050	t. II, p. 385	mauvais	-	-
+110	epreuve	e3b	178051	t. II, p. 385	instincts	-	-
+110	epreuve	e3b	178052	t. II, p. 385	et	CON	CON
+110	epreuve	e3b	178053	t. II, p. 385	la	DET	DET
+110	epreuve	e3b	178054	t. II, p. 385	douleur	-	-
+110	epreuve	e3b	178055	t. II, p. 385	les	DET	DET
+110	epreuve	e3b	178056	t. II, p. 385	ravages	-	-
+110	epreuve	e3b	178057	t. II, p. 385	causés	-	-
+110	epreuve	e3b	178058	t. II, p. 385	par	PRP	PRP
+110	epreuve	e3b	178059	t. II, p. 385	la	DET	DET
+110	epreuve	e3b	178060	t. II, p. 385	chute	-	-
+110	epreuve	e3b	178061	t. II, p. 385	ont	VER:pres	VER:pres
+110	epreuve	e3b	178062	t. II, p. 385	un	DET	DET
+110	epreuve	e3b	178063	t. II, p. 385	caractère	-	-
+110	epreuve	e3b	178064	t. II, p. 385	tout	IND	IND
+110	epreuve	e3b	178065	t. II, p. 385	négatif	-	-
+111	epreuve	vhp	41379	p. 223	on	PRO	PRO
+111	epreuve	vhp	41380	p. 223	peut	VER:pres	VER:pres
+111	epreuve	vhp	41381	p. 223	du	DET	DET
+111	epreuve	vhp	41382	p. 223	moins	ADV	ADV
+111	epreuve	vhp	41383	p. 223	compléter	VER:infi	VER:infi
+111	epreuve	vhp	41384	p. 223	ainsi	ADV	ADV
+111	epreuve	vhp	41385	p. 223	la	DET	DET
+111	epreuve	vhp	41386	p. 223	pensée	-	-
+111	epreuve	vhp	41387	p. 223	en	PRP	PRP
+111	epreuve	vhp	41388	p. 223	se	PRO	PRO
+111	epreuve	vhp	41389	p. 223	souvenant	VER:ppre	VER:ppre
+111	epreuve	vhp	41390	p. 223	du	DET	DET
+111	epreuve	vhp	41391	p. 223	beau	-	-
+111	epreuve	vhp	41392	p. 223	poème	-	-
+111	epreuve	vhp	41393	p. 223	de	PRP	PRP
+111	epreuve	vhp	41394	p. 223	la	DET	DET
+111	epreuve	vhp	41395	p. 223	cloche	-	-
+111	epreuve	vhp	41396	p. 223	dans	PRP	PRP
+111	epreuve	vhp	41397	p. 223	lequel	PRO	PRO
+111	epreuve	vhp	41398	p. 223	il	PRO	PRO
+111	epreuve	vhp	41399	p. 223	nous	PRO	PRO
+111	epreuve	vhp	41400	p. 223	a	VER:pres	VER:pres
+111	epreuve	vhp	41401	p. 223	déjà	ADV	ADV
+111	epreuve	vhp	41402	p. 223	parlé	-	-
+111	epreuve	vhp	41403	p. 223	des	DET	DET
+111	epreuve	vhp	41404	p. 223	souillures	-	-
+111	epreuve	vhp	41405	p. 223	de	PRP	PRP
+111	epreuve	vhp	41406	p. 223	l'	DET	DET
+111	epreuve	vhp	41407	p. 223	airain	-	-
+111	epreuve	vhp	41408	p. 223	sonore	-	-
+111	epreuve	vhp	41409	p. 223	qui	PRO	PRO
+111	epreuve	vhp	41410	p. 223	participent	VER:pres	-
+111	epreuve	vhp	41411	p. 223	à	PRP	PRP
+111	epreuve	vhp	41412	p. 223	ses	DET	DET
+111	epreuve	vhp	41413	p. 223	vibrations	-	-
+111	epreuve	vhp	41414	p. 223	et	CON	CON
+111	epreuve	vhp	41415	p. 223	ne	NEG	NEG
+111	epreuve	vhp	41416	p. 223	peuvent	VER:pres	VER:pres
+111	epreuve	vhp	41417	p. 223	en	PRO	PRO
+111	epreuve	vhp	41418	p. 223	altérer	VER:infi	VER:infi
+111	epreuve	vhp	41419	p. 223	la	DET	DET
+111	epreuve	vhp	41420	p. 223	sublime	-	-
+111	epreuve	vhp	41421	p. 223	harmonie	-	-
+112	epreuve	vhp	60491	p. 325	c'	PRO	PRO
+112	epreuve	vhp	60492	p. 325	est	VER:pres	VER:pres
+112	epreuve	vhp	60493	p. 325	elle	PRO	PRO
+112	epreuve	vhp	60494	p. 325	qui	PRO	PRO
+112	epreuve	vhp	60495	p. 325	lui	PRO	PRO
+112	epreuve	vhp	60496	p. 325	suggéra	VER:simp	VER:simp
+112	epreuve	vhp	60497	p. 326	pour	PRP	PRP
+112	epreuve	vhp	60498	p. 326	mieux	ADV	ADV
+112	epreuve	vhp	60499	p. 326	faire	VER:infi	VER:infi
+112	epreuve	vhp	60500	p. 326	pénétrer	VER:infi	VER:infi
+112	epreuve	vhp	60501	p. 326	dans	PRP	PRP
+112	epreuve	vhp	60502	p. 326	l'	DET	DET
+112	epreuve	vhp	60503	p. 326	esprit	-	-
+112	epreuve	vhp	60504	p. 326	du	DET	DET
+112	epreuve	vhp	60505	p. 326	public	-	-
+112	epreuve	vhp	60506	p. 326	certaines	IND	IND
+112	epreuve	vhp	60507	p. 326	thèses	-	-
+112	epreuve	vhp	60508	p. 326	morales	-	-
+112	epreuve	vhp	60509	p. 326	un	DET	DET
+112	epreuve	vhp	60510	p. 326	système	-	-
+112	epreuve	vhp	60511	p. 326	d'	PRP	PRP
+112	epreuve	vhp	60512	p. 326	exagérations	-	-
+112	epreuve	vhp	60513	p. 326	et	CON	CON
+112	epreuve	vhp	60514	p. 326	d'	PRP	PRP
+112	epreuve	vhp	60515	p. 326	invraisemblances	-	-
+112	epreuve	vhp	60516	p. 326	choquantes	-	-
+113	epreuve	e4b	103541	p. 225	les	DET	DET
+113	epreuve	e4b	103542	p. 225	derniers	-	-
+113	epreuve	e4b	103543	p. 225	groupes	-	-
+113	epreuve	e4b	103544	p. 225	et	CON	CON
+113	epreuve	e4b	103545	p. 225	les	DET	DET
+113	epreuve	e4b	103546	p. 225	plus	ADV	ADV
+113	epreuve	e4b	103547	p. 225	élevés	-	-
+113	epreuve	e4b	103548	p. 225	en	PRP	PRP
+113	epreuve	e4b	103549	p. 225	intelligence	-	-
+113	epreuve	e4b	103550	p. 225	et	CON	CON
+113	epreuve	e4b	103551	p. 225	en	PRP	PRP
+113	epreuve	e4b	103552	p. 225	ressources	-	-
+113	epreuve	e4b	103553	p. 225	comprennent	VER:pres	VER:pres
+113	epreuve	e4b	103554	p. 225	les	DET	DET
+113	epreuve	e4b	103555	p. 225	tribus	-	-
+113	epreuve	e4b	103556	p. 225	qui	PRO	PRO
+113	epreuve	e4b	103557	p. 225	systématisaient	VER:impf	VER:impf
+113	epreuve	e4b	103558	p. 225	la	DET	DET
+113	epreuve	e4b	103559	p. 225	férocité	-	-
+113	epreuve	e4b	103560	p. 225	des	DET	DET
+113	epreuve	e4b	103561	p. 225	mœurs	-	-
+113	epreuve	e4b	103562	p. 225	tendant	VER:ppre	-
+113	epreuve	e4b	103563	p. 225	à	PRP	PRP
+113	epreuve	e4b	103564	p. 225	en	PRO	PRO
+113	epreuve	e4b	103565	p. 225	porter	VER:infi	VER:infi
+113	epreuve	e4b	103566	p. 225	le	DET	DET
+113	epreuve	e4b	103567	p. 225	principe	-	-
+113	epreuve	e4b	103568	p. 225	dans	PRP	PRP
+113	epreuve	e4b	103569	p. 225	la	DET	DET
+113	epreuve	e4b	103570	p. 225	religion	-	-
+113	epreuve	e4b	103571	p. 225	et	CON	CON
+113	epreuve	e4b	103572	p. 225	possédant	VER:ppre	-
+113	epreuve	e4b	103573	p. 225	quelques	IND	IND
+113	epreuve	e4b	103574	p. 225	linéaments	-	-
+113	epreuve	e4b	103575	p. 225	de	PRP	PRP
+113	epreuve	e4b	103576	p. 225	mythologie	-	-
+114	epreuve	e4b	184187	p. 408	en	PRP	PRP
+114	epreuve	e4b	184188	p. 408	effet	-	-
+114	epreuve	e4b	184189	p. 408	si	CON	CON
+114	epreuve	e4b	184190	p. 408	nous	PRO	PRO
+114	epreuve	e4b	184191	p. 408	regardons	VER:pres	-
+114	epreuve	e4b	184192	p. 408	térah	-	-
+114	epreuve	e4b	184193	p. 408	comme	CON	CON
+114	epreuve	e4b	184194	p. 408	résumant	VER:ppre	-
+114	epreuve	e4b	184195	p. 408	deux	NUM	NUM
+114	epreuve	e4b	184196	p. 408	générations	-	-
+114	epreuve	e4b	184197	p. 408	abram	-	-
+114	epreuve	e4b	184198	p. 408	trois	NUM	NUM
+114	epreuve	e4b	184199	p. 408	isaac	-	-
+114	epreuve	e4b	184200	p. 408	deux	NUM	NUM
+114	epreuve	e4b	184201	p. 408	jacob	-	-
+114	epreuve	e4b	184202	p. 408	trois	NUM	NUM
+114	epreuve	e4b	184203	p. 408	jusqu'	PRP	PRP
+114	epreuve	e4b	184204	p. 408	à	PRP	PRP
+114	epreuve	e4b	184205	p. 408	joseph	-	-
+114	epreuve	e4b	184206	p. 408	cela	PRO	PRO
+114	epreuve	e4b	184207	p. 408	couvre	VER:pres	-
+114	epreuve	e4b	184208	p. 408	et	CON	CON
+114	epreuve	e4b	184209	p. 408	et	CON	CON
+114	epreuve	e4b	184210	p. 408	ans	-	-
+114	epreuve	e4b	184211	p. 408	exactement	ADV	ADV
+114	epreuve	e4b	184212	p. 408	du	DET	DET
+114	epreuve	e4b	184213	p. 408	résumé	-	-
+114	epreuve	e4b	184214	p. 408	à	PRP	PRP
+114	epreuve	e4b	184215	p. 408	notre	DET	DET
+114	epreuve	e4b	184216	p. 408	point	-	-
+114	epreuve	e4b	184217	p. 408	de	PRP	PRP
+114	epreuve	e4b	184218	p. 408	vue	-	-
+115	epreuve	pah	535026	t. III, p. 33	nous	PRO	PRO
+115	epreuve	pah	535027	t. III, p. 33	navigueons	VER:pres	-
+115	epreuve	pah	535028	t. III, p. 33	ici	ADV	ADV
+115	epreuve	pah	535029	t. III, p. 33	dans	PRP	PRP
+115	epreuve	pah	535030	t. III, p. 33	son	DET	DET
+115	epreuve	pah	535031	t. III, p. 33	ensemble	-	-
+115	epreuve	pah	535032	t. III, p. 33	un	DET	DET
+115	epreuve	pah	535033	t. III, p. 33	mouvement	-	-
+115	epreuve	pah	535034	t. III, p. 33	d'	PRP	PRP
+115	epreuve	pah	535035	t. III, p. 33	idées	-	-
+115	epreuve	pah	535036	t. III, p. 33	qui	PRO	PRO
+115	epreuve	pah	535037	t. III, p. 33	occupe	VER:pres	-
+115	epreuve	pah	535038	t. III, p. 33	environ	ADV	ADV
+115	epreuve	pah	535039	t. III, p. 33	trois	NUM	NUM
+115	epreuve	pah	535040	t. III, p. 33	siècles	-	-
+115	epreuve	pah	535041	t. III, p. 33	et	CON	CON
+115	epreuve	pah	535042	t. III, p. 33	montre	VER:pres	-
+115	epreuve	pah	535043	t. III, p. 33	ses	DET	DET
+115	epreuve	pah	535044	t. III, p. 33	résultats	-	-
+115	epreuve	pah	535045	t. III, p. 33	définitifs	-	-
+115	epreuve	pah	535046	t. III, p. 33	à	PRP	PRP
+115	epreuve	pah	535047	t. III, p. 33	la	DET	DET
+115	epreuve	pah	535048	t. III, p. 33	fin	-	-
+115	epreuve	pah	535049	t. III, p. 33	de	PRP	PRP
+115	epreuve	pah	535050	t. III, p. 33	l'	DET	DET
+115	epreuve	pah	535051	t. III, p. 33	ère	-	-
+115	epreuve	pah	535052	t. III, p. 33	des	DET	DET
+115	epreuve	pah	535053	t. III, p. 33	persécutions	-	-
+115	epreuve	pah	535054	t. III, p. 33	aux	DET	DET
+115	epreuve	pah	535055	t. III, p. 33	premiers	-	-
+115	epreuve	pah	535056	t. III, p. 33	temps	-	-
+115	epreuve	pah	535057	t. III, p. 33	de	PRP	PRP
+115	epreuve	pah	535058	t. III, p. 33	l'	DET	DET
+115	epreuve	pah	535059	t. III, p. 33	alliance	-	-
+115	epreuve	pah	535060	t. III, p. 33	du	DET	DET
+115	epreuve	pah	535061	t. III, p. 33	catholicisme	-	-
+115	epreuve	pah	535062	t. III, p. 33	avec	PRP	PRP
+115	epreuve	pah	535063	t. III, p. 33	l'	DET	DET
+115	epreuve	pah	535064	t. III, p. 33	empire	-	-
+116	epreuve	pah	808785	t. IV, p. 31	reid	-	-
+116	epreuve	pah	808786	t. IV, p. 31	soutient	VER:pres	-
+116	epreuve	pah	808787	t. IV, p. 31	ces	DET	DET
+116	epreuve	pah	808788	t. IV, p. 31	trois	NUM	NUM
+116	epreuve	pah	808789	t. IV, p. 31	propositions	-	-
+116	epreuve	pah	808790	t. IV, p. 31	à	PRP	PRP
+116	epreuve	pah	808791	t. IV, p. 31	la	DET	DET
+116	epreuve	pah	808792	t. IV, p. 31	fois	-	-
+116	epreuve	pah	808793	t. IV, p. 31	dit	VER:pres	-
+116	epreuve	pah	808794	t. IV, p. 31	hamilton	-	-
+116	epreuve	pah	808795	t. IV, p. 31	qui	PRO	PRO
+116	epreuve	pah	808796	t. IV, p. 31	les	PRO	PRO
+116	epreuve	pah	808797	t. IV, p. 31	approuve	VER:pres	-
+116	epreuve	pah	808798	t. IV, p. 31	et	CON	CON
+116	epreuve	pah	808799	t. IV, p. 31	qui	PRO	PRO
+116	epreuve	pah	808800	t. IV, p. 31	cite	VER:pres	-
+116	epreuve	pah	808801	t. IV, p. 31	à	PRP	PRP
+116	epreuve	pah	808802	t. IV, p. 31	leur	DET	DET
+116	epreuve	pah	808803	t. IV, p. 31	appui	-	-
+116	epreuve	pah	808804	t. IV, p. 31	des	DET	DET
+116	epreuve	pah	808805	t. IV, p. 31	textes	-	-
+116	epreuve	pah	808806	t. IV, p. 31	de	PRP	PRP
+116	epreuve	pah	808807	t. IV, p. 31	reid	-	-
+116	epreuve	pah	808808	t. IV, p. 31	assez	ADV	ADV
+116	epreuve	pah	808809	t. IV, p. 31	concluants	-	-
+116	epreuve	pah	808810	t. IV, p. 31	il	PRO	PRO
+116	epreuve	pah	808811	t. IV, p. 31	est	VER:pres	VER:pres
+116	epreuve	pah	808812	t. IV, p. 31	donc	CON	CON
+116	epreuve	pah	808813	t. IV, p. 31	réaliste	-	-
+116	epreuve	pah	808814	t. IV, p. 31	naturel	-	-
+116	epreuve	pah	808815	t. IV, p. 31	et	CON	CON
+116	epreuve	pah	808816	t. IV, p. 31	sa	DET	DET
+116	epreuve	pah	808817	t. IV, p. 31	doctrine	-	-
+116	epreuve	pah	808818	t. IV, p. 31	de	PRP	PRP
+116	epreuve	pah	808819	t. IV, p. 31	la	DET	DET
+116	epreuve	pah	808820	t. IV, p. 31	perception	-	-
+116	epreuve	pah	808821	t. IV, p. 31	est	VER:pres	VER:pres
+116	epreuve	pah	808822	t. IV, p. 31	une	DET	DET
+116	epreuve	pah	808823	t. IV, p. 31	doctrine	-	-
+116	epreuve	pah	808824	t. IV, p. 31	d'	PRP	PRP
+116	epreuve	pah	808825	t. IV, p. 31	intuition	-	-
+117	epreuve	nm	93747	p. 273	si	CON	CON
+117	epreuve	nm	93748	p. 273	elles	PRO	PRO
+117	epreuve	nm	93749	p. 273	connaissent	VER:pres	VER:pres
+117	epreuve	nm	93750	p. 273	telle	IND	IND
+117	epreuve	nm	93751	p. 273	chose	-	-
+117	epreuve	nm	93752	p. 273	que	QUE	QUE
+117	epreuve	nm	93753	p. 273	le	DET	DET
+117	epreuve	nm	93754	p. 273	droit	-	-
+117	epreuve	nm	93755	p. 273	et	CON	CON
+117	epreuve	nm	93756	p. 273	la	DET	DET
+117	epreuve	nm	93757	p. 273	loi	-	-
+117	epreuve	nm	93758	p. 273	le	DET	DET
+117	epreuve	nm	93759	p. 273	premier	-	-
+117	epreuve	nm	93760	p. 273	des	DET	DET
+117	epreuve	nm	93761	p. 273	droits	-	-
+117	epreuve	nm	93762	p. 273	plus	ADV	ADV
+117	epreuve	nm	93763	p. 273	ou	CON	CON
+117	epreuve	nm	93764	p. 273	moins	ADV	ADV
+117	epreuve	nm	93765	p. 273	délégué	-	-
+117	epreuve	nm	93766	p. 273	pour	PRP	PRP
+117	epreuve	nm	93767	p. 273	son	DET	DET
+117	epreuve	nm	93768	p. 273	exercice	-	-
+117	epreuve	nm	93769	p. 273	à	PRP	PRP
+117	epreuve	nm	93770	p. 273	un	DET	DET
+117	epreuve	nm	93771	p. 273	pouvoir	-	-
+117	epreuve	nm	93772	p. 273	public	-	-
+117	epreuve	nm	93773	p. 273	ne	NEG	NEG
+117	epreuve	nm	93774	p. 273	laisse	VER:pres	-
+117	epreuve	nm	93775	p. 273	pas	NEG	NEG
+117	epreuve	nm	93776	p. 273	d'	PRP	PRP
+117	epreuve	nm	93777	p. 273	être	VER:infi	VER:infi
+117	epreuve	nm	93778	p. 273	la	DET	DET
+117	epreuve	nm	93779	p. 273	défense	-	-
+117	epreuve	nm	93780	p. 273	personnelle	-	-
+118	epreuve	nm	157803	p. 447	cet	DET	DET
+118	epreuve	nm	157804	p. 447	auteur	-	-
+118	epreuve	nm	157805	p. 447	pensait	VER:impf	VER:impf
+118	epreuve	nm	157806	p. 447	aux	DET	DET
+118	epreuve	nm	157807	p. 447	colonies	-	-
+118	epreuve	nm	157808	p. 447	fondées	-	-
+118	epreuve	nm	157809	p. 447	par	PRP	PRP
+118	epreuve	nm	157810	p. 447	des	DET	DET
+118	epreuve	nm	157811	p. 447	émigrants	-	-
+118	epreuve	nm	157812	p. 447	industrieux	-	-
+118	epreuve	nm	157813	p. 447	et	CON	CON
+118	epreuve	nm	157814	p. 447	pourvus	-	-
+118	epreuve	nm	157815	p. 447	de	PRP	PRP
+118	epreuve	nm	157816	p. 447	capitaux	-	-
+118	epreuve	nm	157817	p. 447	mais	CON	CON
+118	epreuve	nm	157818	p. 447	une	DET	DET
+118	epreuve	nm	157819	p. 447	tribu	-	-
+118	epreuve	nm	157820	p. 447	sera	VER:futu	VER:futu
+118	epreuve	nm	157821	p. 447	toujours	ADV	ADV
+118	epreuve	nm	157822	p. 447	assez	ADV	ADV
+118	epreuve	nm	157823	p. 447	élevée	-	-
+118	epreuve	nm	157824	p. 447	pour	PRP	PRP
+118	epreuve	nm	157825	p. 447	fuir	VER:infi	VER:infi
+118	epreuve	nm	157826	p. 447	la	DET	DET
+118	epreuve	nm	157827	p. 447	persécution	-	-
+118	epreuve	nm	157828	p. 447	et	CON	CON
+118	epreuve	nm	157829	p. 447	les	DET	DET
+118	epreuve	nm	157830	p. 447	voisinages	-	-
+118	epreuve	nm	157831	p. 447	dangereux	-	-
+118	epreuve	nm	157832	p. 447	surtout	ADV	ADV
+118	epreuve	nm	157833	p. 447	si	CON	CON
+118	epreuve	nm	157834	p. 447	elle	PRO	PRO
+118	epreuve	nm	157835	p. 447	se	PRO	PRO
+118	epreuve	nm	157836	p. 447	trouve	VER:pres	-
+118	epreuve	nm	157837	p. 447	relativement	ADV	ADV
+118	epreuve	nm	157838	p. 447	imbelle	-	-
+119	epreuve	vhf	23460	p. 142	les	DET	DET
+119	epreuve	vhf	23461	p. 142	personnages	-	-
+119	epreuve	vhf	23462	p. 142	du	DET	DET
+119	epreuve	vhf	23463	p. 142	plus	ADV	ADV
+119	epreuve	vhf	23464	p. 142	haut	-	-
+119	epreuve	vhf	23465	p. 142	caractère	-	-
+119	epreuve	vhf	23466	p. 142	dans	PRP	PRP
+119	epreuve	vhf	23467	p. 142	les	DET	DET
+119	epreuve	vhf	23468	p. 142	misérables	-	-
+119	epreuve	vhf	23469	p. 142	dans	PRP	PRP
+119	epreuve	vhf	23470	p. 142	les	DET	DET
+119	epreuve	vhf	23471	p. 142	travailleurs	-	-
+119	epreuve	vhf	23472	p. 142	de	PRP	PRP
+119	epreuve	vhf	23473	p. 142	la	DET	DET
+119	epreuve	vhf	23474	p. 142	mer	-	-
+119	epreuve	vhf	23475	p. 142	dans	PRP	PRP
+119	epreuve	vhf	23476	p. 142	l'	DET	DET
+119	epreuve	vhf	23477	p. 142	homme	-	-
+119	epreuve	vhf	23478	p. 142	qui	PRO	PRO
+119	epreuve	vhf	23479	p. 142	rit	VER:pres	-
+119	epreuve	vhf	23480	p. 142	meurent	VER:pres	-
+119	epreuve	vhf	23481	p. 142	désespérés	-	-
+120	epreuve	vhf	41364	p. 243	et	CON	CON
+120	epreuve	vhf	41365	p. 243	cette	DET	DET
+120	epreuve	vhf	41366	p. 243	manière	-	-
+120	epreuve	vhf	41367	p. 243	comme	CON	CON
+120	epreuve	vhf	41368	p. 243	dans	PRP	PRP
+120	epreuve	vhf	41369	p. 243	ses	DET	DET
+120	epreuve	vhf	41370	p. 243	drames	-	-
+120	epreuve	vhf	41371	p. 243	où	PRO	PRO
+120	epreuve	vhf	41372	p. 243	il	PRO	PRO
+120	epreuve	vhf	41373	p. 243	aurait	VER:cond	VER:cond
+120	epreuve	vhf	41374	p. 243	dû	-	-
+120	epreuve	vhf	41375	p. 243	plus	ADV	ADV
+120	epreuve	vhf	41376	p. 243	soigneusement	ADV	ADV
+120	epreuve	vhf	41377	p. 243	s'	PRO	PRO
+120	epreuve	vhf	41378	p. 243	en	PRO	PRO
+120	epreuve	vhf	41379	p. 243	garder	VER:infi	VER:infi
+120	epreuve	vhf	41380	p. 243	cette	DET	DET
+120	epreuve	vhf	41381	p. 243	manière	-	-
+120	epreuve	vhf	41382	p. 243	d'	PRP	PRP
+120	epreuve	vhf	41383	p. 243	un	DET	DET
+120	epreuve	vhf	41384	p. 243	acteur	-	-
+120	epreuve	vhf	41385	p. 243	qui	PRO	PRO
+120	epreuve	vhf	41386	p. 243	s'	PRO	PRO
+120	epreuve	vhf	41387	p. 243	adresserait	VER:cond	VER:cond
+120	epreuve	vhf	41388	p. 243	visiblement	ADV	ADV
+120	epreuve	vhf	41389	p. 243	au	DET	DET
+120	epreuve	vhf	41390	p. 243	public	-	-
+120	epreuve	vhf	41391	p. 243	pour	PRP	PRP
+120	epreuve	vhf	41392	p. 243	son	DET	DET
+120	epreuve	vhf	41393	p. 243	compte	-	-
+120	epreuve	vhf	41394	p. 243	au	DET	DET
+120	epreuve	vhf	41395	p. 243	lieu	-	-
+120	epreuve	vhf	41396	p. 243	de	PRP	PRP
+120	epreuve	vhf	41397	p. 243	rester	VER:infi	VER:infi
+120	epreuve	vhf	41398	p. 243	honnêtement	ADV	ADV
+120	epreuve	vhf	41399	p. 243	dans	PRP	PRP
+120	epreuve	vhf	41400	p. 243	la	DET	DET
+120	epreuve	vhf	41401	p. 243	pièce	-	-
+120	epreuve	vhf	41402	p. 243	qu'	QUE	QUE
+120	epreuve	vhf	41403	p. 243	il	PRO	PRO
+120	epreuve	vhf	41404	p. 243	joue	VER:pres	-
+121	epreuve	dil	27002	p. 97	l'	DET	DET
+121	epreuve	dil	27003	p. 97	identité	-	-
+121	epreuve	dil	27004	p. 97	et	CON	CON
+121	epreuve	dil	27005	p. 97	la	DET	DET
+121	epreuve	dil	27006	p. 97	permanence	-	-
+121	epreuve	dil	27007	p. 97	ne	NEG	NEG
+121	epreuve	dil	27008	p. 97	sauraient	VER:cond	VER:cond
+121	epreuve	dil	27009	p. 97	être	VER:infi	VER:infi
+121	epreuve	dil	27010	p. 97	pensées	-	-
+121	epreuve	dil	27011	p. 97	comme	CON	CON
+121	epreuve	dil	27012	p. 97	rien	PRO	PRO
+121	epreuve	dil	27013	p. 97	de	PRP	PRP
+121	epreuve	dil	27014	p. 97	plus	ADV	ADV
+121	epreuve	dil	27015	p. 97	que	QUE	QUE
+121	epreuve	dil	27016	p. 97	ces	DET	DET
+121	epreuve	dil	27017	p. 97	mêmes	IND	IND
+121	epreuve	dil	27018	p. 97	lois	-	-
+121	epreuve	dil	27019	p. 97	avec	PRP	PRP
+121	epreuve	dil	27020	p. 97	toute	IND	IND
+121	epreuve	dil	27021	p. 97	leur	DET	DET
+121	epreuve	dil	27022	p. 97	extension	-	-
+121	epreuve	dil	27023	p. 97	et	CON	CON
+121	epreuve	dil	27024	p. 97	leur	DET	DET
+121	epreuve	dil	27025	p. 97	perfection	-	-
+121	epreuve	dil	27026	p. 97	possibles	-	-
+121	epreuve	dil	27027	p. 97	ou	CON	CON
+121	epreuve	dil	27028	p. 97	idéales	-	-
+121	epreuve	dil	27029	p. 97	dans	PRP	PRP
+121	epreuve	dil	27030	p. 97	l'	DET	DET
+121	epreuve	dil	27031	p. 97	espace	-	-
+121	epreuve	dil	27032	p. 97	et	CON	CON
+121	epreuve	dil	27033	p. 97	dans	PRP	PRP
+121	epreuve	dil	27034	p. 97	le	DET	DET
+121	epreuve	dil	27035	p. 97	temps	-	-
+121	epreuve	dil	27036	p. 97	soit	CON	CON
+121	epreuve	dil	27037	p. 97	qu'	QUE	QUE
+121	epreuve	dil	27038	p. 97	il	PRO	PRO
+121	epreuve	dil	27039	p. 97	y	PRO	PRO
+121	epreuve	dil	27040	p. 97	ait	VER:subp	VER:subp
+121	epreuve	dil	27041	p. 97	ou	CON	CON
+121	epreuve	dil	27042	p. 97	non	ADV	ADV
+121	epreuve	dil	27043	p. 97	telle	IND	IND
+121	epreuve	dil	27044	p. 97	chose	-	-
+121	epreuve	dil	27045	p. 97	que	QUE	QUE
+121	epreuve	dil	27046	p. 97	des	DET	DET
+121	epreuve	dil	27047	p. 97	substances	-	-
+121	epreuve	dil	27048	p. 97	dans	PRP	PRP
+121	epreuve	dil	27049	p. 97	le	DET	DET
+121	epreuve	dil	27050	p. 97	monde	-	-
+122	epreuve	dil	33152	p. 119	la	DET	DET
+122	epreuve	dil	33153	p. 119	solution	-	-
+122	epreuve	dil	33154	p. 119	de	PRP	PRP
+122	epreuve	dil	33155	p. 119	la	DET	DET
+122	epreuve	dil	33156	p. 119	difficulté	-	-
+122	epreuve	dil	33157	p. 119	nous	PRO	PRO
+122	epreuve	dil	33158	p. 119	paraît	VER:pres	VER:pres
+122	epreuve	dil	33159	p. 119	donnée	-	-
+122	epreuve	dil	33160	p. 119	en	PRP	PRP
+122	epreuve	dil	33161	p. 119	ce	PRO	PRO
+122	epreuve	dil	33162	p. 119	qui	PRO	PRO
+122	epreuve	dil	33163	p. 119	concerne	VER:pres	-
+122	epreuve	dil	33164	p. 119	leibniz	-	-
+122	epreuve	dil	33165	p. 119	par	PRP	PRP
+122	epreuve	dil	33166	p. 119	la	DET	DET
+122	epreuve	dil	33167	p. 119	supposition	-	-
+122	epreuve	dil	33168	p. 119	qu'	QUE	QUE
+122	epreuve	dil	33169	p. 119	au	DET	DET
+122	epreuve	dil	33170	p. 119	fond	-	-
+122	epreuve	dil	33171	p. 119	il	PRO	PRO
+122	epreuve	dil	33172	p. 119	regardait	VER:impf	VER:impf
+122	epreuve	dil	33173	p. 119	aussi	ADV	ADV
+122	epreuve	dil	33174	p. 119	bien	ADV	ADV
+122	epreuve	dil	33175	p. 119	que	QUE	QUE
+122	epreuve	dil	33176	p. 119	spinoza	-	-
+122	epreuve	dil	33177	p. 119	la	DET	DET
+122	epreuve	dil	33178	p. 119	division	-	-
+122	epreuve	dil	33179	p. 119	et	CON	CON
+122	epreuve	dil	33180	p. 119	l'	DET	DET
+122	epreuve	dil	33181	p. 119	individuation	-	-
+122	epreuve	dil	33182	p. 119	comme	CON	CON
+122	epreuve	dil	33183	p. 119	imaginaires	-	-
+123	epreuve	hs	82945	p. 272	il	PRO	PRO
+123	epreuve	hs	82946	p. 272	est	VER:pres	VER:pres
+123	epreuve	hs	82947	p. 272	probable	-	-
+123	epreuve	hs	82948	p. 272	que	QUE	QUE
+123	epreuve	hs	82949	p. 272	kant	-	-
+123	epreuve	hs	82950	p. 272	a	VER:pres	VER:pres
+123	epreuve	hs	82951	p. 272	été	VER:pper	VER:pper
+123	epreuve	hs	82952	p. 272	jeté	-	-
+123	epreuve	hs	82953	p. 272	dans	PRP	PRP
+123	epreuve	hs	82954	p. 272	la	DET	DET
+123	epreuve	hs	82955	p. 272	fiction	-	-
+123	epreuve	hs	82956	p. 272	des	DET	DET
+123	epreuve	hs	82957	p. 272	objets	-	-
+123	epreuve	hs	82958	p. 272	transcendantaux	-	-
+123	epreuve	hs	82959	p. 272	par	PRP	PRP
+123	epreuve	hs	82960	p. 272	la	DET	DET
+123	epreuve	hs	82961	p. 272	difficulté	-	-
+123	epreuve	hs	82962	p. 272	qu'	QUE	QUE
+123	epreuve	hs	82963	p. 272	il	PRO	PRO
+123	epreuve	hs	82964	p. 272	éprouvait	VER:impf	VER:impf
+123	epreuve	hs	82965	p. 272	venant	VER:ppre	-
+123	epreuve	hs	82966	p. 272	après	PRP	PRP
+123	epreuve	hs	82967	p. 272	la	DET	DET
+123	epreuve	hs	82968	p. 272	critique	-	-
+123	epreuve	hs	82969	p. 272	de	PRP	PRP
+123	epreuve	hs	82970	p. 272	la	DET	DET
+123	epreuve	hs	82971	p. 272	notion	-	-
+123	epreuve	hs	82972	p. 272	de	PRP	PRP
+123	epreuve	hs	82973	p. 272	substance	-	-
+123	epreuve	hs	82974	p. 272	dans	PRP	PRP
+123	epreuve	hs	82975	p. 272	l'	DET	DET
+123	epreuve	hs	82976	p. 272	école	-	-
+123	epreuve	hs	82977	p. 272	empiriste	-	-
+123	epreuve	hs	82978	p. 272	à	PRP	PRP
+123	epreuve	hs	82979	p. 272	découvrir	VER:infi	VER:infi
+123	epreuve	hs	82980	p. 272	un	DET	DET
+123	epreuve	hs	82981	p. 272	emploi	-	-
+123	epreuve	hs	82982	p. 272	définissable	-	-
+123	epreuve	hs	82983	p. 272	pour	PRP	PRP
+123	epreuve	hs	82984	p. 272	des	DET	DET
+123	epreuve	hs	82985	p. 272	substances	-	-
+123	epreuve	hs	82986	p. 272	dans	PRP	PRP
+123	epreuve	hs	82987	p. 272	le	DET	DET
+123	epreuve	hs	82988	p. 272	monde	-	-
+123	epreuve	hs	82989	p. 272	phénoménal	-	-
+124	epreuve	hs	126466	p. 414	il	PRO	PRO
+124	epreuve	hs	126467	p. 414	propagea	VER:simp	VER:simp
+124	epreuve	hs	126468	p. 414	les	DET	DET
+124	epreuve	hs	126469	p. 414	idées	-	-
+124	epreuve	hs	126470	p. 414	panthéistes	-	-
+124	epreuve	hs	126471	p. 414	et	CON	CON
+124	epreuve	hs	126472	p. 414	déterministes	-	-
+124	epreuve	hs	126473	p. 414	de	PRP	PRP
+124	epreuve	hs	126474	p. 414	schelling	-	-
+124	epreuve	hs	126475	p. 414	et	CON	CON
+124	epreuve	hs	126476	p. 414	de	PRP	PRP
+124	epreuve	hs	126477	p. 414	hegel	-	-
+124	epreuve	hs	126478	p. 414	sans	PRP	PRP
+124	epreuve	hs	126479	p. 414	les	PRO	PRO
+124	epreuve	hs	126480	p. 414	approfondir	VER:infi	VER:infi
+124	epreuve	hs	126481	p. 414	et	CON	CON
+124	epreuve	hs	126482	p. 414	put	VER:simp	VER:simp
+124	epreuve	hs	126483	p. 414	ensuite	ADV	ADV
+124	epreuve	hs	126484	p. 414	les	PRO	PRO
+124	epreuve	hs	126485	p. 414	désavouer	VER:infi	VER:infi
+125	epreuve	per	76934	p. 242	maine	-	-
+125	epreuve	per	76935	p. 242	de	PRP	PRP
+125	epreuve	per	76936	p. 242	biran	-	-
+125	epreuve	per	76937	p. 242	en	PRP	PRP
+125	epreuve	per	76938	p. 242	son	DET	DET
+125	epreuve	per	76939	p. 242	premier	-	-
+125	epreuve	per	76940	p. 242	ouvrage	-	-
+125	epreuve	per	76941	p. 242	influence	-	-
+125	epreuve	per	76942	p. 242	de	PRP	PRP
+125	epreuve	per	76943	p. 242	l'	DET	DET
+125	epreuve	per	76944	p. 242	habitude	-	-
+125	epreuve	per	76945	p. 242	sur	PRP	PRP
+125	epreuve	per	76946	p. 242	la	DET	DET
+125	epreuve	per	76947	p. 242	faculté	-	-
+125	epreuve	per	76948	p. 242	de	PRP	PRP
+125	epreuve	per	76949	p. 242	penser	VER:infi	VER:infi
+125	epreuve	per	76950	p. 242	se	PRO	PRO
+125	epreuve	per	76951	p. 242	rattache	VER:pres	-
+125	epreuve	per	76952	p. 242	à	PRP	PRP
+125	epreuve	per	76953	p. 242	la	DET	DET
+125	epreuve	per	76954	p. 242	thèse	-	-
+125	epreuve	per	76955	p. 242	de	PRP	PRP
+125	epreuve	per	76956	p. 242	destutt	-	-
+125	epreuve	per	76957	p. 242	de	PRP	PRP
+125	epreuve	per	76958	p. 242	tracy	-	-
+125	epreuve	per	76959	p. 242	il	PRO	PRO
+125	epreuve	per	76960	p. 242	admet	VER:pres	VER:pres
+125	epreuve	per	76961	p. 242	que	QUE	QUE
+125	epreuve	per	76962	p. 242	la	DET	DET
+125	epreuve	per	76963	p. 242	faculté	-	-
+125	epreuve	per	76964	p. 242	loco-motrice	-	-
+125	epreuve	per	76965	p. 242	est	VER:pres	VER:pres
+125	epreuve	per	76966	p. 242	le	DET	DET
+125	epreuve	per	76967	p. 242	point	-	-
+125	epreuve	per	76968	p. 242	de	PRP	PRP
+125	epreuve	per	76969	p. 242	départ	-	-
+125	epreuve	per	76970	p. 242	d'	PRP	PRP
+125	epreuve	per	76971	p. 242	où	PRO	PRO
+125	epreuve	per	76972	p. 242	par	PRP	PRP
+125	epreuve	per	76973	p. 242	l'	DET	DET
+125	epreuve	per	76974	p. 242	exercice	-	-
+125	epreuve	per	76975	p. 242	et	CON	CON
+125	epreuve	per	76976	p. 242	par	PRP	PRP
+125	epreuve	per	76977	p. 242	l'	DET	DET
+125	epreuve	per	76978	p. 242	expérience	-	-
+125	epreuve	per	76979	p. 242	le	DET	DET
+125	epreuve	per	76980	p. 242	moi	-	-
+125	epreuve	per	76981	p. 242	prend	VER:pres	VER:pres
+125	epreuve	per	76982	p. 242	connaissance	-	-
+125	epreuve	per	76983	p. 242	de	PRP	PRP
+125	epreuve	per	76984	p. 242	lui-même	PRO	PRO
+126	epreuve	per	127960	p. 406	et	CON	CON
+126	epreuve	per	127961	p. 406	disons	VER:impe	VER:pres
+126	epreuve	per	127962	p. 406	pour	PRP	PRP
+126	epreuve	per	127963	p. 406	descendre	VER:infi	VER:infi
+126	epreuve	per	127964	p. 406	au	DET	DET
+126	epreuve	per	127965	p. 406	dernier	-	-
+126	epreuve	per	127966	p. 406	fond	-	-
+126	epreuve	per	127967	p. 406	de	PRP	PRP
+126	epreuve	per	127968	p. 406	la	DET	DET
+126	epreuve	per	127969	p. 406	question	-	-
+126	epreuve	per	127970	p. 406	que	QUE	QUE
+126	epreuve	per	127971	p. 406	l'	DET	DET
+126	epreuve	per	127972	p. 406	harmonie	-	-
+126	epreuve	per	127973	p. 406	elle-même	PRO	PRO
+126	epreuve	per	127974	p. 406	est	VER:pres	VER:pres
+126	epreuve	per	127975	p. 406	tout	IND	IND
+126	epreuve	per	127976	p. 406	entière	-	-
+126	epreuve	per	127977	p. 406	entre	PRP	PRP
+126	epreuve	per	127978	p. 406	des	DET	DET
+126	epreuve	per	127979	p. 406	actes	-	-
+126	epreuve	per	127980	p. 406	et	CON	CON
+126	epreuve	per	127981	p. 406	des	DET	DET
+126	epreuve	per	127982	p. 406	états	-	-
+126	epreuve	per	127983	p. 406	également	ADV	ADV
+126	epreuve	per	127984	p. 406	mentaux	-	-
+126	epreuve	per	127985	p. 406	car	CON	CON
+126	epreuve	per	127986	p. 406	les	DET	DET
+126	epreuve	per	127987	p. 406	mouvements	-	-
+126	epreuve	per	127988	p. 406	aussi	ADV	ADV
+126	epreuve	per	127989	p. 406	sont	VER:pres	VER:pres
+126	epreuve	per	127990	p. 406	des	DET	DET
+126	epreuve	per	127991	p. 406	représentations	-	-
+127	epreuve	de	5929	p. 51	nous	PRO	PRO
+127	epreuve	de	5930	p. 51	traduisons	VER:pres	-
+127	epreuve	de	5931	p. 51	par	PRP	PRP
+127	epreuve	de	5932	p. 51	enlèvement	-	-
+127	epreuve	de	5933	p. 51	le	DET	DET
+127	epreuve	de	5934	p. 51	mot	-	-
+127	epreuve	de	5935	p. 51	anglais	-	-
+127	epreuve	de	5936	p. 51	abstraction	-	-
+127	epreuve	de	5937	p. 51	dont	PRO	PRO
+127	epreuve	de	5938	p. 51	le	DET	DET
+127	epreuve	de	5939	p. 51	sens	-	-
+127	epreuve	de	5940	p. 51	à	PRP	PRP
+127	epreuve	de	5941	p. 51	la	DET	DET
+127	epreuve	de	5942	p. 51	fois	-	-
+127	epreuve	de	5943	p. 51	logique	-	-
+127	epreuve	de	5944	p. 51	et	CON	CON
+127	epreuve	de	5945	p. 51	métaphorique	-	-
+127	epreuve	de	5946	p. 51	nous	PRO	PRO
+127	epreuve	de	5947	p. 51	paraît	VER:pres	VER:pres
+127	epreuve	de	5948	p. 51	avoir	VER:infi	VER:infi
+127	epreuve	de	5949	p. 51	son	DET	DET
+127	epreuve	de	5950	p. 51	intérêt	-	-
+128	epreuve	de	11118	p. 86	je	PRO	PRO
+128	epreuve	de	11119	p. 86	ne	NEG	NEG
+128	epreuve	de	11120	p. 86	vois	VER:pres	-
+128	epreuve	de	11121	p. 86	que	QUE	QUE
+128	epreuve	de	11122	p. 86	le	DET	DET
+128	epreuve	de	11123	p. 86	sentiment	-	-
+128	epreuve	de	11124	p. 86	de	PRP	PRP
+128	epreuve	de	11125	p. 86	la	DET	DET
+128	epreuve	de	11126	p. 86	pitié	-	-
+128	epreuve	de	11127	p. 86	qui	PRO	PRO
+128	epreuve	de	11128	p. 86	puisse	VER:subp	VER:subp
+128	epreuve	de	11129	p. 86	régénérer	VER:infi	VER:infi
+128	epreuve	de	11130	p. 86	les	DET	DET
+128	epreuve	de	11131	p. 86	hommes	-	-
+128	epreuve	de	11132	p. 86	les	PRO	DET
+128	epreuve	de	11133	p. 86	conduire	VER:infi	-
+128	epreuve	de	11134	p. 86	à	PRP	PRP
+128	epreuve	de	11135	p. 86	la	DET	DET
+128	epreuve	de	11136	p. 86	compréhension	-	-
+128	epreuve	de	11137	p. 86	de	PRP	PRP
+128	epreuve	de	11138	p. 86	la	DET	DET
+128	epreuve	de	11139	p. 86	justice	-	-
+129	epreuve	cdk	24991	p. 83	l'	DET	DET
+129	epreuve	cdk	24992	p. 83	idée	-	-
+129	epreuve	cdk	24993	p. 83	de	PRP	PRP
+129	epreuve	cdk	24994	p. 83	la	DET	DET
+129	epreuve	cdk	24995	p. 83	création	-	-
+129	epreuve	cdk	24996	p. 83	et	CON	CON
+129	epreuve	cdk	24997	p. 83	la	DET	DET
+129	epreuve	cdk	24998	p. 83	croyance	-	-
+129	epreuve	cdk	24999	p. 83	en	PRP	PRP
+129	epreuve	cdk	25000	p. 83	une	DET	DET
+129	epreuve	cdk	25001	p. 83	volonté	-	-
+129	epreuve	cdk	25002	p. 83	consciente	-	-
+129	epreuve	cdk	25003	p. 83	extérieure	-	-
+129	epreuve	cdk	25004	p. 83	au	DET	DET
+129	epreuve	cdk	25005	p. 83	monde	-	-
+129	epreuve	cdk	25006	p. 83	et	CON	CON
+129	epreuve	cdk	25007	p. 83	créatrice	-	-
+129	epreuve	cdk	25008	p. 83	répondent	VER:pres	VER:pres
+129	epreuve	cdk	25009	p. 83	à	PRP	PRP
+129	epreuve	cdk	25010	p. 83	une	DET	DET
+129	epreuve	cdk	25011	p. 83	hypothèse	-	-
+129	epreuve	cdk	25012	p. 83	qui	PRO	PRO
+129	epreuve	cdk	25013	p. 83	n'	NEG	NEG
+129	epreuve	cdk	25014	p. 83	aurait	VER:cond	VER:cond
+129	epreuve	cdk	25015	p. 83	pas	NEG	NEG
+129	epreuve	cdk	25016	p. 83	dû	-	-
+129	epreuve	cdk	25017	p. 83	paraître	VER:infi	VER:infi
+129	epreuve	cdk	25018	p. 83	négligeable	-	-
+130	epreuve	cdk	25135	p. 83	en	PRP	PRP
+130	epreuve	cdk	25136	p. 83	termes	-	-
+130	epreuve	cdk	25137	p. 83	plus	ADV	ADV
+130	epreuve	cdk	25138	p. 83	nets	-	-
+130	epreuve	cdk	25139	p. 83	la	DET	DET
+130	epreuve	cdk	25140	p. 83	question	-	-
+130	epreuve	cdk	25141	p. 83	de	PRP	PRP
+130	epreuve	cdk	25142	p. 83	l'	DET	DET
+130	epreuve	cdk	25143	p. 83	existence	-	-
+130	epreuve	cdk	25144	p. 83	de	PRP	PRP
+130	epreuve	cdk	25145	p. 83	dieu	-	-
+130	epreuve	cdk	25146	p. 83	appartient	VER:pres	VER:pres
+130	epreuve	cdk	25147	p. 83	à	PRP	PRP
+130	epreuve	cdk	25148	p. 83	la	DET	DET
+130	epreuve	cdk	25149	p. 83	raison	-	-
+130	epreuve	cdk	25150	p. 83	pratique	-	-
+130	epreuve	cdk	25151	p. 83	et	CON	CON
+130	epreuve	cdk	25152	p. 83	non	ADV	ADV
+130	epreuve	cdk	25153	p. 83	à	PRP	PRP
+130	epreuve	cdk	25154	p. 83	la	DET	DET
+130	epreuve	cdk	25155	p. 83	raison	-	-
+130	epreuve	cdk	25156	p. 84	pure	-	-

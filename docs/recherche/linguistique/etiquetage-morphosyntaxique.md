@@ -1,542 +1,527 @@
 ---
 title: "Étiquetage morpho-syntaxique"
-description: "La grammaire de Renouvier (pronoms, négations, connecteurs, temps), comptée à découvert, et ce qu'elle date."
+description: "Dix leçons sur l'étiquetage morpho-syntaxique et sur la grammaire de Renouvier, de 1842 à 1906. Les personnes, la négation, les temps, les mots de liaison, et ce que la grammaire peut dater."
 ---
 
 # Étiquetage morpho-syntaxique
 
-Étiqueter un texte, c'est écrire sous chaque mot sa nature (pronom, préposition, verbe à l'imparfait). Les étiqueteurs automatiques le font par apprentissage statistique, avec un taux d'erreur mesurable en moyenne mais impossible à localiser mot par mot. Cette page fait le choix inverse : **n'étiqueter que ce qui est sûr, et publier chaque règle.** Elle recourt aux classes grammaticales fermées (on peut lister *tous* les déterminants du français), aux désinences verbales sans ambiguïté et à des dictionnaires de décision établis mot par mot. La couverture est de 59 % des mots du corpus ; le reste est laissé sans étiquette plutôt qu'étiqueté au risque d'erreur.
-
-Le corpus, celui de la page [Lexicométrie](/recherche/linguistique/lexicometrie/), réunit les **Essais** de 1875, l'**Esquisse** de 1885-1886 et **Le Personnalisme** de 1903, avec le tome révisé de 1892 pour point de contrôle. On compte ici non plus les mots pleins, mais la grammaire (pronoms, négations, connecteurs, temps), soit la couche de la langue qu'un auteur surveille le moins, et qui a beaucoup à dire. **Ouvrir un pli ne fait rien disparaître.**
-
-<div class="dp" id="dp">
 <style>
-/* ===================== LE DÉPLIANT — feuille de style locale =====================
-   Sélecteurs préfixés par #dp : le dépliant l’emporte sur le style natif des details de
-   Material sans recourir à !important, et n'affecte aucune autre page du site.
-   ================================================================================= */
+/* ====== Linguistique informatique : styles propres à la page ======
+   Tout vient des jetons du site (rp.css) : couleurs, polices, rayons. Les quatre thèmes suivent d'eux-mêmes.
+   Une couleur par rôle : --li-c1, les ouvrages de Renouvier ; --li-doux, ce qui est tenu à part ;
+   --li-c2 et --li-c3, deux séries à comparer (toujours nommées par une légende ou un intitulé). */
+.md-typeset { --li-c1: var(--nav-active); --li-c2: var(--accent2); --li-c3: var(--accent3); --li-doux: color-mix(in srgb, var(--text-muted) 42%, var(--bg)); }
+.theme-dark .md-typeset, .theme-cb-dark .md-typeset { --li-doux: color-mix(in srgb, var(--text-muted) 64%, var(--bg)); }
 
-/* --- Remise à zéro du details de Material --- */
-#dp details {
-  display: block; margin: 0; padding: 0; border: 0; border-radius: 0;
-  background: none; box-shadow: none; font-size: inherit;
-}
-#dp summary {
-  display: block; margin: 0; padding: 0; border: 0; border-radius: 0;
-  background: none; box-shadow: none; font-size: inherit; font-weight: inherit;
-  list-style: none; cursor: pointer;
-}
-#dp summary::-webkit-details-marker { display: none; }
+/* référence d'une citation en retrait */
+.md-typeset .li-ref { font-family: var(--police-interface); font-size: .72rem; line-height: 1.5; color: var(--text-muted); margin: .55rem 0 0; }
+.md-typeset .li-ref a { color: inherit; text-decoration: none; }
+.md-typeset .li-ref a:hover, .md-typeset .li-ref a:focus-visible { color: var(--link); }
+.md-typeset .li-ref em { color: inherit; }
 
-#dp {
-  /* Le dépliant emprunte ses couleurs au thème du site : il vit en clair comme en sombre. */
-  --dp-fg:      var(--md-typeset-color, #1c1c1c);
-  --dp-bg:      var(--md-default-bg-color, #ffffff);
-  --dp-accent:  var(--md-accent-fg-color, #37474f);
-  --dp-muted:   var(--md-default-fg-color--light, rgba(0,0,0,.54));
-  --dp-rule:    var(--md-default-fg-color--lighter, rgba(0,0,0,.24));
-  --dp-faint:   var(--md-default-fg-color--lightest, rgba(0,0,0,.06));
-  --dp-serif:   "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
-  --dp-sans:    var(--md-text-font-family, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
-  --dp-pas:     1.1rem;
-  font-family: var(--dp-sans);
-  color: var(--dp-fg);
-  line-height: 1.62;
-  margin: 2.2rem 0 3rem;
-}
-#dp *, #dp *::before, #dp *::after { box-sizing: border-box; }
+/* le texte tel que le programme le lit : formes en minuscules, sans ponctuation */
+.md-typeset .li-brut { font-family: var(--police-titres); font-size: .72rem; letter-spacing: -.01em; line-height: 1.7; background: var(--bg-sidebar); border-radius: var(--rayon); padding: .7rem .9rem; margin: 1rem 0 1.2rem; overflow-wrap: anywhere; }
+.md-typeset .li-brut b { font-weight: 700; color: var(--strong-color); }
 
-/* --- Barre d'outils --- */
-#dp .dp-outils {
-  position: sticky; top: 0; z-index: 5;
-  display: flex; flex-wrap: wrap; align-items: center; gap: .45rem;
-  padding: .5rem 0 .55rem; margin-bottom: 1.3rem;
-  border-bottom: 1px solid var(--dp-rule); background: var(--dp-bg);
-}
-#dp .dp-bouton {
-  font: inherit; font-size: .7rem; letter-spacing: .04em;
-  padding: .28rem .68rem; cursor: pointer;
-  color: var(--dp-fg); background: none;
-  border: 1px solid var(--dp-rule); border-radius: 2px;
-}
-#dp .dp-bouton:hover { border-color: var(--dp-accent); color: var(--dp-accent); }
-#dp .dp-bouton:focus-visible { outline: 2px solid var(--dp-accent); outline-offset: 2px; }
-#dp .dp-compteur {
-  margin-left: auto; font-size: .68rem; color: var(--dp-muted);
-  font-variant-numeric: tabular-nums; letter-spacing: .02em;
-}
+/* figures */
+.md-typeset figure.li-fig { display: block; margin: 1.4rem 0 .4rem; text-align: left; width: 100%; max-width: none; }
+.md-typeset figure.li-fig figcaption { font-family: var(--police-interface); font-style: normal; font-size: .74rem; line-height: 1.45; color: var(--text); max-width: none; margin: 0 0 .5rem; text-align: left; }
+.md-typeset figure.li-fig figcaption strong { font-family: var(--police-titres); font-weight: 700; letter-spacing: -.02em; color: var(--text); }
+.md-typeset figure.li-fig figcaption span { color: var(--text-muted); }
+.li-cols { display: flex; align-items: flex-end; gap: 2px; height: 6.2rem; padding-top: 1rem; }
+.li-c { position: relative; flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; justify-content: center; }
+.li-c i { display: block; width: 72%; max-width: 15px; height: var(--h); min-height: 0; border-radius: 4px 4px 0 0; background: var(--li-c1); }
+.li-c--p i { min-height: 2px; }
+.li-c--r i, .li-c--h i { background: var(--li-doux); }
+.li-c--coupe i { -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - 13px) no-repeat, linear-gradient(#000 0 0) bottom / 100% 9px no-repeat; mask: linear-gradient(#000 0 0) bottom / 100% calc(100% - 13px) no-repeat, linear-gradient(#000 0 0) top / 100% 9px no-repeat; }
+.li-c b { position: absolute; left: 50%; bottom: calc(var(--h) + 2px); transform: translateX(-50%); font-family: var(--police-interface); font-size: .6rem; font-weight: 600; line-height: 1; color: var(--text); white-space: nowrap; pointer-events: none; }
+.li-c--g b { left: 0; transform: none; }
+.li-c--d b { left: auto; right: 0; transform: none; }
+.li-c:hover i { filter: brightness(1.15) saturate(1.1); }
+.li-ans { display: flex; gap: 2px; margin-top: .25rem; font-family: var(--police-interface); font-size: .56rem; line-height: 1; color: var(--text-muted); }
+.li-ans span { flex: 1 1 0; min-width: 0; display: flex; justify-content: center; }
+.li-ans span span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; }
+.li-multiples { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .2rem 1.6rem; }
+.li-multiples figure.li-fig { margin-top: 1rem; min-width: 0; }
+@media screen and (max-width: 44.9375em) { .li-multiples { grid-template-columns: 1fr; } }
+.md-typeset p.li-legende { font-family: var(--police-interface); font-size: .7rem; line-height: 1.5; color: var(--text-muted); margin: .8rem 0 1rem; display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; }
+.li-legende span { display: inline-flex; align-items: center; gap: .4em; }
+.li-legende i { display: inline-block; width: .7em; height: .7em; border-radius: .15em; background: var(--li-c1); }
+.li-legende i.li-l2 { background: var(--li-doux); }
+.li-legende i.li-s1 { background: var(--li-c1); } .li-legende i.li-s2 { background: var(--li-c2); } .li-legende i.li-s3 { background: var(--li-c3); }
+.li-bulle { position: fixed; z-index: 20; max-width: 17rem; padding: .35rem .6rem; border-radius: .5rem; background: var(--panel-bg, var(--bg)); color: var(--text); box-shadow: var(--ombre); font-family: var(--police-interface); font-size: .68rem; line-height: 1.4; pointer-events: none; }
+.li-bulle[hidden] { display: none; }
 
-/* --- Le pli --- */
-#dp .dp-pli { display: block; margin: .05rem 0; }
-#dp .dp-pli + .dp-pli { margin-top: .2rem; }
-#dp .dp-titre { display: flex; align-items: baseline; gap: .5rem; padding: .34rem 0; border-radius: 2px; }
-#dp .dp-titre:hover .dp-texte { color: var(--dp-accent); }
-#dp .dp-titre:focus-visible { outline: 2px solid var(--dp-accent); outline-offset: 2px; }
+/* partage d'un tout : barre mince, les chiffres sont à côté */
+.li-seg { display: flex; gap: 2px; width: 100%; min-width: 7rem; height: 8px; }
+.li-seg i { display: block; height: 100%; border-radius: 4px; flex: 0 0 auto; width: var(--w); }
+.li-seg .li-s1 { background: var(--li-c1); } .li-seg .li-s2 { background: var(--li-c2); } .li-seg .li-s3 { background: var(--li-c3); }
 
-/* Le chevron du pli */
-#dp .dp-titre::before {
-  content: ""; flex: 0 0 auto; position: relative; top: -.14em;
-  width: .32em; height: .32em;
-  border-right: 1.5px solid var(--dp-muted); border-bottom: 1.5px solid var(--dp-muted);
-  border-top: 0; border-left: 0; background: none;
-  transform: rotate(-45deg); transform-origin: center;
-  transition: transform .18s ease, border-color .18s ease;
-}
-#dp .dp-pli[open] > .dp-titre::before { transform: rotate(45deg); border-color: var(--dp-accent); }
-#dp .dp-titre:hover::before { border-color: var(--dp-accent); }
-#dp .dp-texte { font-weight: 600; transition: color .15s ease; }
+.li-partage { margin: 1.2rem 0 1.4rem; display: grid; gap: 1rem; }
+.md-typeset .li-partage__nom { font-family: var(--police-interface); font-size: .78rem; font-weight: 600; margin: 0 0 .35rem; }
+.md-typeset .li-partage__nom em { color: inherit; }
+.md-typeset .li-partage__nom span { font-weight: 400; color: var(--text-muted); margin-left: .5em; }
+.md-typeset .li-partage p.li-legende { margin: .35rem 0 0; color: var(--text); }
 
-/* La marque de lecture : pleine tant que le pli n'a jamais été ouvert, creuse ensuite.
-   C'est la mémoire du parcours : d'un coup d'œil, on voit ce qu'on n'a pas encore vu. */
-#dp .dp-titre::after {
-  content: ""; flex: 0 0 auto; margin-left: auto; align-self: center;
-  width: .4em; height: .4em; border-radius: 50%;
-  background: var(--dp-accent); opacity: .5; border: 0;
-  transition: background .2s ease, box-shadow .2s ease, opacity .2s ease;
-}
-#dp .dp-pli.dp-vu > .dp-titre::after {
-  background: transparent; box-shadow: inset 0 0 0 1px var(--dp-rule); opacity: 1;
-}
+/* courbes et cartes (SVG) */
+.li-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.li-svg text { font-family: var(--police-interface); font-size: 12px; fill: var(--text-muted); }
+.li-svg .li-nom { fill: var(--text); font-weight: 600; }
+.li-svg .li-trait { fill: none; stroke: var(--li-c1); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.li-svg .li-point { fill: var(--li-c1); stroke: var(--bg); stroke-width: 2; }
+.li-svg .li-point--doux { fill: var(--li-doux); }
+.li-svg .li-point--3 { fill: var(--li-c3); }
+.li-svg .li-fleche { fill: none; stroke: var(--li-c3); stroke-width: 2; stroke-linecap: round; }
+.li-svg .li-rappel { stroke: var(--rail); stroke-width: 1.5; stroke-linecap: round; }
+.li-defile { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.li-defile > .li-svg { min-width: 27rem; }
 
-/* Le corps : chaque niveau ajoute un filet à gauche. Les filets s'empilent comme
-   les plis d'un papier qu'on ouvre : la profondeur se compte à l'œil. */
-#dp .dp-corps {
-  margin: .05rem 0 .5rem .16rem;
-  padding: .15rem 0 .15rem var(--dp-pas);
-  border-left: 1px solid var(--dp-rule);
-}
-#dp .dp-pli[open] > .dp-corps { animation: dp-ouvre .22s ease both; }
-@keyframes dp-ouvre { from { opacity: 0; transform: translateY(-2px); } to { opacity: 1; transform: none; } }
-#dp .dp-corps > p { margin: .5rem 0; }
-#dp .dp-corps > p:first-child { margin-top: .2rem; }
+/* tableaux de chiffres */
+.md-typeset .li-chiffres table:not([class]) td:not(:first-child), .md-typeset .li-chiffres table:not([class]) th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.md-typeset .li-chiffres table:not([class]) td:first-child { font-family: var(--police-interface); font-size: .76rem; }
+.md-typeset .li-chiffres .md-typeset__table { display: block; }
+.md-typeset .li-chiffres table:not([class]) { display: table; width: 100%; }
+.md-typeset .li-chiffres td.li-barre { text-align: left; width: 28%; vertical-align: middle; }
+.md-typeset .li-chiffres table:not([class]) th { min-width: 0; }
+.md-typeset .li-etiquettes table:not([class]) td:nth-child(2), .md-typeset .li-etiquettes table:not([class]) th:nth-child(2), .md-typeset .li-etiquettes table:not([class]) td:nth-child(3), .md-typeset .li-etiquettes table:not([class]) th:nth-child(3) { text-align: left; }
+.md-typeset .li-corpus table:not([class]) td:nth-child(2), .md-typeset .li-corpus table:not([class]) th:nth-child(2) { text-align: left; width: 50%; }
+.md-typeset .li-corpus table:not([class]) th:nth-child(2) { min-width: 10.5rem; }
+.md-typeset .li-corpus table:not([class]) td:first-child { font-family: inherit; font-size: inherit; font-variant-numeric: tabular-nums; }
+.md-typeset .li-partages table:not([class]) td:last-child, .md-typeset .li-partages table:not([class]) th:last-child { text-align: left; padding-left: 1.2rem; }
+.md-typeset .li-textes table:not([class]) td:nth-child(3), .md-typeset .li-textes table:not([class]) th:nth-child(3) { text-align: left; width: 46%; }
+.md-typeset .li-textes table:not([class]) td:first-child { white-space: nowrap; }
+.md-typeset .li-textes table:not([class]) th { min-width: 0; }
+.md-typeset .li-textes table:not([class]) td, .md-typeset .li-textes table:not([class]) th { padding-left: .5rem; padding-right: .5rem; }
+.md-typeset .li-chiffres .li-statut { font-family: var(--police-interface); font-size: .68rem; color: var(--text-muted); background: var(--hover-bg); border-radius: 999px; padding: .08rem .5rem; margin-left: .3rem; white-space: nowrap; }
+.md-typeset .li-textes table:not([class]) th:nth-child(3) { min-width: 10.5rem; }
+.md-typeset details.li-valeurs { margin: .2rem 0 1.4rem; font-size: .74rem; }
+.md-typeset details.li-valeurs > summary { cursor: pointer; font-family: var(--police-interface); font-size: .72rem; }
+.md-typeset details.li-valeurs > summary:focus-visible, .md-typeset details.li-reponse > summary:focus-visible { outline: 2px solid var(--nav-active); outline-offset: -2px; border-radius: var(--rayon); }
+.md-typeset .li-mots { font-family: var(--police-interface); font-size: .76rem; line-height: 1.75; }
+.md-typeset .li-mots span { white-space: nowrap; }
+.md-typeset .li-mots small { color: var(--text-muted); font-size: .86em; }
 
-/* --- Rangs : le rang encode la nature du pli, il ne le décore pas --- */
-#dp .dp-rang {
-  flex: 0 0 auto; min-width: 5.4rem;
-  font-size: .61rem; letter-spacing: .11em; text-transform: uppercase;
-  color: var(--dp-muted); font-weight: 500; white-space: nowrap;
-}
-@media (max-width: 44rem) { #dp .dp-rang { min-width: 0; } }
+/* exercices */
+.md-typeset .li-exo { font-family: var(--police-titres); font-size: .7rem; font-weight: 700; letter-spacing: -.01em; color: var(--text-muted); margin: 1.8rem 0 -.5rem; }
+.md-typeset details.li-reponse { margin: .6rem 0 1.6rem; }
+.md-typeset details.li-reponse > summary { cursor: pointer; }
 
-/* Le titre du livre : trois mots empilés, en sérif, comme une page de titre de 1854.
-   Ce sont les mots de Renouvier — ils prennent donc sa voix. */
-#dp .dp-pli[data-rang="titre"] > .dp-titre .dp-texte {
-  font-family: var(--dp-serif); font-size: 1.35rem; font-weight: 400; letter-spacing: .01em;
-}
-#dp .dp-pli[data-rang="titre"] > .dp-titre { padding: .1rem 0; }
-#dp .dp-pli[data-rang="titre"] > .dp-titre .dp-rang { display: none; }
-#dp .dp-pli[data-rang="titre"] > .dp-titre::before { top: -.3em; }
-#dp .dp-pli[data-rang="titre"]:first-of-type { margin-top: .3rem; }
-#dp .dp-pli[data-rang="titre"] + .dp-pli[data-rang="titre"] { margin-top: -.1rem; }
-#dp .dp-pli[data-rang="titre"] > .dp-corps { margin-top: .3rem; margin-bottom: .9rem; }
-#dp .dp-pli[data-rang="essai"] > .dp-titre .dp-texte { font-size: 1.05rem; }
-#dp .dp-pli[data-rang="essai"] > .dp-corps { border-left-color: var(--dp-accent); }
+/* outils */
+.li-outil { background: var(--quote-bg); border-radius: var(--rayon); padding: 1rem 1.1rem 1.15rem; margin: 1.3rem 0 1.6rem; font-family: var(--police-interface); font-size: .76rem; line-height: 1.5; color: var(--text); }
+html:not(.rp-js) .li-outil { display: none; }
+.md-typeset .li-outil p { margin: .5rem 0; }
+.md-typeset .li-outil__titre { font-family: var(--police-titres); font-weight: 700; font-size: .8rem; letter-spacing: -.02em; margin: 0 0 .55rem; }
+.li-outil label.li-champ { display: block; font-weight: 600; margin: .7rem 0 .25rem; }
+.li-outil select, .li-outil input[type="text"] { width: 100%; font: inherit; font-size: .8rem; padding: .5rem .65rem; border: 0; border-radius: .5rem; background: var(--bg); color: var(--text); }
+.li-outil input[type="text"] { font-family: var(--police-titres); letter-spacing: -.01em; }
+.li-outil select:focus-visible, .li-outil input:focus-visible, .li-outil button:focus-visible { outline: 2px solid var(--nav-active); outline-offset: 2px; }
+.md-typeset .li-aide { color: var(--text-muted); font-size: .7rem; }
+.md-typeset .li-verdict { font-weight: 600; margin: .9rem 0 .5rem; min-height: 1.2rem; }
+.li-bouton { font: inherit; font-weight: 600; border: 0; border-radius: .5rem; padding: .38rem .75rem; background: var(--bg); color: var(--text); cursor: pointer; }
+.li-bouton:hover { background: var(--hover-bg); }
+.li-bouton[aria-pressed="true"] { background: var(--nav-active); color: var(--bg); }
+.li-rangee { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; margin: .6rem 0; }
+.li-outil .li-cols { height: 6.6rem; }
+.li-outil .li-sortie table { font-size: .72rem; }
+.li-listes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem 1rem; }
+@media screen and (max-width: 44.9375em) { .li-listes { grid-template-columns: minmax(0, 1fr); } }
+.md-typeset .li-listes h4 { font-family: var(--police-titres); font-size: .7rem; font-weight: 700; margin: .8rem 0 .3rem; color: var(--text); }
+[dir] .md-typeset ol.li-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: .16rem; }
+[dir] .md-typeset ol.li-liste > li { margin: 0; padding: .28rem .6rem; border-radius: .45rem; background: var(--bg); display: grid; grid-template-columns: minmax(0, 1fr) auto 2.5rem; gap: .5rem; align-items: baseline; font-variant-numeric: tabular-nums; }
+.md-typeset p.li-liste__tete { display: grid; grid-template-columns: minmax(0, 1fr) 2.5rem; gap: .5rem; margin: 0 0 .2rem; padding: 0 .6rem; font-family: var(--police-interface); font-size: .6rem; color: var(--text-muted); text-align: right; }
+.md-typeset ol.li-liste > li::before { display: none; }
+.li-liste .li-f { font-family: var(--police-titres); letter-spacing: -.01em; font-weight: 600; }
+.li-liste .li-f { overflow-wrap: anywhere; }
+.li-liste .li-n { color: var(--text-muted); font-size: .68rem; white-space: nowrap; text-align: right; }
+.li-liste .li-i { color: var(--text); font-weight: 600; }
 
-/* --- La voix de Renouvier ---
-   Sérif : Renouvier parle. Sans sérif : on parle de lui. La typographie dit qui parle. */
-#dp .dp-cite {
-  font-family: var(--dp-serif); font-size: .95rem; line-height: 1.72;
-  margin: .75rem 0; padding: .5rem 0 .5rem .9rem;
-  border-left: 2px solid var(--dp-rule); color: var(--dp-fg);
-}
-#dp .dp-cite p { margin: .5rem 0; }
-#dp .dp-cite p:first-child { margin-top: 0; }
-#dp .dp-cite p:last-child { margin-bottom: 0; }
-#dp .dp-source {
-  display: block; margin-top: .45rem; font-family: var(--dp-sans);
-  font-size: .66rem; letter-spacing: .04em; color: var(--dp-muted); font-style: normal;
-}
-
-/* --- Les encarts didactiques --- */
-#dp .dp-note {
-  margin: .8rem 0; padding: .65rem .85rem;
-  background: var(--dp-faint); border-radius: 2px;
-  font-size: .87rem; line-height: 1.58;
-}
-#dp .dp-note p { margin: .4rem 0; }
-#dp .dp-note p:first-of-type { margin-top: 0; }
-#dp .dp-note p:last-child { margin-bottom: 0; }
-#dp .dp-etiquette {
-  display: block; margin-bottom: .32rem;
-  font-size: .61rem; letter-spacing: .13em; text-transform: uppercase;
-  font-weight: 700; color: var(--dp-accent);
-}
-#dp .dp-note--cle { box-shadow: inset 2px 0 0 var(--dp-accent); }
-
-/* --- La charnière : la forme de toute catégorie ---
-   Chaque catégorie de Renouvier a la même forme : deux contraires, et leur synthèse.
-   C'est une machine. La montrer, c'est expliquer neuf chapitres d'un coup. */
-#dp .dp-machine { margin: 1rem 0; display: grid; gap: .4rem; }
-#dp .dp-charniere {
-  display: grid; grid-template-columns: 1fr auto 1fr auto 1.05fr;
-  align-items: center; gap: .45rem; padding: .48rem .7rem;
-  border: 1px solid var(--dp-rule); border-radius: 2px; font-size: .82rem;
-}
-#dp .dp-terme { text-align: center; font-family: var(--dp-serif); }
-#dp .dp-op { color: var(--dp-muted); font-size: .82em; text-align: center; }
-#dp .dp-synthese { text-align: center; font-family: var(--dp-serif); font-weight: 700; color: var(--dp-accent); }
-#dp .dp-nom { font-size: .61rem; letter-spacing: .1em; text-transform: uppercase; color: var(--dp-muted); text-align: right; }
-@media (max-width: 44rem) {
-  #dp .dp-charniere { grid-template-columns: 1fr auto 1fr; row-gap: .25rem; }
-  #dp .dp-charniere .dp-op--fleche { display: none; }
-  #dp .dp-synthese, #dp .dp-nom { grid-column: 1 / -1; text-align: center; }
-  #dp .dp-synthese::before { content: "↓ "; color: var(--dp-muted); font-weight: 400; }
-  #dp .dp-nom { order: -1; text-align: center; margin-bottom: .15rem; }
-}
-
-/* --- Le miroir III / IV --- */
-#dp .dp-cadre { overflow-x: auto; margin: .85rem 0; -webkit-overflow-scrolling: touch; }
-#dp .dp-miroir { width: 100%; min-width: 30rem; border-collapse: collapse; font-size: .79rem; display: table; }
-#dp .dp-miroir th, #dp .dp-miroir td {
-  padding: .38rem .5rem; text-align: left; vertical-align: top;
-  border-bottom: 1px solid var(--dp-faint);
-}
-#dp .dp-miroir th {
-  font-size: .61rem; letter-spacing: .09em; text-transform: uppercase;
-  color: var(--dp-muted); font-weight: 600; border-bottom-color: var(--dp-rule);
-}
-#dp .dp-miroir td:first-child { font-family: var(--dp-serif); font-weight: 700; white-space: nowrap; }
-#dp .dp-ch { font-size: .68rem; color: var(--dp-muted); letter-spacing: .03em; white-space: nowrap; }
-
-/* --- La thèse : mise en avant, mais en linéale. C'est un commentaire, pas Renouvier. --- */
-#dp .dp-these {
-  font-size: 1.02rem; line-height: 1.55; font-weight: 500;
-  margin: .4rem 0 1.3rem; padding: .6rem 0 .6rem .9rem;
-  border-left: 2px solid var(--dp-accent);
-}
-
-/* --- Divers --- */
-#dp .dp-chapo { font-size: .84rem; color: var(--dp-muted); margin: .1rem 0 .65rem; }
-#dp .dp-epigraphe {
-  font-family: var(--dp-serif); font-size: .76rem; letter-spacing: .06em;
-  text-transform: uppercase; color: var(--dp-accent); margin: .25rem 0 .75rem;
-}
-#dp .dp-liste { margin: .55rem 0; padding-left: 1.05rem; }
-#dp .dp-liste li { margin: .28rem 0; }
-#dp .dp-legende {
-  display: flex; flex-wrap: wrap; gap: 1rem;
-  font-size: .68rem; color: var(--dp-muted);
-  margin-top: 1.6rem; padding-top: .8rem; border-top: 1px solid var(--dp-faint);
-}
-#dp .dp-puce { display: inline-block; width: .4em; height: .4em; border-radius: 50%; background: var(--dp-accent); opacity: .5; margin-right: .35em; vertical-align: middle; }
-#dp .dp-puce--vue { background: transparent; box-shadow: inset 0 0 0 1px var(--dp-rule); opacity: 1; }
-
-@media (prefers-reduced-motion: reduce) {
-  #dp *, #dp *::before, #dp *::after { animation: none !important; transition: none !important; }
-}
-/* --- Le double miroir : le même outil sur le monde, puis sur l'homme.
-   À gauche il échoue (gris), à droite il réussit (accent). La couleur porte l'argument. --- */
-#dp .dp-double td.dp-non { color: var(--dp-muted); }
-#dp .dp-double td.dp-oui { color: var(--dp-accent); font-weight: 600; font-family: var(--dp-serif); }
-#dp .dp-double th.dp-tete-non, #dp .dp-double th.dp-tete-oui { text-align: left; }
-#dp .dp-double th.dp-tete-oui { color: var(--dp-accent); }
-
-/* --- L'escalier des formulaires : quatre marches, un pli à chaque charnière --- */
-#dp .dp-escalier { margin: 1rem 0; display: grid; gap: .3rem; }
-#dp .dp-marche {
-  display: grid; grid-template-columns: 4.6rem 1fr; gap: .7rem; align-items: baseline;
-  padding: .45rem .7rem; border-left: 2px solid var(--dp-rule); font-size: .84rem;
-}
-#dp .dp-marche--pli {
-  border-left-color: var(--dp-accent); background: var(--dp-faint);
-  font-family: var(--dp-serif); font-size: .8rem;
-}
-#dp .dp-marche-num { font-size: .61rem; letter-spacing: .1em; text-transform: uppercase; color: var(--dp-muted); }
-#dp .dp-marche--pli .dp-marche-num { color: var(--dp-accent); font-family: var(--dp-sans); }
-@media (max-width: 44rem) {
-  #dp .dp-marche { grid-template-columns: 1fr; gap: .15rem; }
-}
-/* --- L'appareil critique ---
-   Deux états d'une même phrase, l'un sous l'autre, la variante seule en relief.
-   C'est la figure de cette page : tout le reste du texte est identique, et c'est
-   précisément ce qui rend le mot changé lisible. */
-#dp .dp-variante {
-  margin: 1rem 0; border: 1px solid var(--dp-rule); border-radius: 2px; overflow: hidden;
-}
-#dp .dp-var-ligne {
-  display: grid; grid-template-columns: 3.2rem 1fr; gap: .7rem; align-items: baseline;
-  padding: .6rem .8rem; font-family: var(--dp-serif); font-size: .92rem; line-height: 1.55;
-}
-#dp .dp-var-ligne + .dp-var-ligne { border-top: 1px solid var(--dp-faint); }
-#dp .dp-var-an {
-  font-family: var(--dp-sans); font-size: .63rem; letter-spacing: .09em;
-  color: var(--dp-muted); font-variant-numeric: tabular-nums; white-space: nowrap;
-}
-#dp .dp-var-ligne--neuf { background: var(--dp-faint); }
-#dp .dp-var-ligne--neuf .dp-var-an { color: var(--dp-accent); font-weight: 700; }
-#dp .dp-avant { text-decoration: line-through; text-decoration-thickness: 1px; opacity: .55; }
-#dp .dp-apres { color: var(--dp-accent); font-weight: 700; }
-#dp .dp-ajout {
-  color: var(--dp-accent); box-shadow: inset 0 -.5em 0 -.1em var(--dp-faint);
-}
-@media (max-width: 44rem) {
-  #dp .dp-var-ligne { grid-template-columns: 1fr; gap: .1rem; }
-}
-
-/* --- La balance : ce qui entre, ce qui sort, ce qui ne bouge pas --- */
-#dp .dp-balance { display: grid; gap: .35rem; margin: 1rem 0; }
-#dp .dp-poste {
-  display: grid; grid-template-columns: 1.5rem 1fr; gap: .6rem; align-items: baseline;
-  padding: .42rem .7rem; border-left: 2px solid var(--dp-rule); font-size: .85rem;
-}
-#dp .dp-poste--plus { border-left-color: var(--dp-accent); }
-#dp .dp-poste--socle { border-left-style: dotted; }
-#dp .dp-signe { font-family: var(--dp-serif); font-weight: 700; text-align: center; color: var(--dp-muted); }
-#dp .dp-poste--plus .dp-signe { color: var(--dp-accent); }
-#dp .dp-renvoi { margin: .95rem 0 0; font-size: .8rem; color: var(--dp-muted); }
-#dp .dp-renvoi a { color: var(--dp-accent); }
-
-/* --- tableaux de chiffres (ajout lexicométrie) --- */
-#dp table.dp-tab{border-collapse:collapse;margin:.9rem 0;font-size:.86em;line-height:1.45;width:auto}
-#dp table.dp-tab th,#dp table.dp-tab td{border:1px solid var(--md-default-fg-color--lightest);padding:.28rem .6rem;text-align:right;font-variant-numeric:tabular-nums}
-#dp table.dp-tab th:first-child,#dp table.dp-tab td:first-child{text-align:left;font-style:normal}
-#dp table.dp-tab thead th{background:var(--md-code-bg-color);font-weight:600}
-#dp table.dp-tab td.dp-t92{color:var(--dp-muted);font-style:italic}
+/* une phrase étiquetée : la forme, et dessous son étiquette */
+.li-phrase { display: flex; flex-wrap: wrap; gap: .5rem .18rem; margin: .9rem 0 1.1rem; line-height: 1.2; }
+.li-m { display: inline-flex; flex-direction: column; align-items: center; padding: .22rem .34rem .26rem; border-radius: .4rem; background: var(--bg-sidebar); }
+.li-outil .li-m { background: var(--bg); }
+.li-m span { font-family: var(--police-texte); font-size: .86rem; color: var(--text); }
+.li-m small { font-family: var(--police-titres); font-size: .56rem; letter-spacing: -.02em; color: var(--text-muted); margin-top: .12rem; min-height: .7rem; }
+.li-m--v small { color: var(--strong-color); font-weight: 700; }
+.li-m--0 { background: transparent; }
+.li-outil .li-m--0 { background: transparent; }
+.li-m--x { background: var(--alerte-bg); }
+.li-outil .li-m--x { background: var(--alerte-bg); }
+@media print { .li-outil { display: none; } .md-typeset details.li-reponse > :not(summary), .md-typeset details.li-valeurs > :not(summary) { display: block; } }
 </style>
-<div class="dp-outils">
-<button class="dp-bouton" type="button" data-dp="tout">Tout déplier</button>
-<button class="dp-bouton" type="button" data-dp="rien">Tout replier</button>
-<button class="dp-bouton" type="button" data-dp="neufs">Aller au premier pli non ouvert</button>
-<span class="dp-compteur" id="dp-compteur" aria-live="polite"></span>
+
+« J'avoue donc nettement que je continue Kant » ([*Premier Essai*, 1854, p. X][e1a-1]), écrit Renouvier en 1854 dans la préface du *Premier Essai*. En 1903, la préface du *Personnalisme* annonce une question qui « nous donne la tâche de démontrer par des raisons, logiques d'abord, morales ensuite, que la connaissance de la personne en tant que conscience et volonté est le fondement de toutes les connaissances humaines » ([*Le Personnalisme*, p. I][per-1]). Entre ces deux phrases, l'auteur a cessé de dire *je*. La [page de lexicométrie](lexicometrie.md) compte les mots de Renouvier. Celle-ci regarde sa grammaire : qui parle dans ses livres, comment il nie, à quels temps il écrit, par quels mots il lie ses phrases.
+
+Ces questions demandent que l'on sache, pour chaque mot, à quelle classe grammaticale il appartient. *Je* est toujours un pronom, mais *la* est tantôt un article, tantôt un pronom, et *point* tantôt un nom, tantôt une négation. Donner à chaque mot d'un texte l'étiquette de sa classe s'appelle l'*étiquetage morpho-syntaxique*. Cette page explique l'opération, mesure ce que vaut le programme qui l'accomplit ici, puis s'en sert pour lire Renouvier. Les [quatre premières leçons](#1-etiqueter-un-texte) portent sur l'outil, les [cinq suivantes](#5-les-personnes) sur ce qu'il fait voir.
+
+Le corpus est celui de la lexicométrie, vingt-six ouvrages et 5 327 950 mots, et les mesures portent sur la voix de l'auteur, citations écartées. Le programme et ses fichiers de contrôle sont décrits à la page [Méthode et reproductibilité](methode.md).
+
+## 1. Étiqueter un texte
+
+Voici une phrase du *Manuel de philosophie moderne* de 1842, où Renouvier résume Descartes, « Comprendre, c'est embrasser de la pensée, mais pour savoir une chose, il suffit de la toucher de la pensée » ([*Manuel de philosophie moderne*, p. 72][mpm-13]). Le programme la lit ainsi, chaque mot suivi de l'étiquette qu'il lui donne.
+
+<div class="li-phrase"><span class="li-m li-m--v"><span>comprendre</span><small>V:infi</small></span><span class="li-m"><span>c&#x27;</span><small>PRO</small></span><span class="li-m li-m--v"><span>est</span><small>V:pres</small></span><span class="li-m li-m--v"><span>embrasser</span><small>V:infi</small></span><span class="li-m"><span>de</span><small>PRP</small></span><span class="li-m"><span>la</span><small>DET</small></span><span class="li-m li-m--0"><span>pensée</span><small></small></span><span class="li-m"><span>mais</span><small>CON</small></span><span class="li-m"><span>pour</span><small>PRP</small></span><span class="li-m li-m--v"><span>savoir</span><small>V:infi</small></span><span class="li-m"><span>une</span><small>DET</small></span><span class="li-m li-m--0"><span>chose</span><small></small></span><span class="li-m"><span>il</span><small>PRO</small></span><span class="li-m li-m--0"><span>suffit</span><small></small></span><span class="li-m"><span>de</span><small>PRP</small></span><span class="li-m"><span>la</span><small>PRO</small></span><span class="li-m li-m--v"><span>toucher</span><small>V:infi</small></span><span class="li-m"><span>de</span><small>PRP</small></span><span class="li-m"><span>la</span><small>DET</small></span><span class="li-m li-m--0"><span>pensée</span><small></small></span></div>
+
+La forme *la* s'y lit trois fois. Dans *de la pensée*, elle est un article, que le programme range parmi les déterminants ; dans *de la toucher*, elle est un pronom, qui remplace *une chose*. Le programme a su les distinguer. Quatre mots restent sans étiquette, les trois noms et le verbe *suffit*. La [troisième leçon](#3-des-regles) en donne la raison.
+
+Les étiquettes forment un jeu de vingt classes. Le tableau donne pour chacune le nombre de mots qui la reçoivent dans les vingt-six ouvrages.
+
+<div class="li-chiffres li-etiquettes" markdown="1">
+
+| Étiquette | Classe | Exemples | Mots |
+|---|---|---|---|
+| DET | déterminant | *le, une, cette, nos* | 939 846 |
+| PRP | préposition | *de, à, par, sans* | 725 278 |
+| PRO | pronom | *je, la, qui, celui* | 479 778 |
+| CON | conjonction | *et, mais, si, lorsque* | 293 788 |
+| ADV | adverbe | *très, ainsi, seulement* | 213 625 |
+| VER:pres | verbe au présent, liste de formes sûres | *est, peut, doit* | 191 383 |
+| VER:infi | infinitif | *être, démontrer* | 144 264 |
+| QUE | que, sans départager conjonction et pronom | *que, qu'* | 131 049 |
+| IND | indéfini, sans départager déterminant, pronom et adjectif | *tout, même, autre, quelque* | 112 794 |
+| NEG | négation | *ne, pas, point* | 112 391 |
+| VER:impf | imparfait | *était, pensait* | 37 666 |
+| VER:cond | conditionnel | *serait, pourrait* | 22 519 |
+| VER:simp | passé simple | *fut, donna* | 16 346 |
+| NUM | numéral | *deux, cent* | 12 634 |
+| VER:ppre | participe présent d'être et d'avoir, gérondif | *étant, en disant* | 12 249 |
+| VER:futu | futur | *sera, montrerai* | 12 159 |
+| VER:subp | subjonctif présent, liste de formes sûres | *soit, puisse* | 11 133 |
+| VER:pper | participe passé d'être et d'avoir | *été, eu* | 6 183 |
+| VER:subi | subjonctif imparfait | *fût, donnât* | 4 797 |
+| INT | interjection | *ô, hélas* | 166 |
+
 </div>
 
-<details class="dp-pli" data-rang="protocole">
-<summary class="dp-titre"><span class="dp-rang">la règle du jeu</span><span class="dp-texte">Étiqueter à découvert</span></summary>
-<div class="dp-corps">
-<p>On n'emploie que trois familles d'étiquettes, correspondant à trois degrés de certitude.</p>
-<p><strong>Les classes fermées.</strong> Déterminants, pronoms, prépositions, conjonctions, négations et formes conjuguées d'<em>être</em> et d'<em>avoir</em> forment des listes finies, connues en entier. Un mot y figure ou n'y figure pas ; l'appartenance à la classe est sûre, même quand la fonction exacte (<em>le</em> article ou pronom, <em>que</em> relatif ou conjonction) ne l'est pas. Elles couvrent à elles seules plus de la moitié de tout texte français.</p>
-<p><strong>Les désinences sans ambiguïté.</strong> Une forme en <em>-erait</em> est un conditionnel ; une forme en <em>-ait</em> ou <em>-aient</em> hors conditionnel, un imparfait ; une forme en <em>-èrent</em>, un passé simple. Ces règles valent <em>sauf exceptions, toutes listées</em>, car le français tend des pièges. Ainsi, <em>fait</em>, <em>sait</em> et <em>parfait</em> ne sont pas des imparfaits ; <em>diffèrent</em> et <em>considèrent</em> sont des présents, non des passés simples ; ni <em>vrai</em> ni <em>considérons</em> ne sont des futurs ; <em>considérait</em> (imparfait de <em>considérer</em>) se distingue de <em>considérerait</em> (conditionnel) par une seule syllabe. Chaque piège rencontré dans le corpus a été tranché individuellement. Les principales décisions figurent au dernier pli, leur intégralité (dictionnaires et programme) dans la page <a href="/recherche/linguistique/methode/">Méthode et reproductibilité</a>.</p>
-<p><strong>Les adverbes en <em>-ment</em>.</strong> <em>Nécessairement</em> est un adverbe, <em>mouvement</em> un nom, <em>forment</em> un verbe, et aucune règle mécanique ne les départage tous. Les terminaisons sûres (<em>-quement</em>, <em>-ellement</em>, <em>-amment</em>…) sont traitées par règle, le reste mot par mot. Le résidu non classé compte 918 occurrences sur plus d'un million, soit moins d'un mot sur mille.</p>
-<table class="dp-tab">
-<thead><tr><th>strate</th><th>mots étiquetés</th></tr></thead>
-<tbody>
-<tr><td>1875</td><td>59,1 %</td></tr>
-<tr><td>1885-1886</td><td>59,3 %</td></tr>
-<tr><td>1903</td><td>58,3 %</td></tr>
-<tr><td class="dp-t92"><em>1892</em></td><td class="dp-t92">58,4 %</td></tr>
-</tbody>
-</table>
-<p>Les 41 % restants (l'essentiel des noms, adjectifs et verbes au présent) demeurent volontairement sans étiquette. On perd en couverture ce qu'on gagne en certitude. Chaque chiffre des plis suivants est ainsi vérifiable à la main.</p>
+Au total, 65 % des mots reçoivent une étiquette. Le reste est fait des noms, des adjectifs, des participes passés et de la plupart des verbes au présent, que le programme laisse de côté.
+
+## 2. L'ambiguïté
+
+La difficulté de l'étiquetage tient en un mot, l'*ambiguïté*. Une même forme appartient à plusieurs classes, et seul le contexte décide. Le français y est exposé dans ses mots les plus fréquents. Le tableau donne, pour quelques formes, les classes entre lesquelles le programme a tranché et la part de chacune dans le corpus.
+
+<div class="li-chiffres li-partages" markdown="1">
+
+| Forme | Occurrences | Partage |
+|---|---|---|
+| *le, la, les, l'* | 559 078 | déterminant 95 %, pronom 5 % |
+| *en* | 69 917 | préposition 81 %, pronom 19 % |
+| *ce, c'* | 53 280 | pronom 67 %, déterminant 33 % |
+| *si* | 14 697 | conjonction 76 %, adverbe 24 % |
+| *soit* | 6 880 | verbe 59 %, conjonction 41 % |
+| *point* | 10 920 | négation 51 %, nom 49 % |
+| *pas* | 31 841 | négation 97 %, nom 3 % |
+| *être* | 16 034 | verbe 76 %, nom 24 % |
+| *bien* | 10 649 | adverbe 76 %, nom 24 % |
+
 </div>
+
+Les formes *le*, *la*, *les* et *l'* sont presque toujours des articles. Mais elles reviennent plus de cinq cent mille fois, et les pronoms qui se cachent parmi elles se comptent par dizaines de milliers. La forme *point* se partage par moitié entre le nom, celui du *point de vue*, et la négation. La forme *être* est un nom une fois sur quatre, ce qui est la marque d'un corpus de philosophie.
+
+Une liste de mots ne suffit donc pas. Il faut des règles qui regardent le contexte, ou un modèle qui l'ait appris.
+
+## 3. Des règles
+
+Il existe deux familles d'étiqueteurs. Les uns appliquent des règles écrites à la main. Les autres sont statistiques. On leur donne un grand texte déjà étiqueté par des grammairiens, et ils y apprennent quelle étiquette est la plus probable pour chaque forme dans chaque contexte. Les seconds sont aujourd'hui les plus répandus et les plus complets. Ils ont appris la langue dans des textes de notre temps, des journaux pour la plupart, et la prose de Renouvier s'en éloigne par son vocabulaire et par sa syntaxe.
+
+Le programme de cette page appartient à la première famille. Ses règles se lisent, chacune de ses décisions s'explique, et il fonctionne sans autre ressource que le texte lui-même. En contrepartie, il renonce à étiqueter ce qu'il ne peut reconnaître à coup sûr. Il procède en trois étages.
+
+**Les listes.** Les classes des mots grammaticaux sont *fermées*. La langue a quelques dizaines de déterminants, de pronoms, de prépositions et de conjonctions, et n'en crée pas. Le programme en porte la liste, avec toutes les formes des verbes *être* et *avoir*. Ces listes suffisent à étiqueter plus de la moitié des mots d'un texte.
+
+**Le contexte.** Une trentaine de formes de ces listes sont ambiguës. Pour chacune, une règle regarde les mots voisins. *Le*, *la*, *les* et *l'* sont des pronoms quand un verbe conjugué les suit, comme dans *on la voit*, quand un pronom sujet ou la négation *ne* les précède, ou devant un infinitif que régit une préposition, comme dans *de la toucher* ; ils sont des déterminants dans tous les autres cas. *Pas* et *point* ferment une négation quand *ne* les précède de six mots au plus et qu'aucun article ne les touche, ce qui écarte *au point de* et *un pas*.
+
+**La forme du verbe.** Les verbes forment une classe *ouverte*, que nulle liste n'épuise. Le programme les reconnaît à leur terminaison, sous une condition. Une forme en *-ait* est un imparfait si ce qui précède la terminaison est le radical d'un infinitif connu. Ainsi *pensait* est reconnu parce que *penser* existe, tandis que *parfait*, *attrait* et *souhait* sont écartés faute de *parfer*, d'*attrer* et de *souher*. Les infinitifs connus sont ceux que le corpus atteste lui-même, après *se*, après un verbe comme *pouvoir*, *devoir* ou *falloir*, après *ne pas*, ou par la rencontre de leur participe et d'une forme conjuguée. Le programme en relève ainsi 1 538, et c'est Renouvier qui lui fournit son dictionnaire des verbes.
+
+Cette prudence a un prix. Le présent de l'indicatif n'a pas de terminaison qui lui soit propre. *Pense* est un verbe, *défense* un nom, et rien dans la forme ne les sépare. Le programme n'étiquette donc au présent qu'une liste de formes sûres, *peut*, *doit*, *faut*, et laisse les autres. Les temps qu'il reconnaît bien sont ceux qui se voient, l'imparfait, le passé simple, le futur, le conditionnel, l'imparfait du subjonctif. Ce sont eux que la [septième leçon](#7-les-temps) compte.
+
+## 4. Évaluer
+
+Un étiqueteur se juge sur pièces. On tire au hasard des passages du corpus, on donne à chaque mot l'étiquette que la lecture du passage lui reconnaît, et l'on compare cette annotation de référence à celle du programme. Trois mesures résument la comparaison. La *couverture* est la part des mots qui reçoivent une étiquette. La *précision* est la part des étiquettes posées qui sont justes. Le *rappel* d'une classe est la part de ses mots que le programme a retrouvés. Un étiqueteur prudent a une précision haute et un rappel plus bas ; il se tait plutôt que de se tromper.
+
+L'évaluation a suivi la règle de tout apprentissage, qui est de ne pas juger sur les exemples qui ont servi à apprendre. Un premier échantillon de 78 passages, trois par ouvrage, a servi à mettre les règles au point, les erreurs qu'on y relevait conduisant à les corriger. Les règles une fois arrêtées, un second échantillon de 52 passages, deux par ouvrage, a été tiré et annoté. Le programme ne l'avait jamais vu.
+
+<div class="li-chiffres" markdown="1">
+
+| Échantillon | Passages | Mots | Étiquetés | Erreurs | Précision |
+|---|---|---|---|---|---|
+| Mise au point | 78 | 2 604 | 67,5 % | 4 | 99,8 % |
+| Épreuve, règles arrêtées | 52 | 1 839 | 66,1 % | 9 | 99,3 % |
+| Épreuve, après les règles ajoutées | 52 | 1 839 | 66,2 % | 2 | 99,8 % |
+
+</div>
+
+L'épreuve est la mesure qui compte. Elle est un peu plus sévère que la mise au point, avec 9 erreurs sur 1 216 étiquettes, soit une précision de 99,3 %. Ces erreurs instruisent, parce qu'elles sont celles d'un corpus de philosophie. Deux fois, le programme a pris pour un pronom un *moi* qui est un nom, comme dans *l'anéantissement du moi*. Deux fois, il a vu une conjonction dans un *si* adverbe, comme dans *si profond*. Deux fois, il a pris pour un article le *l'* de *si l'on*, qui fait corps avec le pronom. Il a manqué le pronom de *ne pas le faire* et celui de *les conduire*, et il a compté pour un présent l'impératif *disons*. Des règles ajoutées après coup corrigent sept de ces erreurs. La dernière ligne du tableau donne le résultat du programme ainsi complété, sur un échantillon qui n'est plus neuf pour lui, et elle vaut comme indication.
+
+Les deux échantillons contiennent trop peu de verbes à chaque temps pour juger de la troisième partie du programme. Un contrôle par étiquette la juge à part. Pour chacune de dix classes, cent occurrences ont été tirées au hasard dans tout le corpus et relues une à une.
+
+<div class="li-chiffres" markdown="1">
+
+| Classe | Occurrences relues | Justes |
+|---|---|---|
+| imparfait | 100 | 100 |
+| conditionnel | 100 | 100 |
+| futur | 100 | 100 |
+| passé simple | 100 | 99 |
+| subjonctif imparfait | 100 | 100 |
+| infinitif | 100 | 98 |
+| gérondif | 100 | 100 |
+| adverbe en *-ment* | 100 | 99 |
+| *pas* et *point* de négation | 100 | 100 |
+| *point* de négation | 100 | 99 |
+
+</div>
+
+Les cinq erreurs relevées tiennent à des homographes. Le latin *causa* a la forme d'un passé simple, *le souvenir* et *l'être* celle d'infinitifs, *renouvellement* celle d'un adverbe, et le *point* de *au point de* suivait de près une négation. Trois ont conduit à compléter une liste ou une règle.
+
+Le rappel reste la limite de l'outil. À l'épreuve, le programme retrouve tous les déterminants et toutes les prépositions, 99 % des pronoms et 95 % des infinitifs. Il ne retrouve que 62 % des verbes au présent et 33 % des participes présents, dont il ne reconnaît que le gérondif, *en disant*. Les comptages qui suivent ne s'appuient que sur les classes dont la précision et le rappel sont établis.
+
+<div class="li-outil" id="li-ech">
+<p class="li-outil__titre">Lire l'échantillon de référence</p>
+<div class="li-rangee">
+<button type="button" class="li-bouton" data-pas="-1" aria-label="Passage précédent">←</button>
+<button type="button" class="li-bouton" data-pas="1" aria-label="Passage suivant">→</button>
+<button type="button" class="li-bouton" data-vue="prog" aria-pressed="true">Le programme</button>
+<button type="button" class="li-bouton" data-vue="ref" aria-pressed="false">La référence</button>
+<button type="button" class="li-bouton" data-ecart="1">Erreur suivante</button>
+</div>
+<p class="li-verdict" role="status" aria-live="polite"></p>
+<div class="li-sortie"></div>
+<p class="li-aide">Cent trente passages et leur annotation de référence. Un mot sur fond coloré porte une étiquette que la référence contredit. Les mots que le programme laisse sans étiquette se voient en passant à la référence. Les étiquettes des verbes commencent par V, suivi du temps.</p>
+</div>
+
+<p class="li-exo">Exercice 1</p>
+
+Dans la phrase « Le manuscrit latin du curieux ouvrage que nous donnons au public porte ce simple titre » ([*Uchronie*, p. I][uch-2]), quelle est la classe de *le*, de *que*, de *nous*, de *ce* ? Lesquelles de ces formes sont ambiguës ?
+
+<details class="li-reponse" markdown="1">
+<summary>Réponse</summary>
+
+*Le* est un déterminant, puisqu'un nom le suit. *Que* est ici un pronom relatif, que le programme range sous une étiquette à part, QUE, sans chercher à le distinguer de la conjonction. *Nous* est un pronom, sujet de *donnons*. *Ce* est un déterminant devant *simple titre*. Trois de ces formes sont ambiguës. *Le* et *ce* peuvent être des pronoms (*il le sait*, *ce qui est*) et *que* une conjonction. *Nous* est toujours un pronom, sujet ou complément selon la phrase. Le programme étiquette les quatre correctement, *le* et *ce* par une règle de contexte, *que* et *nous* par leur liste.
+
 </details>
 
-<details class="dp-pli" data-rang="voix">
-<summary class="dp-titre"><span class="dp-rang">le paradoxe</span><span class="dp-texte">Le « je » s'efface dans <em>Le Personnalisme</em></span></summary>
-<div class="dp-corps">
-<p>Les fréquences des pronoms personnels pour 10 000 mots, mesure la plus simple de l'appareil, livrent le résultat le plus étonnant de toute l'étude.</p>
-<table class="dp-tab">
-<thead><tr><th>pronom</th><th>1875</th><th>1886</th><th>1903</th><th>1892</th></tr></thead>
-<tbody>
-<tr><td><strong>je, j'</strong></td><td><strong>53,6</strong></td><td><strong>27,2</strong></td><td><strong>5,4</strong></td><td class="dp-t92">19,7</td></tr>
-<tr><td>me, m', moi</td><td>21,2</td><td>10,6</td><td>4,9</td><td class="dp-t92">7,0</td></tr>
-<tr><td>nous</td><td>66,4</td><td>47,0</td><td>65,8</td><td class="dp-t92">52,1</td></tr>
-<tr><td>on</td><td>71,7</td><td>65,3</td><td>44,1</td><td class="dp-t92">72,3</td></tr>
-<tr><td>il, ils</td><td>127,9</td><td>136,3</td><td>118,0</td><td class="dp-t92">109,7</td></tr>
-</tbody>
-</table>
-<p>D'un livre à l'autre, le <em>je</em> est divisé par dix. L'auteur des <em>Essais</em> parle en son nom à chaque page, qu'il expose, maintienne ou réponde :</p>
-<div class="dp-cite">
-<p>Il est vrai que je ne comprends la loi de finalité que sous condition d'une conscience posée, apte à poursuivre un but.</p>
-<span class="dp-source">Deuxième Essai, t. III, p. 247</span>
-</div>
-<p>L'auteur du <em>Personnalisme</em> a presque cessé de dire <em>je</em>. Sa phrase type est impersonnelle, à sujet abstrait :</p>
-<div class="dp-cite">
-<p>La justice subjective comporte donc une limitation mutuelle des actes des agents moraux.</p>
-<span class="dp-source">Le Personnalisme, p. 36</span>
-</div>
-<p>Le paradoxe est que la doctrine prend le nom de la <em>personne</em> au moment précis où la première personne quitte la prose. Il se dissout si l'on distingue deux choses que le mot <em>personnel</em> confond, la thèse et le ton. La thèse (toute vérité est affirmée par quelqu'un) n'a jamais été aussi ferme ; le ton n'a plus besoin de la porter, car elle est portée par le système entier. Le <em>je</em> des <em>Essais</em> était un instrument de combat ; le combat gagné, l'instrument se range. Reste le <em>nous</em> de méthode, qui fléchit dans l'Esquisse mais retrouve en 1903 son niveau de 1875 (66,4 → 47,0 → 65,8). Pronom de l'auteur et de son lecteur marchant ensemble, il était constitutif et demeure.</p>
-</div>
+<p class="li-exo">Exercice 2</p>
+
+Sur les cent formes que le programme a données pour des infinitifs, 98 l'étaient. À l'épreuve, la référence comptait 62 infinitifs, dont 59 ont été reconnus. Quelle est la précision, quel est le rappel, et lequel des deux importe pour compter les infinitifs d'un ouvrage ?
+
+<details class="li-reponse" markdown="1">
+<summary>Réponse</summary>
+
+La précision est de 98 % et le rappel de 95 %. Les deux importent, et ils jouent en sens contraire. Le programme compte un peu trop d'infinitifs, parce que quelques-uns de ceux qu'il annonce sont des noms, et un peu trop peu, parce qu'il en manque. Pour comparer deux ouvrages, il suffit que ces deux défauts soient les mêmes de l'un à l'autre, ce qui est vraisemblable quand les ouvrages sont du même auteur et de la même langue. Pour donner un nombre absolu d'infinitifs, il faudrait corriger le compte de l'un et de l'autre.
+
 </details>
 
-<details class="dp-pli" data-rang="négation">
-<summary class="dp-titre"><span class="dp-rang">l'archaïsme tenu</span><span class="dp-texte">Point ou pas</span></summary>
-<div class="dp-corps">
-<p>Le français du XIXᵉ siècle connaît deux négations pleines, la moderne <em>ne… pas</em> et l'ancienne <em>ne… point</em>, déjà littéraire. Suivent la part de <em>point</em> parmi les deux et la densité totale de la négation.</p>
-<table class="dp-tab">
-<thead><tr><th>strate</th><th>ne… pas</th><th>ne… point</th><th>part de <em>point</em></th><th><em>ne</em> pour 10 000 mots</th></tr></thead>
-<tbody>
-<tr><td>1875</td><td>2 613</td><td>554</td><td><strong>17,5 %</strong></td><td>163</td></tr>
-<tr><td>1885-1886</td><td>2 286</td><td>329</td><td>12,6 %</td><td>136</td></tr>
-<tr><td>1903</td><td>951</td><td>143</td><td>13,1 %</td><td>135</td></tr>
-<tr><td class="dp-t92"><em>1892</em></td><td class="dp-t92">499</td><td class="dp-t92">86</td><td class="dp-t92">14,7 %</td><td class="dp-t92">138</td></tr>
-</tbody>
-</table>
-<p>Deux faits ressortent. D'abord, <em>point</em> recule après les <em>Essais</em> sans disparaître et se stabilise jusqu'au bout autour d'une négation sur huit, signe que l'élégance d'époque est tenue, non abandonnée. Il figure encore en 1903 :</p>
-<div class="dp-cite">
-<p>Elle n'est pas positivement logique, et c'est pour cette raison qu'on ne voit point le devoir figurer dans les tables de catégories.</p>
-<span class="dp-source">Le Personnalisme, p. 47</span>
-</div>
-<p>Les deux négations cohabitent ici dans la même phrase, <em>pas</em> pour le constat, <em>point</em> pour la pointe. Ensuite, la densité globale montre que les <em>Essais</em> nient davantage (163 <em>ne</em> pour 10 000 mots, contre 135-136 par la suite). Un traité polémique se construit par opposition, contre Hume, contre Hegel, contre l'infini actuel ; la prose tardive expose plus qu'elle ne réfute, et sa grammaire en porte la trace.</p>
-</div>
-</details>
+## 5. Les personnes
 
-<details class="dp-pli" data-rang="démonstration">
-<summary class="dp-titre"><span class="dp-rang">l'armature</span><span class="dp-texte">L'appareil démonstratif décline</span></summary>
-<div class="dp-corps">
-<p>Les connecteurs forment l'armature visible du raisonnement. Presque tous baissent, et le détail (pour 10 000 mots) est instructif.</p>
-<table class="dp-tab">
-<thead><tr><th>connecteur</th><th>1875</th><th>1886</th><th>1903</th><th>1892</th></tr></thead>
-<tbody>
-<tr><td><strong>donc</strong></td><td><strong>15,8</strong></td><td>10,4</td><td><strong>8,4</strong></td><td class="dp-t92">11,6</td></tr>
-<tr><td>si</td><td>36,5</td><td>27,2</td><td>24,9</td><td class="dp-t92">29,2</td></tr>
-<tr><td>mais</td><td>46,8</td><td>42,2</td><td>37,2</td><td class="dp-t92">42,9</td></tr>
-<tr><td>ainsi</td><td>16,7</td><td>16,3</td><td>11,9</td><td class="dp-t92">14,1</td></tr>
-<tr><td>en effet</td><td>6,2</td><td>4,0</td><td>3,7</td><td class="dp-t92">6,9</td></tr>
-<tr><td>lorsque</td><td>3,6</td><td>1,8</td><td>0,9</td><td class="dp-t92">3,6</td></tr>
-<tr><td>au contraire</td><td>3,3</td><td>2,3</td><td>1,9</td><td class="dp-t92">2,4</td></tr>
-<tr><td>pourtant</td><td>2,8</td><td>1,7</td><td>1,3</td><td class="dp-t92">1,9</td></tr>
-<tr><td>car</td><td>8,5</td><td>7,5</td><td>8,6</td><td class="dp-t92">7,2</td></tr>
-<tr><td>cependant</td><td>3,5</td><td>3,3</td><td>4,6</td><td class="dp-t92">3,1</td></tr>
-<tr><td>parce que</td><td>3,2</td><td>3,0</td><td>4,3</td><td class="dp-t92">1,1</td></tr>
-</tbody>
-</table>
-<p><em>Donc</em> est presque divisé par deux, <em>si</em> et <em>ainsi</em> sont en net repli, et <em>lorsque</em> est divisé par quatre. La machine à inférer tourne moins vite. Mais <em>car</em> tient, et <em>cependant</em> comme <em>parce que</em> montent, signe que la justification résiste mieux que la déduction. La concession est partagée (<em>cependant</em> monte, <em>pourtant</em> est divisé par deux). On passe d'une prose qui <em>démontre</em> à une prose qui <em>explique</em>.</p>
-<p>La ponctuation va dans le même sens, avec 20,8 points d'interrogation pour 10 000 mots dans les <em>Essais</em>, 9,6 dans l'<em>Esquisse</em> et 6,8 dans <em>Le Personnalisme</em>, soit trois fois moins. Le traité de 1875 pense par questions, en salves :</p>
-<div class="dp-cite">
-<p>Mais qu'est-ce qu'une probabilité morale ? Qu'est-ce qu'un motif de croire ? Qu'est-ce que croire ?</p>
-<span class="dp-source">Deuxième Essai, t. II, p. 90</span>
-</div>
-<p>Ces trois questions en treize mots, chacune creusant sous la précédente, sont la respiration même du criticisme militant. La prose de 1903, qui a rangé ce soufflet, pose, déroule et conclut sans interpeller.</p>
-</div>
-</details>
+La première question est celle de la personne qui parle. Les deux figures donnent, pour 10 000 mots de la voix de l'auteur, le nombre des pronoms *je* et *nous*.
 
-<details class="dp-pli" data-rang="temps">
-<summary class="dp-titre"><span class="dp-rang">les modes</span><span class="dp-texte">Le traité conjecture, l'histoire rapporte</span></summary>
-<div class="dp-corps">
-<p>Une fois les pièges écartés, quatre temps verbaux sont identifiables par leur seule terminaison (fréquences pour 10 000 mots).</p>
-<table class="dp-tab">
-<thead><tr><th>strate</th><th>imparfait</th><th>conditionnel</th><th>futur</th><th>passé simple</th></tr></thead>
-<tbody>
-<tr><td>1875</td><td>29,3</td><td><strong>50,5</strong></td><td><strong>24,7</strong></td><td>1,9</td></tr>
-<tr><td>1885-1886</td><td>48,8</td><td>38,6</td><td>14,8</td><td>3,8</td></tr>
-<tr><td>1903</td><td><strong>54,0</strong></td><td>44,5</td><td>9,2</td><td>4,5</td></tr>
-<tr><td class="dp-t92"><em>1892</em></td><td class="dp-t92">39,8</td><td class="dp-t92">48,4</td><td class="dp-t92">19,6</td><td class="dp-t92">0,6</td></tr>
-</tbody>
-</table>
-<p>Chaque livre a son mode dominant, qui en trace le portrait. Les <em>Essais</em> sont le règne du <strong>conditionnel</strong>, mode du traité critique, qui pèse des hypothèses, envisage ce qui s'ensuivrait et écarte ce qu'on ne saurait conclure :</p>
-<div class="dp-cite">
-<p>La réciproque simple <em>eq</em> = <em>e</em> (non <em>m</em>) n'est pas généralement vraie, et de ce qu'une espèce de <em>m</em> est espèce de l'autre que <em>q</em>, on ne saurait conclure qu'une espèce de <em>q</em> soit espèce de l'autre que <em>m</em>.</p>
-<span class="dp-source">Premier Essai, t. II, p. 18</span>
-</div>
-<p>L'<em>Esquisse</em> fait basculer la prose dans l'<strong>imparfait</strong>, temps de l'historien des doctrines, qui rapporte ce que tel penseur <em>admettait</em> ou ce qu'il <em>démontrait</em> :</p>
-<div class="dp-cite">
-<p>Il démontrait que la pluralité est impossible, à l'aide toujours du grand axiome éléatique de la <em>non existence du non être</em>.</p>
-<span class="dp-source">Esquisse, t. I, p. 41</span>
-</div>
-<p>Dans <em>Le Personnalisme</em>, livre-bilan, la prose demeure dans l'imparfait, surtout celui de l'historien des théories de la perception et de la physique. Le <strong>futur</strong>, en revanche, s'éteint (divisé par 2,7), car il était pour une bonne part le futur d'architecte, celui qui annonce la suite du traité :</p>
-<div class="dp-cite">
-<p>Puis des considérations accessoires la corroborent, notamment celle qui se tire des faits dits de hasard et de la loi des grands nombres, comme nous le verrons tout à l'heure.</p>
-<span class="dp-source">Deuxième Essai, t. II, p. 90</span>
-</div>
-<p>Moins d'annonces signifie moins d'échafaudage, le dernier livre n'ayant plus de chantier à promettre. Quant au <strong>passé simple</strong>, il est marginal partout, avec deux à quatre formes pour 10 000 mots et presque aucune dans le tome de contrôle. Renouvier ne narre pas, même quand il fait de l'histoire ; il tient les doctrines au bout de son imparfait, à distance constante du présent où il juge.</p>
-</div>
-</details>
+<div class="li-multiples"><figure class="li-fig"><figcaption><strong>« je », « j' »</strong> <span>pour 10 000 mots ; la colonne coupée sort de l'échelle</span></figcaption><div class="li-cols" role="img" aria-label="« je », « j&#x27; », pour 10 000 mots ; la colonne coupée sort de l&#x27;échelle, par ouvrage de 1842 à 1906. Maximum : 100,0 (Les Derniers Entretiens, 1904)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:5.3%" data-t="1842 · Manuel de philosophie moderne · 5,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:2.5%" data-t="1844 · Manuel de philosophie ancienne · 2,5"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:76.1%" data-t="1848 · Manuel républicain · 76,1"><i></i><b>76,1</b></span><span class="li-c li-c--h li-c--p" style="--h:0.7%" data-t="1851 · Gouvernement direct · 0,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:41.1%" data-t="1854 · Premier Essai · 41,1"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:32.1%" data-t="1859 · Deuxième Essai · 32,1"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:24.0%" data-t="1864 · Troisième Essai · 24,0"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:30.8%" data-t="1864 · Quatrième Essai · 30,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:35.6%" data-t="1869 · Science de la morale · 35,6"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:44.9%" data-t="1875 · Premier Essai, 2e éd. · 44,9"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:35.0%" data-t="1875 · Deuxième Essai, 2e éd. · 35,0"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:14.9%" data-t="1876 · Uchronie · 14,9"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:53.4%" data-t="1878 · Psychologie de Hume (trad.) · 53,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:21.8%" data-t="1885 · Esquisse d&#x27;une classification · 21,8"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:91.5%" data-t="1889 · Principes de Berkeley (trad.) · 91,5"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:16.2%" data-t="1892 · Troisième Essai, 2e éd. · 16,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:6.5%" data-t="1893 · Victor Hugo, le poète · 6,5"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:25.6%" data-t="1896 · Introduction à la philosophie analytique · 25,6"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:2.2%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 2,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:0.4%" data-t="1899 · La Nouvelle Monadologie · 0,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:2.2%" data-t="1900 · Victor Hugo, le philosophe · 2,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:1.4%" data-t="1901 · Les Dilemmes · 1,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:1.6%" data-t="1901 · Histoire et solution · 1,6"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:0.3%" data-t="1903 · Le Personnalisme · 0,3"><i></i></span><span class="li-c li-c--a li-c--p li-c--coupe" style="--h:100.0%" data-t="1904 · Les Derniers Entretiens · 241,9"><i></i><b>241,9</b></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:2.8%" data-t="1906 · Critique de la doctrine de Kant · 2,8"><i></i></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure><figure class="li-fig"><figcaption><strong>« nous »</strong> <span>pour 10 000 mots</span></figcaption><div class="li-cols" role="img" aria-label="« nous », pour 10 000 mots, par ouvrage de 1842 à 1906. Maximum : 170,3 (Psychologie de Hume (trad.), 1878)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:70.0%" data-t="1842 · Manuel de philosophie moderne · 119,2"><i></i><b>119,2</b></span><span class="li-c li-c--a li-c--p" style="--h:40.2%" data-t="1844 · Manuel de philosophie ancienne · 68,5"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:36.8%" data-t="1848 · Manuel républicain · 62,7"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:59.8%" data-t="1851 · Gouvernement direct · 101,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:38.7%" data-t="1854 · Premier Essai · 66,0"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:41.8%" data-t="1859 · Deuxième Essai · 71,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:35.8%" data-t="1864 · Troisième Essai · 61,0"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:28.7%" data-t="1864 · Quatrième Essai · 48,9"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:25.9%" data-t="1869 · Science de la morale · 44,2"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:35.0%" data-t="1875 · Premier Essai, 2e éd. · 59,7"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:37.3%" data-t="1875 · Deuxième Essai, 2e éd. · 63,6"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:15.5%" data-t="1876 · Uchronie · 26,4"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:100.0%" data-t="1878 · Psychologie de Hume (trad.) · 170,3"><i></i><b>170,3</b></span><span class="li-c li-c--a li-c--p" style="--h:23.2%" data-t="1885 · Esquisse d&#x27;une classification · 39,6"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:72.0%" data-t="1889 · Principes de Berkeley (trad.) · 122,7"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:36.5%" data-t="1892 · Troisième Essai, 2e éd. · 62,1"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:21.6%" data-t="1893 · Victor Hugo, le poète · 36,8"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:25.6%" data-t="1896 · Introduction à la philosophie analytique · 43,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:23.1%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 39,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:26.2%" data-t="1899 · La Nouvelle Monadologie · 44,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:25.9%" data-t="1900 · Victor Hugo, le philosophe · 44,1"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:21.2%" data-t="1901 · Les Dilemmes · 36,1"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:18.5%" data-t="1901 · Histoire et solution · 31,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:36.7%" data-t="1903 · Le Personnalisme · 62,5"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:39.9%" data-t="1904 · Les Derniers Entretiens · 68,0"><i></i></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:46.7%" data-t="1906 · Critique de la doctrine de Kant · 79,5"><i></i><b>79,5</b></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure></div>
+<p class="li-legende"><span><i></i> ouvrages de Renouvier</span><span><i class="li-l2"></i> rééditions, traductions, ouvrage collectif</span></p>
+<details class="li-valeurs li-chiffres"><summary>Lire les valeurs</summary><table><thead><tr><th>Ouvrage</th><th>« je », « j' »</th><th>« nous »</th></tr></thead><tbody><tr><td>1842 · Manuel de philosophie moderne</td><td>5,3</td><td>119,2</td></tr><tr><td>1844 · Manuel de philosophie ancienne</td><td>2,5</td><td>68,5</td></tr><tr><td>1848 · Manuel républicain</td><td>76,1</td><td>62,7</td></tr><tr><td>1851 · Gouvernement direct</td><td>0,7</td><td>101,8</td></tr><tr><td>1854 · Premier Essai</td><td>41,1</td><td>66,0</td></tr><tr><td>1859 · Deuxième Essai</td><td>32,1</td><td>71,3</td></tr><tr><td>1864 · Troisième Essai</td><td>24,0</td><td>61,0</td></tr><tr><td>1864 · Quatrième Essai</td><td>30,8</td><td>48,9</td></tr><tr><td>1869 · Science de la morale</td><td>35,6</td><td>44,2</td></tr><tr><td>1875 · Premier Essai, 2e éd.</td><td>44,9</td><td>59,7</td></tr><tr><td>1875 · Deuxième Essai, 2e éd.</td><td>35,0</td><td>63,6</td></tr><tr><td>1876 · Uchronie</td><td>14,9</td><td>26,4</td></tr><tr><td>1878 · Psychologie de Hume (trad.)</td><td>53,4</td><td>170,3</td></tr><tr><td>1885 · Esquisse d'une classification</td><td>21,8</td><td>39,6</td></tr><tr><td>1889 · Principes de Berkeley (trad.)</td><td>91,5</td><td>122,7</td></tr><tr><td>1892 · Troisième Essai, 2e éd.</td><td>16,2</td><td>62,1</td></tr><tr><td>1893 · Victor Hugo, le poète</td><td>6,5</td><td>36,8</td></tr><tr><td>1896 · Introduction à la philosophie analytique</td><td>25,6</td><td>43,7</td></tr><tr><td>1896 · Philosophie analytique de l'histoire</td><td>2,2</td><td>39,4</td></tr><tr><td>1899 · La Nouvelle Monadologie</td><td>0,4</td><td>44,7</td></tr><tr><td>1900 · Victor Hugo, le philosophe</td><td>2,2</td><td>44,1</td></tr><tr><td>1901 · Les Dilemmes</td><td>1,4</td><td>36,1</td></tr><tr><td>1901 · Histoire et solution</td><td>1,6</td><td>31,4</td></tr><tr><td>1903 · Le Personnalisme</td><td>0,3</td><td>62,5</td></tr><tr><td>1904 · Les Derniers Entretiens</td><td>241,9</td><td>68,0</td></tr><tr><td>1906 · Critique de la doctrine de Kant</td><td>2,8</td><td>79,5</td></tr></tbody></table></details>
 
-<details class="dp-pli" data-rang="datation">
-<summary class="dp-titre"><span class="dp-rang">l'épreuve</span><span class="dp-texte">Dater les textes par la grammaire : le test de 1892</span></summary>
-<div class="dp-corps">
-<p>Reste la dernière expérience, la plus forte. La stylométrie sait depuis longtemps que les mots-outils (<em>de</em>, <em>que</em>, <em>mais</em>, <em>ne</em>, <em>donc</em>…) forment une signature involontaire, stable chez un auteur mais sensible à ses époques. On a donc découpé chaque strate en segments de 20 000 mots, mesuré dans chaque segment la fréquence des 120 mots-outils les plus courants, puis calculé la distance moyenne entre segments (Delta de Burrows).</p>
-<table class="dp-tab">
-<thead><tr><th>comparaison</th><th>distance</th></tr></thead>
-<tbody>
-<tr><td>à l'intérieur d'une même strate</td><td>0,94 – 1,12</td></tr>
-<tr><td>1875 ↔ 1885-1886</td><td>1,164</td></tr>
-<tr><td>1885-1886 ↔ 1903</td><td><strong>1,074</strong></td></tr>
-<tr><td>1875 ↔ 1903</td><td><strong>1,279</strong></td></tr>
-</tbody>
-</table>
-<p>Dans l'ensemble, les distances entre époques sont supérieures aux distances internes, mais l'écart est faible et non général, puisque la distance entre 1885-1886 et 1903 (1,074) reste inférieure à la dispersion interne de 1875 (1,117). Les trois strates se distinguent sans s'opposer nettement, et les mots-outils ne sont pas indifférents au genre, un traité n'employant pas <em>je</em> ou <em>nous</em> comme une histoire des doctrines. Du moins les distances respectent-elles la chronologie, 1875 et 1903 étant les plus éloignés et 1885-1886 se plaçant entre les deux. Trois points ne suffisent pas à établir une évolution continue ; ils sont compatibles avec elle.</p>
-<p>Ce constat appelle un test. Le tome de contrôle porte la date de 1892, mais c'est la révision d'un texte écrit sous l'Empire, vers 1864, et donc un composé de deux mains du même homme à trente ans d'écart. Si la signature grammaticale date effectivement les textes, elle doit voir sous la date de couverture. On a cherché, pour chacun de ses quatre segments, la strate dont il est le plus proche.</p>
-<table class="dp-tab">
-<thead><tr><th>segment</th><th>dist. 1875</th><th>dist. 1886</th><th>dist. 1903</th><th>verdict</th></tr></thead>
-<tbody>
-<tr><td>1892 — 1ᵉʳ</td><td><strong>0,826</strong></td><td>0,889</td><td>0,902</td><td><strong>1875</strong></td></tr>
-<tr><td>1892 — 2ᵉ</td><td><strong>0,638</strong></td><td>0,894</td><td>0,925</td><td><strong>1875</strong></td></tr>
-<tr><td>1892 — 3ᵉ</td><td><strong>0,909</strong></td><td>1,018</td><td>1,040</td><td><strong>1875</strong></td></tr>
-<tr><td>1892 — 4ᵉ</td><td>0,797</td><td><strong>0,728</strong></td><td>0,742</td><td><strong>1886</strong></td></tr>
-</tbody>
-</table>
-<p>Trois segments sur quatre votent 1875, mais le premier ne compte pas. Il couvre pour l'essentiel l'Introduction de 1892, qui reprend le Résumé des principes de la psychologie rationnelle déjà présent dans la strate 1875 (Deuxième Essai, t. III), au point que 81 % de ses mots s'y retrouvent à l'identique. Des trois segments indépendants qui restent, deux votent 1875 et un 1885-1886. Le résultat est compatible avec une syntaxe restée proche de celle des <em>Essais</em>, sans prouver que la révision de 1892 ait laissé intacte la langue de 1864. Quant au dernier segment, il penche vers la langue tardive, inflexion que la statistique constate sans pouvoir, seule, l'assigner à telle ou telle couche de la révision. Ici, le comptage passe le relais à la philologie.</p>
-<p class="dp-renvoi">Celle-ci a déjà fait sa part, puisque la page <a href="/recherche/complications/evolution/#resume-corrige">Comment je suis arrivé à cette conclusion</a> compare les états de 1864 et de 1892 de l'Introduction, c'est-à-dire du premier segment, celui qui vote 1875, aux endroits que Renouvier a corrigés. Les repentirs de 1892 ont échappé à la grammaire, et l'inflexion du quatrième segment vient d'ailleurs, des derniers chapitres du tome.</p>
-</div>
-</details>
+Le *je* a une histoire en trois temps. Il est presque absent des deux *Manuels* de philosophie de 1842 et de 1844, où le jeune auteur dit *nous*, plus de cent fois pour 10 000 mots dans le premier. Il s'installe en 1854 avec le *Premier Essai* et se maintient pendant trente ans, entre 20 et 41 occurrences pour 10 000 mots dans les *Essais*, la *Science de la morale* et l'*Esquisse* de 1885. Il disparaît ensuite. *Victor Hugo, le poète* n'en a plus que 6,5 en 1893, la *Philosophie analytique de l'histoire* 2,2, *Le Personnalisme* 5 occurrences en tout.
 
-<details class="dp-pli" data-rang="méthode">
-<summary class="dp-titre"><span class="dp-rang">les décisions</span><span class="dp-texte">Note de méthode, pièges et dictionnaires</span></summary>
-<div class="dp-corps">
-<p><strong>Corpus et préparation</strong> sont identiques à ceux de la page <a href="/recherche/linguistique/lexicometrie/">Lexicométrie</a> (strates closes, césures recollées, élisions détachées, inversions <em>est-il</em> dénouées, sans quoi les pronoms inversés échapperaient au comptage).</p>
-<p><strong>Classes fermées retenues.</strong> Déterminants (articles, démonstratifs, possessifs, indéfinis) ; pronoms personnels (sujets et compléments), qui servent au pli sur les personnes ; prépositions ; conjonctions de coordination et de subordination ; adverbes de négation ; formes conjuguées d'<em>être</em> et d'<em>avoir</em> ; une liste d'adverbes de haute fréquence (<em>ainsi</em>, <em>aussi</em>, <em>encore</em>, <em>toujours</em>…).</p>
-<p><strong>Ambiguïtés assumées.</strong> <em>Il</em> inclut l'impersonnel (<em>il faut</em>), ce qui n'affecte pas la chute du <em>je</em>. <em>Que</em> n'étant pas ventilé entre relatif, conjonction et adverbe, on ne l'interprète jamais seul. <em>En</em>, <em>le</em> et <em>leur</em>, qui cumulent leurs emplois, ne portent aucune conclusion de cette page. Le découpage en phrases protège les abréviations courantes ; ses erreurs résiduelles, non mesurées, sont supposées peser à peu près également sur les quatre strates, donc peu sur leurs écarts.</p>
-<p><strong>Dictionnaires de décision (extraits).</strong> Écartés de l'imparfait : <em>fait, ait, sait, aient, parfait, satisfait, imparfait, bienfait, souhait, trait, attrait, extrait, portrait, abstrait, soustrait, retrait, distrait</em>. Écartés du passé simple (présents en <em>-èrent</em> et voisins) : <em>diffèrent, demeurent, tirent, figurent, suggèrent, opèrent, concourent, altèrent, meurent, attirent, acquièrent, mesurent, considèrent, préfèrent, espèrent</em>. Écartés du futur : <em>vrai, barbara</em> (le mode syllogistique), et les présents en <em>-rons</em> des verbes en <em>-rer</em> (<em>considérons, ignorons, comparons…</em>). Distinction fine : <em>-erait</em> = conditionnel, <em>-érait</em> = imparfait (<em>considérerait</em> / <em>considérait</em>). Imparfaits réintégrés hors règle : <em>offrait, découvrait, démontrait, souffrait, ouvrait</em>. En <em>-ment</em>, classés noms : <em>mouvement, sentiment, développement, moment, jugement, fondement, entendement, commencement, changement, raisonnement, élément, événement…</em> ; classés verbes : <em>forment, réclament, affirment, expriment…</em> ; <em>comment</em> à part. Toute forme en <em>-ment</em> non couverte par une règle ou une liste reste sans étiquette et compte au résidu (0,088 % des mots).</p>
-<p><strong>Delta de Burrows.</strong> Segments de 20 000 mots (18 pour 1875, 19 pour 1886, 8 pour 1903, 4 pour 1892) ; 120 mots-outils les plus fréquents du corpus commun ; fréquences centrées-réduites sur l'ensemble des segments ; distance = moyenne des écarts absolus. Le classement d'un segment se fait par distance au profil moyen de chaque strate.</p>
-<p><strong>Reproductibilité.</strong> Comme pour la page voisine, tout repose sur un unique programme de dépouillement, des règles énoncées et les transcriptions publiques de ce site. La page <a href="/recherche/linguistique/methode/">Méthode et reproductibilité</a> publie le programme intégral, les dictionnaires complets et des valeurs-témoins. Que quiconque refait le comptage retrouve ces nombres, telle est la définition même du protocole.</p>
-</div>
-</details>
+La première personne des *Essais* va avec leur objet. Celui qui propose une critique générale de la connaissance parle en son nom et dit de qui il relève, ce que fait la préface de 1854. *La Nouvelle Monadologie* de 1899, écrite avec Louis Prat, ne pouvait dire que *nous*. Les livres que Renouvier signe seul après elle gardent ce pronom, 62 fois pour 10 000 mots dans *Le Personnalisme*.
 
-<div class="dp-legende">
-<span><span class="dp-puce"></span> pli jamais ouvert</span>
-<span><span class="dp-puce dp-puce--vue"></span> pli déjà ouvert</span>
-<span>texte en sérif = Renouvier</span>
-<span>texte en linéale = commentaire</span>
-</div>
-</div>
+Le pronom revient une dernière fois, et plus haut qu'il n'a jamais été. *Les Derniers Entretiens* en comptent 242 pour 10 000 mots. Ce sont des paroles, celles que Renouvier adresse à Louis Prat du 28 au 31 août 1903, à la veille de sa mort.
+
+Le *Manuel républicain* de 1848 est à part. Dialogue entre un instituteur et son élève, il est le seul ouvrage où domine la deuxième personne, avec 141 *vous* pour 10 000 mots, et le *je* y atteint 76.
+
+## 6. La négation
+
+Le français du dix-neuvième siècle a deux manières de fermer une négation, *ne … pas* et *ne … point*. La seconde est la plus soutenue des deux. La figure donne la part de *point* dans l'ensemble des deux tours.
+
+<figure class="li-fig"><figcaption><strong>Part de « point »</strong> <span>en pourcentage des négations en « pas » et en « point »</span></figcaption><div class="li-cols" role="img" aria-label="Part de « point », en pourcentage des négations en « pas » et en « point », par ouvrage de 1842 à 1906. Maximum : 31 (Uchronie, 1876)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:7.3%" data-t="1842 · Manuel de philosophie moderne · 2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:6.1%" data-t="1844 · Manuel de philosophie ancienne · 2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:61.8%" data-t="1848 · Manuel républicain · 19"><i></i><b>19</b></span><span class="li-c li-c--h li-c--p" style="--h:24.5%" data-t="1851 · Gouvernement direct · 8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:62.4%" data-t="1854 · Premier Essai · 20"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:72.6%" data-t="1859 · Deuxième Essai · 23"><i></i><b>23</b></span><span class="li-c li-c--a li-c--p" style="--h:49.7%" data-t="1864 · Troisième Essai · 16"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:57.0%" data-t="1864 · Quatrième Essai · 18"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:75.8%" data-t="1869 · Science de la morale · 24"><i></i><b>24</b></span><span class="li-c li-c--r li-c--p" style="--h:53.5%" data-t="1875 · Premier Essai, 2e éd. · 17"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:67.2%" data-t="1875 · Deuxième Essai, 2e éd. · 21"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:100.0%" data-t="1876 · Uchronie · 31"><i></i><b>31</b></span><span class="li-c li-c--h li-c--p" style="--h:47.5%" data-t="1878 · Psychologie de Hume (trad.) · 15"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:40.8%" data-t="1885 · Esquisse d&#x27;une classification · 13"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:51.0%" data-t="1889 · Principes de Berkeley (trad.) · 16"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:45.2%" data-t="1892 · Troisième Essai, 2e éd. · 14"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:34.7%" data-t="1893 · Victor Hugo, le poète · 11"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:54.5%" data-t="1896 · Introduction à la philosophie analytique · 17"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:44.3%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 14"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:37.6%" data-t="1899 · La Nouvelle Monadologie · 12"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:55.7%" data-t="1900 · Victor Hugo, le philosophe · 18"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:39.5%" data-t="1901 · Les Dilemmes · 12"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:49.7%" data-t="1901 · Histoire et solution · 16"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:42.0%" data-t="1903 · Le Personnalisme · 13"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:3.5%" data-t="1904 · Les Derniers Entretiens · 1"><i></i></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:36.0%" data-t="1906 · Critique de la doctrine de Kant · 11"><i></i></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure>
+<p class="li-legende"><span><i></i> ouvrages de Renouvier</span><span><i class="li-l2"></i> rééditions, traductions, ouvrage collectif</span></p>
+<details class="li-valeurs li-chiffres"><summary>Lire les valeurs</summary><table><thead><tr><th>Ouvrage</th><th><em>ne … pas</em></th><th><em>ne … point</em></th><th>Part de <em>point</em> (%)</th></tr></thead><tbody><tr><td>1842 · Manuel de philosophie moderne</td><td>950</td><td>22</td><td>2,3</td></tr><tr><td>1844 · Manuel de philosophie ancienne</td><td>1 354</td><td>26</td><td>1,9</td></tr><tr><td>1848 · Manuel républicain</td><td>58</td><td>14</td><td>19,4</td></tr><tr><td>1851 · Gouvernement direct</td><td>766</td><td>64</td><td>7,7</td></tr><tr><td>1854 · Premier Essai</td><td>996</td><td>243</td><td>19,6</td></tr><tr><td>1859 · Deuxième Essai</td><td>1 160</td><td>343</td><td>22,8</td></tr><tr><td>1864 · Troisième Essai</td><td>423</td><td>78</td><td>15,6</td></tr><tr><td>1864 · Quatrième Essai</td><td>1 006</td><td>220</td><td>17,9</td></tr><tr><td>1869 · Science de la morale</td><td>1 654</td><td>518</td><td>23,8</td></tr><tr><td>1875 · Premier Essai, 2e éd.</td><td>1 931</td><td>391</td><td>16,8</td></tr><tr><td>1875 · Deuxième Essai, 2e éd.</td><td>1 475</td><td>395</td><td>21,1</td></tr><tr><td>1876 · Uchronie</td><td>512</td><td>234</td><td>31,4</td></tr><tr><td>1878 · Psychologie de Hume (trad.)</td><td>1 144</td><td>200</td><td>14,9</td></tr><tr><td>1885 · Esquisse d'une classification</td><td>2 033</td><td>299</td><td>12,8</td></tr><tr><td>1889 · Principes de Berkeley (trad.)</td><td>340</td><td>65</td><td>16,0</td></tr><tr><td>1892 · Troisième Essai, 2e éd.</td><td>970</td><td>160</td><td>14,2</td></tr><tr><td>1893 · Victor Hugo, le poète</td><td>353</td><td>43</td><td>10,9</td></tr><tr><td>1896 · Introduction à la philosophie analytique</td><td>1 259</td><td>259</td><td>17,1</td></tr><tr><td>1896 · Philosophie analytique de l'histoire</td><td>5 312</td><td>855</td><td>13,9</td></tr><tr><td>1899 · La Nouvelle Monadologie</td><td>1 051</td><td>141</td><td>11,8</td></tr><tr><td>1900 · Victor Hugo, le philosophe</td><td>273</td><td>58</td><td>17,5</td></tr><tr><td>1901 · Les Dilemmes</td><td>472</td><td>67</td><td>12,4</td></tr><tr><td>1901 · Histoire et solution</td><td>713</td><td>132</td><td>15,6</td></tr><tr><td>1903 · Le Personnalisme</td><td>861</td><td>131</td><td>13,2</td></tr><tr><td>1904 · Les Derniers Entretiens</td><td>180</td><td>2</td><td>1,1</td></tr><tr><td>1906 · Critique de la doctrine de Kant</td><td>741</td><td>94</td><td>11,3</td></tr></tbody></table></details>
+
+Les deux *Manuels* de philosophie n'emploient presque jamais *point*, 2 % des négations dans l'un et dans l'autre. Dix ans plus tard, le *Premier Essai* ferme par *point* une négation sur cinq, et cette part se tient entre 16 % et 24 % dans les quatre *Essais* et la *Science de la morale*. Le petit *Manuel républicain* de 1848 en a 14 sur 72. La part redescend après 1876 et s'établit entre 11 % et 18 % dans les ouvrages des vingt dernières années. Entre ses *Manuels* et ses *Essais*, Renouvier a changé jusqu'à sa manière de nier.
+
+Deux ouvrages s'écartent de cette courbe. L'*Uchronie* de 1876 monte à 31 %, la part la plus haute du corpus. Le livre se donne pour la traduction d'un manuscrit latin, œuvre d'un moine qui « serait mort à Rome, dans la première année du XVIIe siècle, victime de l'inquisition romaine » ([*Uchronie*, p. I][uch-2]). Le tour le plus soutenu convient à cette fiction d'un texte ancien. À l'autre extrême, *Les Derniers Entretiens* n'ont que 2 *point* pour 180 *pas*. Dans ces paroles notées par Prat, le tour a disparu.
+
+## 7. Les temps
+
+Le temps des verbes dit à quel genre de discours on a affaire. Le récit se fait à l'imparfait et au passé simple ; le raisonnement se fait au présent et recourt au conditionnel pour ses hypothèses ; l'annonce d'un plan se fait au futur. Les trois figures donnent ces mesures pour 10 000 mots.
+
+<div class="li-multiples"><figure class="li-fig"><figcaption><strong>Imparfait et passé simple</strong> <span>pour 10 000 mots</span></figcaption><div class="li-cols" role="img" aria-label="Imparfait et passé simple, pour 10 000 mots, par ouvrage de 1842 à 1906. Maximum : 338 (Uchronie, 1876)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:47.3%" data-t="1842 · Manuel de philosophie moderne · 160"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:58.9%" data-t="1844 · Manuel de philosophie ancienne · 199"><i></i><b>199</b></span><span class="li-c li-c--a li-c--p" style="--h:28.0%" data-t="1848 · Manuel républicain · 95"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:7.4%" data-t="1851 · Gouvernement direct · 25"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:9.8%" data-t="1854 · Premier Essai · 33"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:11.9%" data-t="1859 · Deuxième Essai · 40"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:18.0%" data-t="1864 · Troisième Essai · 61"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:39.3%" data-t="1864 · Quatrième Essai · 133"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:9.3%" data-t="1869 · Science de la morale · 32"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:9.6%" data-t="1875 · Premier Essai, 2e éd. · 32"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:12.6%" data-t="1875 · Deuxième Essai, 2e éd. · 43"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:100.0%" data-t="1876 · Uchronie · 338"><i></i><b>338</b></span><span class="li-c li-c--h li-c--p" style="--h:9.1%" data-t="1878 · Psychologie de Hume (trad.) · 31"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:21.9%" data-t="1885 · Esquisse d&#x27;une classification · 74"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:6.0%" data-t="1889 · Principes de Berkeley (trad.) · 20"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:19.1%" data-t="1892 · Troisième Essai, 2e éd. · 65"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:35.3%" data-t="1893 · Victor Hugo, le poète · 119"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:33.6%" data-t="1896 · Introduction à la philosophie analytique · 114"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:46.8%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 158"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:15.6%" data-t="1899 · La Nouvelle Monadologie · 53"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:22.5%" data-t="1900 · Victor Hugo, le philosophe · 76"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:44.0%" data-t="1901 · Les Dilemmes · 149"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:47.7%" data-t="1901 · Histoire et solution · 161"><i></i><b>161</b></span><span class="li-c li-c--a li-c--p" style="--h:22.5%" data-t="1903 · Le Personnalisme · 76"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:20.4%" data-t="1904 · Les Derniers Entretiens · 69"><i></i></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:18.1%" data-t="1906 · Critique de la doctrine de Kant · 61"><i></i></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure><figure class="li-fig"><figcaption><strong>Conditionnel</strong> <span>pour 10 000 mots</span></figcaption><div class="li-cols" role="img" aria-label="Conditionnel, pour 10 000 mots, par ouvrage de 1842 à 1906. Maximum : 111 (Les Derniers Entretiens, 1904)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:20.5%" data-t="1842 · Manuel de philosophie moderne · 23"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:22.0%" data-t="1844 · Manuel de philosophie ancienne · 24"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:77.1%" data-t="1848 · Manuel républicain · 85"><i></i><b>85</b></span><span class="li-c li-c--h li-c--p" style="--h:57.6%" data-t="1851 · Gouvernement direct · 64"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:43.3%" data-t="1854 · Premier Essai · 48"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:52.4%" data-t="1859 · Deuxième Essai · 58"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:45.8%" data-t="1864 · Troisième Essai · 51"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:28.4%" data-t="1864 · Quatrième Essai · 31"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:62.5%" data-t="1869 · Science de la morale · 69"><i></i><b>69</b></span><span class="li-c li-c--r li-c--p" style="--h:47.6%" data-t="1875 · Premier Essai, 2e éd. · 53"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:49.9%" data-t="1875 · Deuxième Essai, 2e éd. · 55"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:30.4%" data-t="1876 · Uchronie · 34"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:36.5%" data-t="1878 · Psychologie de Hume (trad.) · 40"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:37.4%" data-t="1885 · Esquisse d&#x27;une classification · 41"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:40.9%" data-t="1889 · Principes de Berkeley (trad.) · 45"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:43.7%" data-t="1892 · Troisième Essai, 2e éd. · 48"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:26.1%" data-t="1893 · Victor Hugo, le poète · 29"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:28.8%" data-t="1896 · Introduction à la philosophie analytique · 32"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:31.6%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 35"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:40.6%" data-t="1899 · La Nouvelle Monadologie · 45"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:26.9%" data-t="1900 · Victor Hugo, le philosophe · 30"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:36.5%" data-t="1901 · Les Dilemmes · 40"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:36.2%" data-t="1901 · Histoire et solution · 40"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:43.2%" data-t="1903 · Le Personnalisme · 48"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:100.0%" data-t="1904 · Les Derniers Entretiens · 111"><i></i><b>111</b></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:43.5%" data-t="1906 · Critique de la doctrine de Kant · 48"><i></i></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure><figure class="li-fig"><figcaption><strong>Futur</strong> <span>pour 10 000 mots</span></figcaption><div class="li-cols" role="img" aria-label="Futur, pour 10 000 mots, par ouvrage de 1842 à 1906. Maximum : 94 (Gouvernement direct, 1851)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:21.4%" data-t="1842 · Manuel de philosophie moderne · 20"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:22.8%" data-t="1844 · Manuel de philosophie ancienne · 21"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:87.5%" data-t="1848 · Manuel républicain · 82"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:100.0%" data-t="1851 · Gouvernement direct · 94"><i></i><b>94</b></span><span class="li-c li-c--a li-c--p" style="--h:40.4%" data-t="1854 · Premier Essai · 38"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:31.3%" data-t="1859 · Deuxième Essai · 29"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:21.9%" data-t="1864 · Troisième Essai · 21"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:21.7%" data-t="1864 · Quatrième Essai · 20"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:31.1%" data-t="1869 · Science de la morale · 29"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:33.1%" data-t="1875 · Premier Essai, 2e éd. · 31"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:26.9%" data-t="1875 · Deuxième Essai, 2e éd. · 25"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:17.7%" data-t="1876 · Uchronie · 17"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:37.5%" data-t="1878 · Psychologie de Hume (trad.) · 35"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:14.6%" data-t="1885 · Esquisse d&#x27;une classification · 14"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:42.9%" data-t="1889 · Principes de Berkeley (trad.) · 40"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:21.8%" data-t="1892 · Troisième Essai, 2e éd. · 20"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:19.3%" data-t="1893 · Victor Hugo, le poète · 18"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:18.8%" data-t="1896 · Introduction à la philosophie analytique · 18"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:13.8%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 13"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:11.0%" data-t="1899 · La Nouvelle Monadologie · 10"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:14.1%" data-t="1900 · Victor Hugo, le philosophe · 13"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:7.1%" data-t="1901 · Les Dilemmes · 7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:4.9%" data-t="1901 · Histoire et solution · 5"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:9.6%" data-t="1903 · Le Personnalisme · 9"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:42.4%" data-t="1904 · Les Derniers Entretiens · 40"><i></i><b>40</b></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:9.2%" data-t="1906 · Critique de la doctrine de Kant · 9"><i></i></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure></div>
+<p class="li-legende"><span><i></i> ouvrages de Renouvier</span><span><i class="li-l2"></i> rééditions, traductions, ouvrage collectif</span></p>
+<details class="li-valeurs li-chiffres"><summary>Lire les valeurs</summary><table><thead><tr><th>Ouvrage</th><th>Imparfait et passé simple</th><th>Conditionnel</th><th>Futur</th></tr></thead><tbody><tr><td>1842 · Manuel de philosophie moderne</td><td>160</td><td>23</td><td>20</td></tr><tr><td>1844 · Manuel de philosophie ancienne</td><td>199</td><td>24</td><td>21</td></tr><tr><td>1848 · Manuel républicain</td><td>95</td><td>85</td><td>82</td></tr><tr><td>1851 · Gouvernement direct</td><td>25</td><td>64</td><td>94</td></tr><tr><td>1854 · Premier Essai</td><td>33</td><td>48</td><td>38</td></tr><tr><td>1859 · Deuxième Essai</td><td>40</td><td>58</td><td>29</td></tr><tr><td>1864 · Troisième Essai</td><td>61</td><td>51</td><td>21</td></tr><tr><td>1864 · Quatrième Essai</td><td>133</td><td>31</td><td>20</td></tr><tr><td>1869 · Science de la morale</td><td>32</td><td>69</td><td>29</td></tr><tr><td>1875 · Premier Essai, 2e éd.</td><td>32</td><td>53</td><td>31</td></tr><tr><td>1875 · Deuxième Essai, 2e éd.</td><td>43</td><td>55</td><td>25</td></tr><tr><td>1876 · Uchronie</td><td>338</td><td>34</td><td>17</td></tr><tr><td>1878 · Psychologie de Hume (trad.)</td><td>31</td><td>40</td><td>35</td></tr><tr><td>1885 · Esquisse d'une classification</td><td>74</td><td>41</td><td>14</td></tr><tr><td>1889 · Principes de Berkeley (trad.)</td><td>20</td><td>45</td><td>40</td></tr><tr><td>1892 · Troisième Essai, 2e éd.</td><td>65</td><td>48</td><td>20</td></tr><tr><td>1893 · Victor Hugo, le poète</td><td>119</td><td>29</td><td>18</td></tr><tr><td>1896 · Introduction à la philosophie analytique</td><td>114</td><td>32</td><td>18</td></tr><tr><td>1896 · Philosophie analytique de l'histoire</td><td>158</td><td>35</td><td>13</td></tr><tr><td>1899 · La Nouvelle Monadologie</td><td>53</td><td>45</td><td>10</td></tr><tr><td>1900 · Victor Hugo, le philosophe</td><td>76</td><td>30</td><td>13</td></tr><tr><td>1901 · Les Dilemmes</td><td>149</td><td>40</td><td>7</td></tr><tr><td>1901 · Histoire et solution</td><td>161</td><td>40</td><td>5</td></tr><tr><td>1903 · Le Personnalisme</td><td>76</td><td>48</td><td>9</td></tr><tr><td>1904 · Les Derniers Entretiens</td><td>69</td><td>111</td><td>40</td></tr><tr><td>1906 · Critique de la doctrine de Kant</td><td>61</td><td>48</td><td>9</td></tr></tbody></table></details>
+
+La première figure sépare deux familles d'ouvrages. Les trois premiers *Essais* et la *Science de la morale* emploient les temps du récit de 32 à 61 fois pour 10 000 mots. Les ouvrages d'histoire en ont de deux à six fois plus, les deux *Manuels* de philosophie, le *Quatrième Essai* et la *Philosophie analytique de l'histoire*. L'*Uchronie*, qui raconte une histoire qui n'a pas eu lieu, les passe tous avec 338 formes pour 10 000 mots.
+
+La surprise vient des deux livres de 1901. *Les Dilemmes de la métaphysique pure* et *Histoire et solution des problèmes métaphysiques* sont des livres de doctrine, et ils ont les temps d'un livre d'histoire, 149 et 161 formes. Les deux livres exposent la doctrine par l'histoire des doctrines, comme le titre du second l'annonce. Le Renouvier de 1854 démontrait au présent. Celui de 1901 raconte au passé.
+
+Le futur suit le chemin inverse. Les *Essais* annoncent, *nous verrons*, *je dirai*, avec 38 futurs pour 10 000 mots en 1854. Les livres parus de 1899 à 1903 n'en ont plus que de 5 à 10. Le conditionnel est le temps de l'hypothèse et de l'objection, et sa fréquence la plus haute, hors du dialogue de 1848 et des paroles de 1903, est celle de la *Science de la morale*, qui raisonne sur ce que ferait l'agent moral dans un état de paix qu'elle suppose.
+
+## 8. Les mots de liaison
+
+Les conjonctions et les adverbes de liaison sont les mots qu'un auteur choisit le moins. Ils ne dépendent guère du sujet traité, et leur fréquence tient à l'habitude. Quatre d'entre eux changent chez Renouvier.
+
+<div class="li-multiples"><figure class="li-fig"><figcaption><strong>« lorsque », « lorsqu' »</strong> <span>pour 10 000 mots</span></figcaption><div class="li-cols" role="img" aria-label="« lorsque », « lorsqu&#x27; », pour 10 000 mots, par ouvrage de 1842 à 1906. Maximum : 14,2 (Psychologie de Hume (trad.), 1878)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:26.0%" data-t="1842 · Manuel de philosophie moderne · 3,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:19.5%" data-t="1844 · Manuel de philosophie ancienne · 2,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:57.8%" data-t="1848 · Manuel républicain · 8,2"><i></i><b>8,2</b></span><span class="li-c li-c--h li-c--p" style="--h:43.5%" data-t="1851 · Gouvernement direct · 6,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:54.5%" data-t="1854 · Premier Essai · 7,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:31.8%" data-t="1859 · Deuxième Essai · 4,5"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:26.7%" data-t="1864 · Troisième Essai · 3,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:21.3%" data-t="1864 · Quatrième Essai · 3,0"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:14.0%" data-t="1869 · Science de la morale · 2,0"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:28.0%" data-t="1875 · Premier Essai, 2e éd. · 4,0"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:27.0%" data-t="1875 · Deuxième Essai, 2e éd. · 3,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:13.2%" data-t="1876 · Uchronie · 1,9"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:100.0%" data-t="1878 · Psychologie de Hume (trad.) · 14,2"><i></i><b>14,2</b></span><span class="li-c li-c--a li-c--p" style="--h:8.4%" data-t="1885 · Esquisse d&#x27;une classification · 1,2"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:8.2%" data-t="1889 · Principes de Berkeley (trad.) · 1,2"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:17.3%" data-t="1892 · Troisième Essai, 2e éd. · 2,5"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:7.2%" data-t="1893 · Victor Hugo, le poète · 1,0"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:19.7%" data-t="1896 · Introduction à la philosophie analytique · 2,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:5.6%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 0,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:10.8%" data-t="1899 · La Nouvelle Monadologie · 1,5"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:2.8%" data-t="1900 · Victor Hugo, le philosophe · 0,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:9.1%" data-t="1901 · Les Dilemmes · 1,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:4.2%" data-t="1901 · Histoire et solution · 0,6"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:3.2%" data-t="1903 · Le Personnalisme · 0,5"><i></i></span><span class="li-c li-c--a" style="--h:0.0%" data-t="1904 · Les Derniers Entretiens · 0,0"><i></i></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:10.1%" data-t="1906 · Critique de la doctrine de Kant · 1,4"><i></i></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure><figure class="li-fig"><figcaption><strong>« quand »</strong> <span>pour 10 000 mots</span></figcaption><div class="li-cols" role="img" aria-label="« quand », pour 10 000 mots, par ouvrage de 1842 à 1906. Maximum : 16,4 (Principes de Berkeley (trad.), 1889)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:59.5%" data-t="1842 · Manuel de philosophie moderne · 9,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:49.3%" data-t="1844 · Manuel de philosophie ancienne · 8,1"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:31.3%" data-t="1848 · Manuel républicain · 5,1"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:31.0%" data-t="1851 · Gouvernement direct · 5,1"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:38.6%" data-t="1854 · Premier Essai · 6,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:68.8%" data-t="1859 · Deuxième Essai · 11,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:68.6%" data-t="1864 · Troisième Essai · 11,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:61.8%" data-t="1864 · Quatrième Essai · 10,1"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:87.3%" data-t="1869 · Science de la morale · 14,3"><i></i><b>14,3</b></span><span class="li-c li-c--r li-c--p" style="--h:57.5%" data-t="1875 · Premier Essai, 2e éd. · 9,4"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:71.4%" data-t="1875 · Deuxième Essai, 2e éd. · 11,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:54.6%" data-t="1876 · Uchronie · 9,0"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:55.9%" data-t="1878 · Psychologie de Hume (trad.) · 9,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:58.9%" data-t="1885 · Esquisse d&#x27;une classification · 9,7"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:100.0%" data-t="1889 · Principes de Berkeley (trad.) · 16,4"><i></i><b>16,4</b></span><span class="li-c li-c--r li-c--p" style="--h:59.4%" data-t="1892 · Troisième Essai, 2e éd. · 9,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:96.9%" data-t="1893 · Victor Hugo, le poète · 15,9"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:56.6%" data-t="1896 · Introduction à la philosophie analytique · 9,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:50.4%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 8,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:75.3%" data-t="1899 · La Nouvelle Monadologie · 12,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:62.5%" data-t="1900 · Victor Hugo, le philosophe · 10,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:46.1%" data-t="1901 · Les Dilemmes · 7,6"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:41.9%" data-t="1901 · Histoire et solution · 6,9"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:62.1%" data-t="1903 · Le Personnalisme · 10,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:88.7%" data-t="1904 · Les Derniers Entretiens · 14,6"><i></i><b>14,6</b></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:53.8%" data-t="1906 · Critique de la doctrine de Kant · 8,8"><i></i></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure><figure class="li-fig"><figcaption><strong>« donc »</strong> <span>pour 10 000 mots</span></figcaption><div class="li-cols" role="img" aria-label="« donc », pour 10 000 mots, par ouvrage de 1842 à 1906. Maximum : 23,6 (Premier Essai, 1854)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:67.6%" data-t="1842 · Manuel de philosophie moderne · 16,0"><i></i><b>16,0</b></span><span class="li-c li-c--a li-c--p" style="--h:45.1%" data-t="1844 · Manuel de philosophie ancienne · 10,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:47.9%" data-t="1848 · Manuel républicain · 11,3"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:47.8%" data-t="1851 · Gouvernement direct · 11,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:100.0%" data-t="1854 · Premier Essai · 23,6"><i></i><b>23,6</b></span><span class="li-c li-c--a li-c--p" style="--h:60.2%" data-t="1859 · Deuxième Essai · 14,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:50.0%" data-t="1864 · Troisième Essai · 11,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:31.2%" data-t="1864 · Quatrième Essai · 7,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:54.4%" data-t="1869 · Science de la morale · 12,9"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:74.4%" data-t="1875 · Premier Essai, 2e éd. · 17,6"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:55.4%" data-t="1875 · Deuxième Essai, 2e éd. · 13,1"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:31.9%" data-t="1876 · Uchronie · 7,5"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:73.6%" data-t="1878 · Psychologie de Hume (trad.) · 17,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:38.8%" data-t="1885 · Esquisse d&#x27;une classification · 9,2"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:66.6%" data-t="1889 · Principes de Berkeley (trad.) · 15,7"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:43.4%" data-t="1892 · Troisième Essai, 2e éd. · 10,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:15.2%" data-t="1893 · Victor Hugo, le poète · 3,6"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:29.8%" data-t="1896 · Introduction à la philosophie analytique · 7,0"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:25.0%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 5,9"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:32.8%" data-t="1899 · La Nouvelle Monadologie · 7,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:14.5%" data-t="1900 · Victor Hugo, le philosophe · 3,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:34.8%" data-t="1901 · Les Dilemmes · 8,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:33.9%" data-t="1901 · Histoire et solution · 8,0"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:35.0%" data-t="1903 · Le Personnalisme · 8,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:16.5%" data-t="1904 · Les Derniers Entretiens · 3,9"><i></i></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:45.1%" data-t="1906 · Critique de la doctrine de Kant · 10,7"><i></i><b>10,7</b></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure><figure class="li-fig"><figcaption><strong>« pourtant »</strong> <span>pour 10 000 mots</span></figcaption><div class="li-cols" role="img" aria-label="« pourtant », pour 10 000 mots, par ouvrage de 1842 à 1906. Maximum : 8,7 (Les Derniers Entretiens, 1904)."><span class="li-c li-c--a li-c--p li-c--g" style="--h:2.5%" data-t="1842 · Manuel de philosophie moderne · 0,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:1.6%" data-t="1844 · Manuel de philosophie ancienne · 0,1"><i></i></span><span class="li-c li-c--a" style="--h:0.0%" data-t="1848 · Manuel républicain · 0,0"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:9.0%" data-t="1851 · Gouvernement direct · 0,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:31.1%" data-t="1854 · Premier Essai · 2,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:40.3%" data-t="1859 · Deuxième Essai · 3,5"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:29.5%" data-t="1864 · Troisième Essai · 2,6"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:46.0%" data-t="1864 · Quatrième Essai · 4,0"><i></i><b>4,0</b></span><span class="li-c li-c--a li-c--p" style="--h:22.1%" data-t="1869 · Science de la morale · 1,9"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:31.8%" data-t="1875 · Premier Essai, 2e éd. · 2,8"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:36.7%" data-t="1875 · Deuxième Essai, 2e éd. · 3,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:24.9%" data-t="1876 · Uchronie · 2,2"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:31.1%" data-t="1878 · Psychologie de Hume (trad.) · 2,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:16.8%" data-t="1885 · Esquisse d&#x27;une classification · 1,5"><i></i></span><span class="li-c li-c--h li-c--p" style="--h:32.2%" data-t="1889 · Principes de Berkeley (trad.) · 2,8"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:20.6%" data-t="1892 · Troisième Essai, 2e éd. · 1,8"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:17.6%" data-t="1893 · Victor Hugo, le poète · 1,5"><i></i></span><span class="li-c li-c--r li-c--p" style="--h:38.4%" data-t="1896 · Introduction à la philosophie analytique · 3,4"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:14.5%" data-t="1896 · Philosophie analytique de l&#x27;histoire · 1,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:11.3%" data-t="1899 · La Nouvelle Monadologie · 1,0"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:27.7%" data-t="1900 · Victor Hugo, le philosophe · 2,4"><i></i><b>2,4</b></span><span class="li-c li-c--a li-c--p" style="--h:19.5%" data-t="1901 · Les Dilemmes · 1,7"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:14.5%" data-t="1901 · Histoire et solution · 1,3"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:14.1%" data-t="1903 · Le Personnalisme · 1,2"><i></i></span><span class="li-c li-c--a li-c--p" style="--h:100.0%" data-t="1904 · Les Derniers Entretiens · 8,7"><i></i><b>8,7</b></span><span class="li-c li-c--a li-c--p li-c--d" style="--h:27.5%" data-t="1906 · Critique de la doctrine de Kant · 2,4"><i></i></span></div><div class="li-ans" aria-hidden="true"><span><span>1842</span></span><span><span>1844</span></span><span><span>1848</span></span><span><span>1851</span></span><span><span>1854</span></span><span><span>1859</span></span><span><span>1864</span></span><span><span>1864</span></span><span><span>1869</span></span><span><span>1875</span></span><span><span>1875</span></span><span><span>1876</span></span><span><span>1878</span></span><span><span>1885</span></span><span><span>1889</span></span><span><span>1892</span></span><span><span>1893</span></span><span><span>1896</span></span><span><span>1896</span></span><span><span>1899</span></span><span><span>1900</span></span><span><span>1901</span></span><span><span>1901</span></span><span><span>1903</span></span><span><span>1904</span></span><span><span>1906</span></span></div></figure></div>
+<p class="li-legende"><span><i></i> ouvrages de Renouvier</span><span><i class="li-l2"></i> rééditions, traductions, ouvrage collectif</span></p>
+<details class="li-valeurs li-chiffres"><summary>Lire les valeurs</summary><table><thead><tr><th>Ouvrage</th><th>« lorsque », « lorsqu' »</th><th>« quand »</th><th>« donc »</th><th>« pourtant »</th></tr></thead><tbody><tr><td>1842 · Manuel de philosophie moderne</td><td>3,7</td><td>9,8</td><td>16,0</td><td>0,2</td></tr><tr><td>1844 · Manuel de philosophie ancienne</td><td>2,8</td><td>8,1</td><td>10,7</td><td>0,1</td></tr><tr><td>1848 · Manuel républicain</td><td>8,2</td><td>5,1</td><td>11,3</td><td>0,0</td></tr><tr><td>1851 · Gouvernement direct</td><td>6,2</td><td>5,1</td><td>11,3</td><td>0,8</td></tr><tr><td>1854 · Premier Essai</td><td>7,8</td><td>6,3</td><td>23,6</td><td>2,7</td></tr><tr><td>1859 · Deuxième Essai</td><td>4,5</td><td>11,3</td><td>14,2</td><td>3,5</td></tr><tr><td>1864 · Troisième Essai</td><td>3,8</td><td>11,3</td><td>11,8</td><td>2,6</td></tr><tr><td>1864 · Quatrième Essai</td><td>3,0</td><td>10,1</td><td>7,4</td><td>4,0</td></tr><tr><td>1869 · Science de la morale</td><td>2,0</td><td>14,3</td><td>12,9</td><td>1,9</td></tr><tr><td>1875 · Premier Essai, 2e éd.</td><td>4,0</td><td>9,4</td><td>17,6</td><td>2,8</td></tr><tr><td>1875 · Deuxième Essai, 2e éd.</td><td>3,8</td><td>11,7</td><td>13,1</td><td>3,2</td></tr><tr><td>1876 · Uchronie</td><td>1,9</td><td>9,0</td><td>7,5</td><td>2,2</td></tr><tr><td>1878 · Psychologie de Hume (trad.)</td><td>14,2</td><td>9,2</td><td>17,4</td><td>2,7</td></tr><tr><td>1885 · Esquisse d'une classification</td><td>1,2</td><td>9,7</td><td>9,2</td><td>1,5</td></tr><tr><td>1889 · Principes de Berkeley (trad.)</td><td>1,2</td><td>16,4</td><td>15,7</td><td>2,8</td></tr><tr><td>1892 · Troisième Essai, 2e éd.</td><td>2,5</td><td>9,8</td><td>10,2</td><td>1,8</td></tr><tr><td>1893 · Victor Hugo, le poète</td><td>1,0</td><td>15,9</td><td>3,6</td><td>1,5</td></tr><tr><td>1896 · Introduction à la philosophie analytique</td><td>2,8</td><td>9,3</td><td>7,0</td><td>3,4</td></tr><tr><td>1896 · Philosophie analytique de l'histoire</td><td>0,8</td><td>8,3</td><td>5,9</td><td>1,3</td></tr><tr><td>1899 · La Nouvelle Monadologie</td><td>1,5</td><td>12,4</td><td>7,7</td><td>1,0</td></tr><tr><td>1900 · Victor Hugo, le philosophe</td><td>0,4</td><td>10,3</td><td>3,4</td><td>2,4</td></tr><tr><td>1901 · Les Dilemmes</td><td>1,3</td><td>7,6</td><td>8,2</td><td>1,7</td></tr><tr><td>1901 · Histoire et solution</td><td>0,6</td><td>6,9</td><td>8,0</td><td>1,3</td></tr><tr><td>1903 · Le Personnalisme</td><td>0,5</td><td>10,2</td><td>8,3</td><td>1,2</td></tr><tr><td>1904 · Les Derniers Entretiens</td><td>0,0</td><td>14,6</td><td>3,9</td><td>8,7</td></tr><tr><td>1906 · Critique de la doctrine de Kant</td><td>1,4</td><td>8,8</td><td>10,7</td><td>2,4</td></tr></tbody></table></details>
+
+*Lorsque* culmine en 1854 et décline ensuite jusqu'à la fin de l'œuvre. Renouvier l'emploie 7,8 fois pour 10 000 mots dans le *Premier Essai*, 2,0 fois en 1869, 0,5 fois en 1903. *Quand*, qui dit la même chose, se maintient entre 5 et 16, de sorte que *lorsque* fait plus de la moitié des deux en 1854 et 4 % en 1903. Le sujet du livre n'a aucune part au choix de l'un ou de l'autre, et c'est ce qui fait la valeur de l'indice.
+
+*Donc* est le mot de la déduction. Le *Premier Essai* de 1854, qui est un traité de logique, l'emploie 24 fois pour 10 000 mots, plus qu'aucun autre ouvrage, et les livres des vingt dernières années de 3 à 11 fois. *Pourtant* a l'histoire de *point*. Les deux *Manuels* de philosophie l'ignorent presque, avec 4 occurrences chacun, et ils écrivent *cependant* ; le mot entre dans la prose de Renouvier avec les *Essais*.
+
+## 9. Dater par la grammaire
+
+Si les habitudes d'un auteur changent avec les années, elles doivent permettre de dater ce qu'il écrit. L'idée est ancienne, et elle demande à être vérifiée sur des textes dont on sache la date par ailleurs. Les rééditions des *Essais* offrent cette vérification. La [collation](lexicometrie.md#6-comparer-deux-editions) de la page précédente sépare dans chaque réédition le texte repris de la première édition et le texte ajouté. Le premier date de 1854, de 1859 ou de 1864 ; le second, de 1875, de 1892 ou de 1896. Si la grammaire date, elle doit les distinguer.
+
+<div class="li-chiffres">
+<table><thead><tr><th>Texte</th><th>Mots</th><th><em>lorsque</em></th><th><em>quand</em></th><th><em>donc</em></th><th>part de <em>point</em></th></tr></thead><tbody>
+<tr><td><em>Premier Essai</em>, édition de 1854</td><td>146 918</td><td>7,8</td><td>6,3</td><td>23,6</td><td>20 %</td></tr>
+<tr><td>texte de 1854 repris en 1875</td><td>132 380</td><td>6,7</td><td>6,8</td><td>22,4</td><td>20 %</td></tr>
+<tr><td>texte ajouté en 1875</td><td>140 828</td><td>1,4</td><td>11,9</td><td>13,0</td><td>14 %</td></tr>
+<tr><td><em>Deuxième Essai</em>, édition de 1859</td><td>187 746</td><td>4,5</td><td>11,3</td><td>14,2</td><td>23 %</td></tr>
+<tr><td>texte de 1859 repris en 1875</td><td>190 648</td><td>4,6</td><td>11,3</td><td>14,2</td><td>22 %</td></tr>
+<tr><td>texte ajouté en 1875</td><td>46 262</td><td>0,7</td><td>13,4</td><td>8,7</td><td>17 %</td></tr>
+<tr><td><em>Troisième Essai</em>, édition de 1864</td><td>73 728</td><td>3,8</td><td>11,3</td><td>11,8</td><td>16 %</td></tr>
+<tr><td>texte de 1864 repris en 1892</td><td>68 633</td><td>3,8</td><td>10,6</td><td>11,7</td><td>15 %</td></tr>
+<tr><td>texte ajouté en 1892</td><td>98 371</td><td>1,5</td><td>9,2</td><td>9,2</td><td>14 %</td></tr>
+<tr><td><em>Quatrième Essai</em>, édition de 1864</td><td>213 996</td><td>3,0</td><td>10,1</td><td>7,4</td><td>18 %</td></tr>
+<tr><td>texte de 1864 repris en 1896</td><td>158 199</td><td>3,1</td><td>10,4</td><td>7,7</td><td>19 %</td></tr>
+<tr><td>texte ajouté en 1896</td><td>112 854</td><td>2,4</td><td>7,7</td><td>6,1</td><td>14 %</td></tr>
+</tbody></table></div>
+
+Le résultat est net. Le texte repris a les valeurs de la première édition, à peu de chose près, ce qui montre que la collation a bien séparé les deux textes. Pour *lorsque*, *donc* et *point*, le texte ajouté s'en écarte chaque fois dans le sens que les leçons précédentes laissaient prévoir. *Quand* fait exception, qui monte dans les ajouts de 1875 et baisse dans ceux de 1892 et de 1896. Dans le *Premier Essai* de 1875, *lorsque* tombe de 6,7 à 1,4, *donc* de 22,4 à 13,0, et la part de *point* de 20 % à 14 %. Les pages ajoutées en 1875 ont les habitudes des années qui les entourent, celles de 1854 gardent les leurs, et les deux se lisent dans le même volume.
+
+Une réédition de Renouvier est donc un texte à deux dates, et tout chiffre qui la prend en bloc donne une moyenne. Le *Troisième Essai* de 1892 emploie *je* 16 fois pour 10 000 mots, soit 23 fois dans ses pages de 1864 et 11 fois dans ses pages de 1892.
+
+Une mesure d'ensemble confirme ce que montrent les mots pris un à un. John Burrows a proposé en 2002 de comparer deux textes par leurs mots les plus fréquents. On relève, par tranches de 10 000 mots, la fréquence des cent premiers mots grammaticaux, on ramène chacune à son écart à la moyenne, compté en écarts types, et l'on nomme *Delta* la différence moyenne entre deux profils. Deux textes écrits de la même main et dans le même temps ont un Delta faible.
+
+<div class="li-chiffres">
+<table><thead><tr><th>Réédition</th><th>du texte repris à la première édition</th><th>du texte ajouté à la première édition</th><th>plus proches voisins du texte ajouté</th></tr></thead><tbody>
+<tr><td><em>Premier Essai</em>, 1875</td><td>0,11</td><td>0,51</td><td style="text-align:left"><em>Deuxième Essai</em> (1859), <em>Esquisse</em> (1885)</td></tr>
+<tr><td><em>Deuxième Essai</em>, 1875</td><td>0,07</td><td>0,51</td><td style="text-align:left"><em>Esquisse</em> (1885), <em>Science de la morale</em> (1869)</td></tr>
+<tr><td><em>Troisième Essai</em>, 1892</td><td>0,12</td><td>0,50</td><td style="text-align:left"><em>Esquisse</em> (1885), <em>Personnalisme</em> (1903)</td></tr>
+<tr><td><em>Introduction</em>, 1896</td><td>0,10</td><td>0,28</td><td style="text-align:left"><em>Philosophie analytique</em> (1896), <em>Esquisse</em> (1885)</td></tr>
+</tbody></table></div>
+
+Le texte repris est à un dixième de sa première édition, ce qui est la distance d'un texte à lui-même quand on y a corrigé quelques phrases. Le texte ajouté en est de trois à sept fois plus loin. Les ajouts de 1892 ont pour plus proches voisins l'*Esquisse* de 1885 et *Le Personnalisme* de 1903, qui les encadrent.
+
+La figure place tous les ouvrages d'après ces mêmes profils. Elle retient les deux directions selon lesquelles ils diffèrent le plus, sans que la date entre dans le calcul.
+
+<figure class="li-fig"><figcaption><strong>Les ouvrages d'après leurs mots grammaticaux</strong> <span>deux premiers axes (32 % et 21 % de la dispersion) ; une flèche va du texte repris d'une première édition au texte ajouté</span></figcaption><div class="li-defile"><svg class="li-svg" viewBox="0 0 700 470" role="img" aria-label="Carte des ouvrages d'après leurs cent mots grammaticaux les plus fréquents. Sur le premier axe, les traités de doctrine se rangent de droite à gauche dans l'ordre de leurs dates, du Premier Essai de 1854 aux ouvrages de 1901 ; les ouvrages d'histoire sont à gauche. Quatre flèches vont du texte repris de la première édition au texte ajouté dans la réédition."><defs><marker id="li-pointe" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1,1 L9,5 L1,9" fill="none" stroke="context-stroke" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><text x="692" y="462" text-anchor="end">raisonnement : donc, soit, si, on →</text><text x="8" y="462">← récit : était, avait, son, lui</text><line class="li-fleche" x1="614.5" y1="238.7" x2="503.7" y2="266.6" marker-end="url(#li-pointe)"/><text class="li-nom" x="523.7" y="288.6" text-anchor="start">ajouts de 1875</text><line class="li-fleche" x1="428.1" y1="171.1" x2="380.1" y2="201.6" marker-end="url(#li-pointe)"/><text class="li-nom" x="388.1" y="215.6" text-anchor="start">ajouts de 1875</text><line class="li-fleche" x1="378.2" y1="130.8" x2="288.8" y2="248.2" marker-end="url(#li-pointe)"/><text class="li-nom" x="298.8" y="266.2" text-anchor="start">ajouts de 1892</text><line class="li-fleche" x1="201.6" y1="87.4" x2="194.7" y2="142.1" marker-end="url(#li-pointe)"/><text class="li-nom" x="202.7" y="146.1" text-anchor="start">ajouts de 1896</text><circle class="li-point" cx="341.5" cy="272.6" r="5"><title>Manuel de philosophie moderne (1842)</title></circle><text class="li-nom" x="349.5" y="288.6" text-anchor="start">Manuel moderne 1842</text><circle class="li-point" cx="246.8" cy="203.9" r="5"><title>Manuel de philosophie ancienne (1844)</title></circle><text class="li-nom" x="238.8" y="207.9" text-anchor="end">Manuel ancien 1844</text><circle class="li-point" cx="624.0" cy="236.5" r="5"><title>Premier Essai (1854)</title></circle><text class="li-nom" x="616.0" y="228.5" text-anchor="end">Premier Essai 1854</text><circle class="li-point" cx="437.4" cy="165.5" r="5"><title>Deuxième Essai (1859)</title></circle><text class="li-nom" x="445.4" y="169.5" text-anchor="start">Deuxième Essai 1859</text><circle class="li-point" cx="374.2" cy="129.4" r="5"><title>Troisième Essai (1864)</title></circle><text class="li-nom" x="382.2" y="133.4" text-anchor="start">Troisième Essai 1864</text><circle class="li-point" cx="211.8" cy="77.3" r="5"><title>Quatrième Essai (1864)</title></circle><text class="li-nom" x="219.8" y="81.3" text-anchor="start">Quatrième Essai 1864</text><circle class="li-point" cx="368.6" cy="147.9" r="5"><title>Science de la morale (1869)</title></circle><text class="li-nom" x="376.6" y="151.9" text-anchor="start">Science de la morale 1869</text><circle class="li-point" cx="92.0" cy="46.0" r="5"><title>Uchronie (1876)</title></circle><text class="li-nom" x="100.0" y="50.0" text-anchor="start">Uchronie 1876</text><circle class="li-point" cx="279.9" cy="245.4" r="5"><title>Esquisse d&#x27;une classification (1885)</title></circle><text class="li-nom" x="297.9" y="251.4" text-anchor="start">Esquisse 1885</text><circle class="li-point" cx="140.8" cy="213.3" r="5"><title>Victor Hugo, le poète (1893)</title></circle><text class="li-nom" x="132.8" y="217.3" text-anchor="end">Hugo, le poète 1893</text><circle class="li-point" cx="139.2" cy="244.7" r="5"><title>Philosophie analytique de l&#x27;histoire (1896)</title></circle><text class="li-nom" x="131.2" y="248.7" text-anchor="end">Phil. analytique 1896</text><circle class="li-point" cx="247.6" cy="238.1" r="5"><title>La Nouvelle Monadologie (1899)</title></circle><text class="li-nom" x="261.6" y="228.1" text-anchor="end">Monadologie 1899</text><circle class="li-point" cx="76.0" cy="260.6" r="5"><title>Victor Hugo, le philosophe (1900)</title></circle><text class="li-nom" x="84.0" y="264.6" text-anchor="start">Hugo, le philosophe 1900</text><circle class="li-point" cx="219.1" cy="339.1" r="5"><title>Les Dilemmes (1901)</title></circle><text class="li-nom" x="227.1" y="355.1" text-anchor="start">Dilemmes 1901</text><circle class="li-point" cx="142.6" cy="323.6" r="5"><title>Histoire et solution (1901)</title></circle><text class="li-nom" x="150.6" y="327.6" text-anchor="start">Histoire et solution 1901</text><circle class="li-point" cx="230.5" cy="280.2" r="5"><title>Le Personnalisme (1903)</title></circle><text class="li-nom" x="222.5" y="284.2" text-anchor="end">Personnalisme 1903</text><circle class="li-point" cx="308.1" cy="424.0" r="5"><title>Critique de la doctrine de Kant (1906)</title></circle><text class="li-nom" x="316.1" y="428.0" text-anchor="start">Doctrine de Kant 1906</text></svg></div></figure>
+
+Le premier axe, horizontal, oppose les mots du raisonnement, *donc*, *soit*, *si*, *on*, aux mots du récit, *était*, *avait*, *son*, *lui*. Le second, vertical, sépare les ouvrages qui décrivent au pluriel, en haut, avec *les*, *ils*, *leurs*, de ceux qui définissent, en bas, avec *c'*, *est*, *être*, *comme*. Les ouvrages d'histoire et les deux livres sur Hugo sont à gauche, le *Quatrième Essai* de 1864 comme la *Philosophie analytique de l'histoire* de 1896. Les traités de doctrine, eux, se rangent de droite à gauche à peu près dans l'ordre où ils ont paru, le *Premier Essai* de 1854, le *Deuxième* de 1859, le *Troisième* de 1864, la *Science de la morale* de 1869, l'*Esquisse* de 1885, puis, groupés, les livres parus de 1899 à 1903. La *Critique de la doctrine de Kant* fait exception, et cet ouvrage posthume se place entre la *Science de la morale* et l'*Esquisse*. Les flèches vont toutes vers la gauche, trois nettement, la quatrième à peine. Dans chaque réédition, le texte ajouté a quitté la place de la première édition et s'est déplacé du côté des ouvrages plus tardifs.
+
+La figure donne aussi la limite de la méthode. L'*Uchronie* de 1876 est plus près du *Quatrième Essai* de 1864, qui est comme elle un livre d'histoire, que de l'*Esquisse* qui la suit de neuf ans. La grammaire porte la marque du genre avant celle de la date. Elle date une page quand on la compare à des pages du même genre, ce qui était le cas des ajouts d'un *Essai* comparés au reste de cet *Essai*.
+
+## 10. Ce que l'étiquetage établit
+
+La grammaire de Renouvier a changé deux fois. Entre 1844 et 1854, de ses *Manuels* à ses *Essais*, il adopte le *je*, la négation par *point* et l'adverbe *pourtant*, qu'il n'employait presque pas. Après 1885, il quitte le *je* pour le *nous*, abandonne *lorsque* et le futur des annonces, et il écrit ses livres de doctrine aux temps du récit. Le premier changement sépare le jeune historien de la philosophie de l'auteur des *Essais*. Le second accompagne le passage de la critique à l'exposé d'une doctrine et de son histoire.
+
+Ces habitudes datent ce qu'il écrit. Les pages ajoutées aux *Essais* en 1875, en 1892 et en 1896 se distinguent des pages reprises par leur seule grammaire, et les rééditions sont des textes à deux dates, qu'il faut lire comme tels.
+
+Trois limites bornent ces résultats. Le programme n'étiquette que deux mots sur trois et ne dit rien des noms, des adjectifs ni du présent. Sa précision est de 99,3 % à l'épreuve, mesurée sur une annotation de référence que nul second annotateur n'a contrôlée. Sur un comptage de plusieurs milliers d'occurrences, l'erreur est négligeable ; sur une dizaine, elle peut tout changer. Enfin la grammaire dépend du genre autant que de la date, et un livre d'histoire ne se compare qu'à un livre d'histoire.
+
+## Sources
+
+Les citations suivent les éditions transcrites sur ce site, aux pages indiquées. La liste des vingt-six ouvrages dépouillés figure à la [première leçon de la page de lexicométrie](lexicometrie.md#1-le-corpus).
+
+- Charles Renouvier, [*Manuel de philosophie moderne*][s-mpm], Paris, Paulin, 1842.
+- Charles Renouvier, [*Essais de critique générale. Premier Essai*][s-e1a], Paris, Ladrange, 1854.
+- Charles Renouvier, [*Uchronie (l'utopie dans l'histoire)*][s-uch], Paris, Bureau de la *Critique philosophique*, 1876.
+- Charles Renouvier, [*Le Personnalisme, suivi d'une étude sur la perception externe et sur la force*][s-per], Paris, Félix Alcan, 1903.
+
+Sur les méthodes :
+
+- John Burrows, « 'Delta': a Measure of Stylistic Difference and a Guide to Likely Authorship », *Literary and Linguistic Computing*, vol. 17, n° 3, 2002, p. 267-287.
+
+Le programme, l'échantillon de référence et le contrôle par étiquette sont décrits à la page [Méthode et reproductibilité](methode.md).
 
 <script>
 (function () {
-  var racine = document.getElementById("dp");
-  if (!racine) return;
-  var plis = Array.prototype.slice.call(racine.querySelectorAll("details.dp-pli"));
-  var compteur = document.getElementById("dp-compteur");
-
-  function majCompteur() {
-    if (!compteur) return;
-    var ouverts = plis.filter(function (p) { return p.open; }).length;
-    var vus = plis.filter(function (p) { return p.classList.contains("dp-vu"); }).length;
-    var reste = plis.length - vus;
-    compteur.textContent = ouverts + (ouverts > 1 ? " plis ouverts sur " : " pli ouvert sur ")
-      + plis.length + " · " + reste + (reste > 1 ? " jamais ouverts" : " jamais ouvert");
+  /* la valeur d'une colonne au survol : une seule bulle pour toute la page */
+  if (document.documentElement.getAttribute('data-li-bulle')) return;
+  document.documentElement.setAttribute('data-li-bulle', '1');
+  var bulle = document.createElement('div');
+  bulle.className = 'li-bulle'; bulle.hidden = true; bulle.setAttribute('role', 'tooltip');
+  document.body.appendChild(bulle);
+  function place(cible) {
+    var r = cible.getBoundingClientRect(), l = bulle.offsetWidth, h = bulle.offsetHeight;
+    var x = Math.min(Math.max(8, r.left + r.width / 2 - l / 2), window.innerWidth - l - 8);
+    var y = r.top - h - 8; if (y < 8) y = r.bottom + 8;
+    bulle.style.left = x + 'px'; bulle.style.top = y + 'px';
   }
-
-  plis.forEach(function (pli) {
-    pli.addEventListener("toggle", function () {
-      if (pli.open) pli.classList.add("dp-vu");
-      majCompteur();
+  function montre(e) {
+    var c = e.target.closest ? e.target.closest('[data-t]') : null;
+    if (!c) { bulle.hidden = true; return; }
+    bulle.textContent = c.getAttribute('data-t'); bulle.hidden = false; place(c);
+  }
+  document.addEventListener('pointerover', montre);
+  document.addEventListener('pointerdown', montre);
+  document.addEventListener('scroll', function () { bulle.hidden = true; }, true);
+})();
+</script>
+<script>
+(function () {
+  var racine = document.getElementById('li-ech');
+  if (!racine || racine.getAttribute('data-pret')) return;
+  racine.setAttribute('data-pret', '1');
+  var verdict = racine.querySelector('.li-verdict'), sortie = racine.querySelector('.li-sortie');
+  var passages = null, attente = null, rang = 0, vue = 'prog';
+  function echappe(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+  function charge(suite) {
+    if (passages) { suite(); return; }
+    if (!attente) {
+      verdict.textContent = 'Chargement de l\'échantillon…';
+      attente = fetch(new URL('../echantillon-reference.tsv', location.href)).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(function (t) {
+          var P = [], par = {};
+          t.split('\n').forEach(function (l) {
+            if (!l || l.charAt(0) === '#') return;
+            var c = l.split('\t'), p = par[c[0]];
+            if (!p) { p = par[c[0]] = { num: +c[0], jeu: c[1], ouvrage: c[2], lieu: c[4], mots: [] }; P.push(p); }
+            p.mots.push([c[5], c[6], c[7]]);
+          });
+          passages = P;
+        });
+    }
+    attente.then(suite).catch(function () { attente = null; verdict.textContent = 'L\'échantillon n\'a pas pu être chargé.'; });
+  }
+  var NOMS = { mpm: 'Manuel de philosophie moderne', mpa: 'Manuel de philosophie ancienne', mr: 'Manuel républicain', gd: 'Gouvernement direct', e1a: 'Premier Essai, 1854', e2a: 'Deuxième Essai, 1859', e3a: 'Troisième Essai, 1864', e4a: 'Quatrième Essai, 1864', sm: 'Science de la morale', e1b: 'Premier Essai, 1875', e2b: 'Deuxième Essai, 1875', uch: 'Uchronie', hum: 'Psychologie de Hume', esq: 'Esquisse d\'une classification', ber: 'Principes de Berkeley', e3b: 'Troisième Essai, 1892', vhp: 'Victor Hugo, le poète', e4b: 'Introduction à la philosophie analytique', pah: 'Philosophie analytique de l\'histoire', nm: 'La Nouvelle Monadologie', vhf: 'Victor Hugo, le philosophe', dil: 'Les Dilemmes', hs: 'Histoire et solution', per: 'Le Personnalisme', de: 'Les Derniers Entretiens', cdk: 'Critique de la doctrine de Kant' };
+  function montre() {
+    var p = passages[rang], h = '', ecarts = 0, etiq = 0;
+    p.mots.forEach(function (m) {
+      var t = vue === 'ref' ? m[1] : m[2], diff = m[2] !== '-' && m[1] !== m[2];
+      if (diff) ecarts++;
+      if (m[2] !== '-') etiq++;
+      h += '<span class="li-m' + (t === '-' ? ' li-m--0' : t.indexOf('VER') === 0 ? ' li-m--v' : '') + (diff ? ' li-m--x' : '') + '"' + (diff ? ' data-t="programme\u00a0: ' + (m[2] === '-' ? 'aucune' : m[2]) + ' · référence\u00a0: ' + (m[1] === '-' ? 'aucune' : m[1]) + '"' : '') + '><span>' + echappe(m[0]) + '</span><small>' + (t === '-' ? '' : t.replace('VER:', 'V:')) + '</small></span>';
+    });
+    sortie.innerHTML = '<div class="li-phrase">' + h + '</div>';
+    verdict.textContent = 'Passage ' + p.num + ' sur ' + passages.length + ' · ' + NOMS[p.ouvrage] + ', ' + p.lieu.replace(/\. /g, '.\u00a0') + ' · ' + (p.jeu === 'mise' ? 'mise au point' : 'épreuve') + ' · ' + p.mots.length + ' mots, ' + etiq + ' étiquetés, ' + (ecarts ? ecarts + (ecarts > 1 ? ' erreurs' : ' erreur') : 'aucune erreur') + '.';
+  }
+  racine.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('button') : null;
+    if (!b) return;
+    charge(function () {
+      if (b.hasAttribute('data-pas')) rang = (rang + (+b.getAttribute('data-pas')) + passages.length) % passages.length;
+      else if (b.hasAttribute('data-vue')) {
+        vue = b.getAttribute('data-vue');
+        Array.prototype.forEach.call(racine.querySelectorAll('[data-vue]'), function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      } else if (b.hasAttribute('data-ecart')) {
+        for (var k = 1; k <= passages.length; k++) {
+          var q = passages[(rang + k) % passages.length];
+          if (q.mots.some(function (m) { return m[1] !== m[2] && m[2] !== '-'; })) { rang = (rang + k) % passages.length; break; }
+        }
+      }
+      montre();
     });
   });
-
-  racine.addEventListener("click", function (e) {
-    var b = e.target.closest("[data-dp]");
-    if (!b) return;
-    var action = b.getAttribute("data-dp");
-    if (action === "tout") {
-      plis.forEach(function (p) { p.open = true; p.classList.add("dp-vu"); });
-    } else if (action === "rien") {
-      plis.forEach(function (p) { p.open = false; });
-    } else if (action === "neufs") {
-      var cible = plis.filter(function (p) { return !p.classList.contains("dp-vu"); })[0];
-      if (!cible) return;
-      var parent = cible.parentElement;
-      while (parent && parent !== racine) {
-        if (parent.tagName === "DETAILS") parent.open = true;
-        parent = parent.parentElement;
-      }
-      cible.scrollIntoView({ behavior: "smooth", block: "center" });
-      var t = cible.querySelector("summary");
-      if (t) t.focus({ preventScroll: true });
-    }
-    majCompteur();
-  });
-
-  majCompteur();
+  if ('IntersectionObserver' in window) {
+    var o = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { o.disconnect(); charge(montre); } }, { rootMargin: '200px' });
+    o.observe(racine);
+  } else charge(montre);
 })();
 </script>
 
----
+[s-mpm]: ../../oeuvres/manuels/philosophie-moderne.md
+[s-e1a]: ../../oeuvres/essais-1re-edition/premier.md
+[s-uch]: ../../oeuvres/autres/uchronie.md
+[s-per]: ../../oeuvres/autres/personnalisme.md
 
-## Note de méthode
-
-Cette page suit les règles communes aux dépliants de la sous-section « Linguistique informatique ». Le pli y conserve tout, les voies non prises restent visibles, la profondeur se compte aux filets, le parcours se souvient et la typographie dit qui parle (sérif pour Renouvier, linéale pour le commentaire).
-
-Elle en ajoute une qui lui est propre, selon laquelle **aucun nombre n'y figure qui ne sorte du programme publié** sur la page [Méthode et reproductibilité](methode.md), appliqué aux transcriptions du site ; chaque citation est donnée avec son tome et sa page.
-
-**Sources.** *Essais de critique générale*, 2ᵉ éd., Au Bureau de la Critique philosophique, 1875 : *Premier Essai*, t. II–III ; *Deuxième Essai*, t. II–III. — *Esquisse d'une classification systématique des doctrines philosophiques*, t. I (1885) et t. II (1886). — *Le Personnalisme, suivi d'une étude sur la perception externe et sur la force*, Félix Alcan, 1903. — Point de contrôle : *Troisième Essai, Les Principes de la nature*, 2ᵉ éd. corrigée et augmentée, 1892, t. I. Transcriptions intégrales de ce site ; étiquetage et comptages sur ces transcriptions.
+[e1a-1]: ../../oeuvres/essais-1re-edition/premier.md#preface
+[mpm-13]: ../../oeuvres/manuels/philosophie-moderne.md#iii-philosophie-generale
+[per-1]: ../../oeuvres/autres/personnalisme.md#preface
+[uch-2]: ../../oeuvres/autres/uchronie.md#avant-propos-de-lediteur
