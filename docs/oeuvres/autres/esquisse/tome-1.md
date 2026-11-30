@@ -1660,9 +1660,9 @@ Fin du tome premier.
 
 [^p223-1]: Stuart Mill, *Essais sur la religion* : — *L'utilité de la religion*, trad. de M. Cazelles, p. 109-110.
 
-[^p226-1]: William James, *Action réflexe et théisme*, traduit dans la *Critique philosophique*, 11e année, nos 25 et 26.
+[^p226-1]: William James, *Action réflexe et théisme*, traduit dans la *Critique philosophique*, 10e année, nos 25 et 26.
 
-[^p226-2]: Je n'ai pas toujours ainsi pensé sur le sujet de la doctrine de la création. C'est un sujet sur lequel mes idées se sont mûries depuis la publication de mes *Essais de Critique générale*. J'ai compris que la possibilité logique de l'acte créateur demeurait réellement intacte dans ma manière de traiter la question du premier commencement des phénomènes et celle de la limite de nos connaissances. Cette manière n'a pas varié.
+[^p226-2]: Je n'ai pas toujours ainsi pensé sur la doctrine de la création. C'est un sujet sur lequel mes idées se sont mûries depuis la publication de mes *Essais de Critique générale*. J'ai compris que la possibilité logique de l'acte créateur demeurait réellement intacte dans ma manière de traiter la question du premier commencement des phénomènes et celle de la limite de nos connaissances. Cette manière n'a pas varié.
 
 [^p236-1]: Euripide, *Hippolyte*, v. 375.
 
