@@ -1212,7 +1212,7 @@ Le site donne aussi à lire [*L'Algèbre de la logique*][algebre] de Louis Coutu
 [de1-1]: ../../oeuvres/essais/deuxieme/tome-1.md#i-de-la-nature-humaine-relativement-aux-categories
 [de2]: ../../oeuvres/essais/deuxieme/tome-2.md
 [de2-13]: ../../oeuvres/essais/deuxieme/tome-2.md#xiii-la-liberte-etat-de-la-question-solution-provisoire
-[de2-17]: ../../oeuvres/essais/deuxieme/tome-2.md#xvii
+[de2-17]: ../../oeuvres/essais/deuxieme/tome-2.md#xvii-du-second-ordre-de-la-certitude-la-liberte-eu-egard-a-lerreur-et-a-la-verite-la-raison-pratique
 [de2-lequier]: ../../oeuvres/essais/deuxieme/tome-2.md#le-dilemme-de-lequier
 [dil]: ../../oeuvres/autres/dilemmes.md
 [dil-1]: ../../oeuvres/autres/dilemmes.md#i

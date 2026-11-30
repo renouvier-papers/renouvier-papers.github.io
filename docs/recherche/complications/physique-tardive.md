@@ -76,7 +76,7 @@ Renouvier classe les principes abstraits dont la philosophie a fait des causes p
 
 Le rapport fondamental est celui qui fait la conscience, puisque toute représentation d'un objet le suppose. Le réaliste, qui ne le présuppose pas, est tenu de le déduire, et il ne sort de ce cercle qu'en plaçant « la première réalité dans la relation première qui est la conscience » (p. 10). Renouvier donne ici son nom à la doctrine, « que nous nommons le personnalisme » (p. 10). La conscience réunit trois rapports, la perception, l'appétition et l'énergie. Elle fournit deux idées de l'être réel, selon qu'on la prend à son degré le plus simple ou dans la perfection de ses attributs.
 
-[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-ii){: data-pages="p. 7-10" }
+[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-ii-des-doctrines-qui-font-descendre-le-monde-de-principes-abstraits){: data-pages="p. 7-10" }
 {: .rp-dp__lire }
 
 #### III. La cause première comme volonté et personnalité. La conscience. Le monde extérieur {: #pers-ch3 data-meta="p. 11-15" data-court="ch. III" }
@@ -181,7 +181,7 @@ L'état primitif se conçoit par opposition. Les forces y étaient modérées et
 
 Cet état était une entière liberté, et Renouvier le distingue du libre arbitre, qui suppose deux fins contraires présentes à la pensée. Le devoir moral est lié au libre arbitre. Il est absent des tables de catégories, parce qu'il peut être ignoré ou méconnu et qu'il « ne constitue pas une relation nécessaire » (p. 47). La conclusion suit. « La notion de l'obligation, comme le formel sentiment du libre arbitre, et comme la connaissance du mal, ont été des suites du mal, des conséquences morales de la chute » (p. 47).
 
-[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-ix){: data-pages="p. 42-47" }
+[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-ix-letat-actuel-et-letat-primitif-de-lhomme-et-de-la-nature){: data-pages="p. 42-47" }
 {: .rp-dp__lire }
 
 #### X. De la personnalité et des lois de l'entendement {: #pers-ch10 data-meta="p. 47-54" data-court="ch. X" }
@@ -392,7 +392,7 @@ Renouvier ouvre l'Étude en liant ses deux objets. La force et la perception ext
 
 Renouvier en tire un constat. Cette philosophie s'est arrêtée « dans les termes d'une formelle négation de ce qu'on a nommé la *perception externe* » (p. 228), puisque la perception y est suggérée à l'esprit sans action réelle des phénomènes extérieurs. Leibniz donne à cette négation sa forme achevée. Les perceptions des monades sont leurs modifications propres, réglées par institution divine « sans aucune action transitive du dehors au dedans de chacune » (p. 229), et les rapports perçus dans l'étendue sont des modes de penser internes, « externes comme fonctions représentatives seulement » (p. 229).
 
-[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-premier-la-perception-externe-dans-les-doctrines-du-xvii-siecle){: data-pages="p. 227-229" }
+[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-premier-la-perception-externe-dans-les-doctrines-du-xviie-siecle){: data-pages="p. 227-229" }
 {: .rp-dp__lire }
 
 #### II. La perception externe chez Locke et chez Condillac {: #etude-ch2 data-meta="p. 230-236" data-court="ch. II" }
@@ -560,7 +560,7 @@ Les successeurs de Kant n'ont pas de théorie de la perception externe. Fichte t
 
 La même objection atteint Lotze, dont les signes locaux servent à une construction de l'espace par l'esprit qui manque de support intuitif, et Wundt, qui fait surgir l'espace d'une synthèse psychique comparable aux synthèses chimiques, selon une méthode « quelque peu occulte » (p. 326). Helmholtz est plus proche de Kant. Il explique les déterminations spatiales par des inférences inconscientes, auxquelles Renouvier oppose, avec William James, que l'association ne peut construire une idée dont la qualité propre est étrangère aux idées associées. Helmholtz finit pourtant par renvoyer l'idée générale de l'espace à des facultés de l'âme qu'il renonce à pénétrer, et il reconnaît à Kant d'avoir distingué le contenu de l'expérience et sa forme.
 
-[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-xv){: data-pages="p. 321-327" }
+[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-xv-les-theories-genesiques-en-allemagne-herbart-lotze-wundt-helmholtz){: data-pages="p. 321-327" }
 {: .rp-dp__lire }
 
 #### XVI. Point de vue physique et point de vue métaphysique de la perception externe {: #etude-ch16 data-meta="p. 328-332" data-court="ch. XVI" }
@@ -861,7 +861,7 @@ Boscovich avait exposé nettement que l'infini de l'espace est un infini de poss
 
 Renouvier place ici sa remarque sur le vide. La difficulté venait de ce qu'on le prenait pour une sorte d'existence, un contenant distinct du contenu. Elle disparaît si l'étendue est une relation, « un rapport de quantité entre des choses coexistantes » (p. 453), accompagné de l'intuition d'un troisième objet possible entre deux objets donnés. Le lieu vide est l'image de cette possibilité. L'idée du vide est celle du rien d'existence, et « son nom n'est pas le nom de quelque chose » (p. 454). Il reste à choisir. Ou tout point imaginable est le siège réel d'une force, ou la dissémination des agents et leurs distances sont la loi du monde jusque dans ses profondeurs. « La question est donc celle de l'infini et non autre » (p. 454). Si l'on rejette l'infini actuel, il faut poser « l'absence d'être et d'action dans certains intervalles qui sont pour l'entendement les cadres vides des possibles » (p. 454). Boscovich a aperçu la difficulté sans la trancher. Il démontre même que les grandeurs absolues nous échappent et que toute notre connaissance porte sur des rapports, mais il en conclut seulement que le fond des choses nous est fermé, alors que la continuité est, « comme l'infini : le sans fond » (p. 455).
 
-[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-xxxviii){: data-pages="p. 451-455" }
+[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-xxxviii-la-theorie-de-la-continuite-de-boscovich){: data-pages="p. 451-455" }
 {: .rp-dp__lire }
 
 #### XXXIX. Les thèses théologiques chez Boscovich {: #etude-ch39 data-meta="p. 456-463" data-court="ch. XXXIX" }
@@ -1021,7 +1021,7 @@ Il conteste surtout la portée de ces spéculations. Appliquées à un univers i
 
 L'ordre de la nature consiste, entre ces termes extrêmes, « dans le jeu harmonique des deux forces antagonistes » (p. 522). La question de l'origine est métaphysique. Les systèmes d'évolutions périodiques la résolvent en apparence par une régression à l'infini, et une matière uniforme sans mouvement antérieur ne fournit aucune origine du mouvement. Renouvier récapitule ce que la physique ne peut pas faire. Elle ne tire pas le mouvement de molécules semblables et uniformément réparties, ni les masses d'une chaleur uniforme, et poser toutes les forces à la fois serait poser le monde sans l'expliquer. Elle n'explique pas la force, donc elle « n'explique pas la cause, n'explique pas l'origine » (p. 529). Il conclut en reportant la force à son siège éminent, la « Volonté et Intelligence première » (p. 530) qui a institué les êtres élémentaires pour les consciences, et en déniant à la science toute autorité contre les fins morales de l'homme, puisque ses résultats ne concernent que des forces abstraites.
 
-[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-quarante-neuvieme-des-fins-possibles-du-monde-mecanique){: data-pages="p. 513-530" }
+[Lire le texte](../../oeuvres/autres/personnalisme.md#chapitre-xlix-des-fins-possibles-du-monde-mecanique){: data-pages="p. 513-530" }
 {: .rp-dp__lire }
 
 ### L. Résumé des thèses principales. Conclusion {: #etude-ch50 data-meta="p. 531-534" data-court="ch. L" }

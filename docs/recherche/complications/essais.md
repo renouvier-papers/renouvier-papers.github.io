@@ -1485,7 +1485,7 @@ Aucune loi connue ne prédétermine les actes dits libres, et Renouvier cherche 
 
 La statistique morale montre que les crimes, les suicides et jusqu'aux erreurs d'adresse relevées par la poste reviennent chaque année en nombres à peu près constants, ce qu'établissent Adolphe Quételet et, après lui, Henry Thomas Buckle dans son *Histoire de la civilisation en Angleterre*. Renouvier accepte les faits et la formule de Quételet, selon qui la société prépare le crime, pourvu qu'on l'entende des moyennes. Les actes sont réglés « *dans leurs moyennes* » (p. 108), approximativement, et cette régularité exprime la solidarité morale des hommes d'un même milieu. Il ne s'ensuit pas que chaque individu fût déterminé d'avance. Du fait qu'un homme sur mille commet tel crime, on ne conclut pas que « *cet un sur ce mille* » (p. 109) devait le commettre, et Renouvier réclame pour ce passage un syllogisme en forme. Le calcul des probabilités dit seulement, avec Laplace, qu'une cause régulière, tel un vice répandu, se marque à sa valeur dans un grand nombre de cas parmi les motifs variables des agents. Buckle confond donc « la cause active d'un acte individuel et la cause abstraite de ces sortes d'actes » (p. 111), et il ne connaît la liberté que sous la forme d'un « pouvoir d'agir sans motif » (p. 112).
 
-[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#b){: data-pages="t. II, p. 106-113" }
+[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#b-dune-maniere-de-voir-commune-touchant-la-regularite-des-phenomenes-de-lordre-moral){: data-pages="t. II, p. 106-113" }
 {: .rp-dp__lire }
 
 ###### C. De la causalité comme principe absolu {: #e2-ch13-c data-meta="t. II, p. 113-119" data-court="C" }
@@ -1501,7 +1501,7 @@ Renouvier reproduit sa réponse de la première édition à Pierre-Joseph Proudh
 
 Proudhon ayant répliqué qu'en bonne philosophie aucune loi n'a d'exception, Renouvier s'explique de nouveau dans la deuxième édition. L'exception dont il parle est un fait « qu'il n'est possible de faire rentrer intégralement dans aucune loi et aucun système de lois » (p. 125), et la question est de savoir s'il en existe. Un tel fait applique de nombreuses lois sans être déterminé par aucune, et il s'explique par lui-même, comme un premier commencement relatif. Le mystère de la liberté et celui des lois n'en font qu'un, celui de l'existence. À Proudhon, qui le traite de mystique pour croire sans démontrer, Renouvier répond que la philosophie critique admet précisément des solutions rationnelles qui ne sont pas des démonstrations, selon « la méthode kantienne de la raison pratique » (p. 127).
 
-[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#d){: data-pages="t. II, p. 119-129" }
+[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#d-polemique-avec-p-j-proudhon){: data-pages="t. II, p. 119-129" }
 {: .rp-dp__lire }
 
 ### Deuxième partie. La certitude {: #e2-p2 data-meta="ch. XIV à XIX" data-compte="6 chapitres" data-court="2e partie" }
@@ -1610,7 +1610,7 @@ Renouvier expose trois doctrines voisines de la sienne pour s'en séparer. Helmh
 
 Il propose un autre parti, qui est de croire à « des êtres différents de nous-mêmes, individuels, extérieurs les uns aux autres » (p. 303), correspondant aux objets de nos sens. Ce sont des « *fonctions de phénomènes* » (p. 303), et il faut les concevoir comme constitués par des « *représentations pour soi* » (p. 304), à des degrés quelconques, puisque l'esprit ne peut rien imaginer que sur le modèle de sa propre nature. La thèse de Mill et de Bain a un défaut. Elle conduit logiquement à nier aussi les autres esprits, car les habitants de Calcutta ne sont pas moins que la ville des possibilités de sensations. Si l'induction qui fait croire aux autres hommes est valable, elle s'étend, en s'affaiblissant par degrés, aux animaux, aux plantes, aux molécules qui résistent dans un mur et aux éléments chimiques, où Renouvier admet des forces, des tendances et des perceptions de quelque degré. Il retourne enfin l'argument de Bain. Aucun objet n'est perçu sans un sujet qui le perçoive, et les objets existent indépendamment de nous. Renouvier conclut qu'« ils ont donc des sujets percevants autres que nous » (p. 309), à commencer par eux-mêmes.
 
-[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#de-laffirmation-du-monde-externe){: data-pages="t. II, p. 291-309" }
+[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#c-de-laffirmation-du-monde-externe){: data-pages="t. II, p. 291-309" }
 {: .rp-dp__lire }
 
 ###### D. Des représentations inconscientes {: #e2-ch16-d data-meta="t. II, p. 310-320" data-court="D" }
@@ -1628,7 +1628,7 @@ La considération de l'erreur achève de décider. Si tout est nécessaire, l'er
 
 La fin du chapitre fait de la liberté le principe qui individualise la personne. Elle n'est l'attribut d'aucune substance et n'a pas ses antécédents pour causes, puisqu'elle est précisément ce qui leur échappe. La création d'êtres libres serait « la création de la création » (p. 362), et la dire nécessaire ne dit rien de plus que son existence. Elle est une donnée irréductible, et le monde doit être conçu comme un « *ordre qui devient et se fait* » (p. 364). Par elle, l'être qui se distinguait se sépare, « il était lui, il devient par lui » (p. 367), et Renouvier y trouve la permanence et l'individualité que les philosophes demandaient à la substance.
 
-[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#xvii){: data-pages="t. II, p. 320-370" }
+[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#xvii-du-second-ordre-de-la-certitude-la-liberte-eu-egard-a-lerreur-et-a-la-verite-la-raison-pratique){: data-pages="t. II, p. 320-370" }
 {: .rp-dp__lire }
 
 ##### Observations et développements {: #e2-ch17-obs data-meta="t. II, p. 370-422" data-court="Observations" }
@@ -1652,7 +1652,7 @@ L'idée s'obscurcit dès qu'il la presse. Si le monde revenait exactement à un 
 
 Ce second fragment, inachevé, fait parler l'idée de nécessité. « Tout ce qui est possible est, tout ce qui est doit être » (p. 394). Qui verrait parfaitement le présent y verrait l'avenir, et le possible n'est que le nom de notre ignorance. Lequier en donne pour preuve que l'on tremble en ouvrant une lettre qui annonce un fait déjà accompli, et que « Il est possible » (p. 397) a le même sens pour le passé, le présent et l'avenir. Un mode qui commencerait sans que rien le détermine sortirait du néant, et l'on ne voit pas pourquoi des substances entières ne se créeraient pas de même. La nécessité s'appuie enfin sur la connaissance des caractères. On prévoit l'action d'un homme d'après ce qu'il est, et les mots de tous les jours, « Je ne le croyais pas capable d'agir ainsi » (p. 402), avouent que chacun agit d'après ce qu'il est.
 
-[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#puissance-de-lidee-de-la-necessite){: data-pages="t. II, p. 394-403" }
+[Lire le texte](../../oeuvres/essais/deuxieme/tome-2.md#b-puissance-de-lidee-de-la-necessite){: data-pages="t. II, p. 394-403" }
 {: .rp-dp__lire }
 
 ###### Le dilemme de Lequier {: #e2-ch17-c data-meta="t. II, p. 403" data-court="Le dilemme de Lequier" }
@@ -1703,7 +1703,7 @@ Renouvier déplace ensuite la division que Spencer juge la plus profonde. Si tou
 
 Dire que la morale attend encore sa constitution comme science revient à ce qu'un géomètre dirait de la géométrie si l'on disputait de ses principes, ce qui n'empêcherait pas la doctrine euclidéenne d'exister. Malgré les divisions des écoles, il est possible « de construire sur des principes nettement formulés un corps de doctrine renfermant tout l'ordre moral » (p. 76). Les essais d'une *Science de la morale* ont montré que l'œuvre est « *formellement* possible » (p. 76). Le consentement universel lui manque, mais la morale criticiste compte parmi ses premiers principes « la nécessité pour *l'agent moral* de faire de sa conviction son œuvre personnelle » (p. 76).
 
-[Lire le texte](../../oeuvres/essais/deuxieme/tome-3.md#un-mot-sur-la-morale-comme-science){: data-pages="t. III, p. 75-76" }
+[Lire le texte](../../oeuvres/essais/deuxieme/tome-3.md#b-un-mot-sur-la-morale-comme-science){: data-pages="t. III, p. 75-76" }
 {: .rp-dp__lire }
 
 #### XIX. Complément de la définition de la certitude. Du contrat personnel et du contrat social {: #e2-ch19 data-meta="t. III, p. 77-107" data-court="ch. XIX" }
@@ -1762,7 +1762,7 @@ Trois hypothèses précisent cette possibilité. La première étend la loi d'in
 
 La troisième hypothèse se rapproche de l'observation. Elle suppose sous l'organisme visible un organisme latent, que sa petitesse ou sa nature dérobe à nos sens, et qui subsisterait après la mort et servirait de fondement à une autre existence. Renouvier laisse ainsi reparaître les âmes, « non pas des essences immatérielles, mais des composés subtils » (p. 230-231). Il cite à l'appui le principe vital dont Pierre Jean Georges Cabanis fait « un être réel » (p. 233), l'âme de Georg Ernst Stahl, les monades de Leibniz et la préformation des germes de Charles Bonnet, dont il garde la forme générale. Il renonce au besoin à la préexistence et s'attache à « la postexistence » (p. 239), c'est-à-dire au travail caché qui préparerait dans l'organisme présent celui de la personne future. Les trois hypothèses demandent le même complément. Puisque les idées et les passions impriment déjà leurs traces sur le corps, l'état organique futur dépendrait de la vie morale présente, et Renouvier voit dans ces peines et ces récompenses « une grande loi de la nature » (p. 244).
 
-[Lire le texte](../../oeuvres/essais/deuxieme/tome-3.md#xxiv){: data-pages="t. III, p. 197-244" }
+[Lire le texte](../../oeuvres/essais/deuxieme/tome-3.md#xxiv-des-moyens-physiques-de-limmortalite){: data-pages="t. III, p. 197-244" }
 {: .rp-dp__lire }
 
 #### XXV. Des hypothèses rationnelles sur la nature de Dieu {: #e2-ch25 data-meta="t. III, p. 245-268" data-court="ch. XXV" }
@@ -1935,7 +1935,7 @@ Le nombre infini actuel étant impossible, additionner tous les termes d'une sui
 
 L'observation D revient sur l'atome. Ou bien il est une fiction de la théorie mécanique, et la méthode phénoméniste est satisfaite, ou bien il existe pour soi, et il constitue alors « l'espèce la plus inférieure des monades » (p. 67). Le monadisme s'accorde avec le phénoménisme dès que la substance y devient « l'expression générale et symbolique de l'unité de l'être individuel » (p. 68). La monade de Leibniz est une loi qui réunit la perception, l'appétit et la force, et Renouvier estime que l'on peut « réduire à des questions de mots la différence » (p. 69) entre sa méthode et cette partie de la monadologie.
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#c){: data-pages="t. I, p. 56-69" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#c-les-integrations-en-mathematique-et-en-physique){: data-pages="t. I, p. 56-69" }
 {: .rp-dp__lire }
 
 #### IV. Suite. — Vue générale du fond de la nature {: #e3-ch4 data-meta="t. I, p. 70-79" data-court="ch. IV" }
@@ -1959,7 +1959,7 @@ L'observation A, « Multiplication et division des phénomènes » (p. 80), o
 
 Renouvier regrette que Kant n'ait pas arrêté sa critique sur le nombre infini. Kant refuse l'infinité actuelle aux choses en soi et réduit la division sans fin à la représentation, mais il l'accorde aux phénomènes, comme s'ils avaient le privilège de former des multitudes infinies. Sa solution des antinomies déclare fausses ensemble la thèse d'un monde commencé et borné et son antithèse. Renouvier répond que des phénomènes, réels comme phénomènes, forment un nombre, que ce nombre est fini ou infini, et que l'infini est contradictoire. « Donc *la thèse* est vraie et *l'antithèse* est fausse » (p. 88).
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#kant-et-la-critique-de-linfini){: data-pages="t. I, p. 84-88" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#b-kant-et-la-critique-de-linfini){: data-pages="t. I, p. 84-88" }
 {: .rp-dp__lire }
 
 #### V. Conjectures sur le fond des lois naturelles. — Physique spéciale {: #e3-ch5 data-meta="t. I, p. 88-120" data-court="ch. V" }
@@ -1976,14 +1976,14 @@ La chaleur est une action mécanique, comme l'indique son équivalent mécanique
 Sur la matière, le mouvement et la force, et sur la physique de Kant.
 {: .rp-dp__objet }
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#observations-et-developpemens){: data-pages="t. I, p. 120-132" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#observations-et-developpements_2){: data-pages="t. I, p. 120-132" }
 {: .rp-dp__lire }
 
 ###### A. La matière, le mouvement et la force {: #e3-ch5-a data-meta="t. I, p. 120-124" data-court="A" }
 
 La matière dont parle la physique est « un point de vue sur la nature » (p. 120), une propriété des êtres en tant qu'ils sont représentés les uns pour les autres. Elle se réduit pour la science à des systèmes de points en mouvement. Le mouvement est donc la notion essentielle de la physique, où la force proprement dite s'élimine et où la masse devient un rapport mathématique. Renouvier en voit une confirmation dans le transport de la force par un fil électrique, dont une section très mince, presque sans matière, transmet de quoi mouvoir des masses considérables. Ramener la force au mouvement satisfait mal l'idée philosophique de cause, qu'il faut éclaircir ailleurs.
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#a){: data-pages="t. I, p. 120-124" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#a-la-matiere-le-mouvement-et-la-force){: data-pages="t. I, p. 120-124" }
 {: .rp-dp__lire }
 
 ###### B. La physique de Kant {: #e3-ch5-b data-meta="t. I, p. 124-132" data-court="B" }
@@ -2007,7 +2007,7 @@ Sur les deux sens du mot force, sur la doctrine atomistique des chimistes, sur l
 
 L'observation A, « *La force mécanique et la force spécifique* » (p. 152), distingue deux sens du mot force. Dans la physique mécanique, elle n'est qu'un symbole. Elle désigne la correspondance de mouvements avec d'autres mouvements, et la cause transitive est une métaphore. « La force réelle est un acte du sujet, qui ne sort pas du sujet » (p. 153). Avec la chimie, et plus encore avec la biologie, paraissent des fonctions spécifiques, individualisées, où la force prend un caractère « *subjectif et réel* » (p. 154), « du genre d'une volonté appétitive » (p. 154), et dont le mouvement est le signe. Renouvier donne raison à Hume pour ce qui regarde l'étendue et le mouvement, et lui reproche d'avoir nié la force là où elle a son siège. Il sépare enfin sa thèse de la métaphysique de Schopenhauer, dont il refuse la volonté antérieure à la conscience, l'agent universel et le déterminisme.
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#observations-et-developpements_2){: data-pages="t. I, p. 152-172" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#observations-et-developpements_3){: data-pages="t. I, p. 152-172" }
 {: .rp-dp__lire }
 
 ###### B. La doctrine atomistique actuelle {: #e3-ch6-b data-meta="t. I, p. 156-160" data-court="B" }
@@ -2040,7 +2040,7 @@ Renouvier propose alors une hypothèse qui accorde l'organisme avec ses vues sur
 Sur la synthèse chimique et la vie, sur les définitions de la vie, de Cuvier à Claude Bernard, sur la matière et la forme, et sur la microbie et les vivisections.
 {: .rp-dp__objet }
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#observations-et-developpements_3){: data-pages="t. I, p. 199-232" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#observations-et-developpements_4){: data-pages="t. I, p. 199-232" }
 {: .rp-dp__lire }
 
 ###### A. La synthèse chimique et la vie {: #e3-ch7-a data-meta="t. I, p. 199-205" data-court="A" }
@@ -2056,21 +2056,21 @@ La synthèse de laboratoire laisse entière la différence d'un composé chimiqu
 
 L'observation C oppose deux définitions. Celle de Herbert Spencer, « la combinaison définie de changements hétérogènes, à la fois simultanés et successifs, en correspondance avec des coexistences et des séquences externes » (p. 216), ne contient aucun caractère où l'on reconnaisse un être vivant. Claude Bernard dit au contraire l'essentiel : « la vie c'est la *création* » (p. 219), et ce qui lui appartient en propre est « l'idée directrice de cette évolution vitale » (p. 219). Renouvier y lit une loi de finalité, où l'organisation marche du même pas que la vie. L'idée directrice est une abstraction ou une métaphore. Elle énonce des faits et diffère en cela des formes substantielles et du principe vital.
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#b){: data-pages="t. I, p. 205-224" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#b-les-definitions-de-la-vie-de-cuvier-et-de-bichat){: data-pages="t. I, p. 205-224" }
 {: .rp-dp__lire }
 
 ###### La matière et la forme en biologie {: #e3-ch7-d data-meta="t. I, p. 224-229" data-court="La matière et la forme…" }
 
 Renouvier reprend les termes d'Aristote, matière et forme, pour exprimer « le vrai rapport des matériaux aux qualités de la vie » (p. 224). Les corps simples de la chimie sont déjà des formes, par leurs propriétés définies, et servent de matière aux composés, qui sont à leur tour des formes. Pour le chimiste mécaniste, la matière dernière se résout en points et en forces, de sorte que « tout commence par des formes » (p. 227). « La forme du chêne est dans le gland matériel, dans moins que le gland, dans un germe » (p. 227), d'où elle modèlerait toute la matière qu'on lui fournirait, sans que ce que ce germe a de matériel en rende compte. L'infini une fois écarté, la forme se comprend seulement « comme un acte et une création » (p. 229), et la matière est elle-même « une forme instrumentale et subordonnée, au service de formes supérieures » (p. 229).
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#la-matiere-et-la-forme-en-biologie){: data-pages="t. I, p. 224-229" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#d-la-matiere-et-la-forme-en-biologie){: data-pages="t. I, p. 224-229" }
 {: .rp-dp__lire }
 
 ###### E. La microbie et les vivisections {: #e3-ch7-e data-meta="t. I, p. 230-232" data-court="E" }
 
 La science de la vie touche à la morale depuis que la lutte pour l'existence a été proposée à l'homme comme une règle. Renouvier y voit la maxime stoïcienne, suivre la nature, prise à contresens, et demande si la nature physique est « la *nature normale* ou la nature *corrompue* » (p. 231). La guerre naturelle est un fait. L'étude du parasitisme et des infiniment petits la montre dirigée contre l'homme, jusque dans les maladies, que la microbie rapporte à l'institution même de la vie. Les inoculations sont une accommodation au mal, et les vivisections « sont pour le cœur un scandale » (p. 232). « Le destin de l'humanité est cruel » (p. 232).
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#e){: data-pages="t. I, p. 230-232" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#e-la-microbie-et-les-vivisections){: data-pages="t. I, p. 230-232" }
 {: .rp-dp__lire }
 
 #### VIII. Critique des doctrines cosmogoniques physiques {: #e3-ch8 data-meta="t. I, p. 233-251" data-court="ch. VIII" }
@@ -2085,7 +2085,7 @@ Entre l'ordre mécanique du monde et l'ordre moral de l'homme s'étend une lacun
 Sur la théorie du ciel de Kant et de Herschel, sur l'hypothèse de Laplace et le système des tourbillons, et sur la cosmogonie rythmée.
 {: .rp-dp__objet }
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#observations-et-developpements_4){: data-pages="t. I, p. 251-299" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#observations-et-developpements_5){: data-pages="t. I, p. 251-299" }
 {: .rp-dp__lire }
 
 ###### A. Kant et Herschell. — La théorie du ciel {: #e3-ch8-a data-meta="t. I, p. 251-273" data-court="A" }
@@ -2094,7 +2094,7 @@ Kant est pour Renouvier « le véritable et premier auteur de l'hypothèse gén
 
 Kant prévoit aussi l'extinction du soleil et la ruine des systèmes de mondes, puis leur renaissance, la matière dispersée par l'embrasement reformant un monde nouveau, ce qu'il nomme le « phénix de la nature » (p. 268). Renouvier rapproche cette théorie de celle de Herbert Spencer, à laquelle il manquait seulement la loi de la chaleur produite par le choc. Les observations de William Herschel ont donné raison à Kant pour la voie lactée et les nébuleuses, sans rien apporter en faveur de ces destructions et de ces renaissances. Renouvier juge vaines ces suppositions d'un monde qui se ferait et se déferait de lui-même, et il conclut que l'univers de Kant, selon la logique de ses idées, n'aurait pas plus de commencement que de fin. C'est ce monde que la *Critique de la raison pure* qualifie, vingt-cinq ans plus tard, de « *monde des phénomènes* » (p. 273).
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#a_1){: data-pages="t. I, p. 251-273" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#a-kant-et-herschell-la-theorie-du-ciel){: data-pages="t. I, p. 251-273" }
 {: .rp-dp__lire }
 
 ###### B. L'hypothèse de Laplace. — Le système des tourbillons. C. La cosmogonie rhythmée, positive et négative {: #e3-ch8-b data-meta="t. I, p. 273-299" data-court="B et C" }
@@ -2103,9 +2103,9 @@ Kant avait rencontré l'idée de Laplace, celle d'une atmosphère chaude qui se 
 
 La cosmogonie de l'agglomération météorique, qui tire le système solaire d'une multitude de corps errants, part d'un chaos semblable à celui de Descartes. Comme ses partisans refusent la création, « ils sont condamnés à la *métaphysique de la matière éternelle* » (p. 284). Renouvier leur oppose deux arguments. La gravitation et la thermodynamique ne suffisent pas à conduire ce chaos à un état ordonné, et le théorème du plan invariable de Laplace, qu'ils invoquent, prouve seulement qu'un ordre quelconque doit se produire, dans un système soustrait à toute action extérieure. Mais « conclure de là à une tendance spontanée du désordre à l'ordre et du chaos à l'harmonie dans la réalité des choses, c'est tomber dans l'une des plus notables illusions qu'ait dévoilées la critique de la Raison pure » (p. 285). Dans un temps écoulé infini, d'autre part, l'agglomération serait partout chose faite depuis toujours, de sorte que l'état météorique ne peut être l'origine réelle de rien. Hervé Faye, qui restaure les tourbillons, admet la création comme Descartes. Sa théorie fait naître les anneaux planétaires avant l'astre central, sous une attraction proportionnelle à la distance, ce qui explique le sens inverse des mouvements au-delà de Saturne et conduit à cette conséquence : « la Terre est plus ancienne que le Soleil » (p. 290). Renouvier demande alors si la création, prise comme doctrine morale, s'accommode d'un Dieu auteur du seul chaos, d'où la vie et l'esprit sortiraient ensuite par l'effet de lois nécessaires. Il faudrait « un optimisme très résolu » (p. 293) pour reconnaître la pensée de Dieu dans le monde tel qu'il est, et une matière conçue comme une chose en soi reçoit sans peine l'éternité et la nécessité que les théologiens réservent au Créateur.
 
-L'observation C examine l'idée ancienne d'un univers où la génération et la destruction alternent par périodes, sans origine ni terme. Les anciens la figuraient par des symboles, tel le Feu chez Héraclite et chez les stoïciens. Les modernes, qui séparent le physique du moral, placent à l'origine une matière homogène et en équilibre, d'où le mouvement ne peut sortir. Renouvier s'appuie sur John Bernhard Stallo, qui écrit de la nébuleuse : « si jamais il y avait un équilibre parfait entre les parties de la masse (dans la Nébuleuse), cet équilibre durerait encore » (p. 296). Il y reconnaît le principe de raison suffisante. L'argument atteint l'évolution rythmée de Herbert Spencer, qui rompt l'équilibre initial au moyen d'un principe forgé pour cet usage, « l'instabilité de l'homogène » (p. 299), et qui étend à l'univers un rythme observé seulement entre des mouvements partiels. Il atteint aussi Eduard von Hartmann, qui fait de la renaissance du monde anéanti une question de probabilité.
+L'observation C examine l'idée ancienne d'un univers où la génération et la destruction alternent par périodes, sans origine ni terme. Les anciens la figuraient par des symboles, tel le Feu chez Héraclite et chez les stoïciens. Les modernes, qui séparent le physique du moral, placent à l'origine une matière homogène et en équilibre, d'où le mouvement ne peut sortir. Renouvier s'appuie sur John Bernhard Stallo, qui écrit de la nébuleuse : « si jamais il y avait eu équilibre parfait entre les parties de la masse (dans la Nébuleuse), cet équilibre durerait encore » (p. 296). Il y reconnaît le principe de raison suffisante. L'argument atteint l'évolution rythmée de Herbert Spencer, qui rompt l'équilibre initial au moyen d'un principe forgé pour cet usage, « l'instabilité de l'homogène » (p. 299), et qui étend à l'univers un rythme observé seulement entre des mouvements partiels. Il atteint aussi Eduard von Hartmann, qui fait de la renaissance du monde anéanti une question de probabilité.
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#lhypothese-de-laplace-le-systeme-des-tourbillons){: data-pages="t. I, p. 273-299" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-1.md#b-lhypothese-de-laplace-le-systeme-des-tourbillons){: data-pages="t. I, p. 273-299" }
 {: .rp-dp__lire }
 
 #### IX. Suite. — Question des espèces {: #e3-ch9 data-meta="t. II, p. 1-34" data-court="ch. IX" }
@@ -2131,7 +2131,7 @@ Renouvier demande aux naturalistes ce qu'ils entendent par le progrès des être
 
 L'observation B porte sur la ressemblance des formes de l'embryon avec les espèces fossiles, où Haeckel voit une preuve de la descendance. Renouvier relève qu'Agassiz et Darwin la bornent l'un et l'autre aux limites d'une même classe et l'énoncent avec réserve. Il s'appuie sur l'embryologiste Karl Ernst von Baer, dont Agassiz rapporte la doctrine : « le type de chaque animal est défini dès la première heure et domine tout le développement ; l'embryon d'un Vertébré est un Vertébré dès le commencement » (p. 50). Baer en conclut qu'« un embryon n'est identique qu'avec un autre embryon » (p. 51). Renouvier traduit que l'embryon est d'abord physiquement indistinct, alors que « la *puissance* de développement est dès lors fixée pour le type à atteindre » (p. 51). La loi embryogénique lui paraît donc « une apparence nécessairement revêtue par une autre loi, bien réelle, celle-ci, qui n'est autre que l'évolution organique de l'individu » (p. 52). Le développement de l'embryon et le progrès que les naturalistes lisent dans les fossiles étant tous deux une différenciation croissante des organes, leur parallélisme est inévitable.
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#question-du-progres-ontogenique){: data-pages="t. II, p. 34-53" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#a-question-du-progres-ontogenique){: data-pages="t. II, p. 34-53" }
 {: .rp-dp__lire }
 
 ###### C. L'hypothèse des créations successives. D. La définition de l'espèce {: #e3-ch9-c data-meta="t. II, p. 54-68" data-court="C et D" }
@@ -2140,7 +2140,7 @@ Georges Cuvier a soutenu que le globe avait connu des révolutions et que les es
 
 L'observation D défend la définition que Cuvier donne de l'espèce, « *la réunion des individus descendus l'un de l'autre ou de parents communs, et de ceux qui leur ressemblent autant qu'ils se ressemblent entre eux* » (p. 60). Renouvier la juge logiquement irréprochable. Elle réunit l'élément physiologique de la descendance et l'élément logique de la ressemblance, et elle laisse indécise la question de la fixité, que le raisonnement doit trancher. Deux doctrines la dépassent en sens contraires. Celle de Lamarck, reprise par les partisans de la sélection naturelle, fait descendre tous les êtres d'une ou de quelques formes primitives. Celle d'Agassiz traite l'espèce comme une entité idéale, au même titre que le genre ou la classe, et tient que les espèces ont été créées d'emblée avec un grand nombre d'individus. Renouvier remarque que les deux doctrines nient la spécificité et absorbent l'individu dans la vie. « Cet individualisme a la même fin que le panthéisme » (p. 65). Il retient pourtant d'Agassiz la pluralité primitive des individus, où il voit « la réserve fondamentale exigée par le principe d'individualité » (p. 66), et qu'il juge conforme à l'idée de société. L'hypothèse du couple unique, longtemps défendue pour fonder la solidarité du genre humain dans le péché originel, est reprise par les évolutionistes qui la combattaient.
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#lhypothese-des-creations-successives){: data-pages="t. II, p. 54-68" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#c-lhypothese-des-creations-successives){: data-pages="t. II, p. 54-68" }
 {: .rp-dp__lire }
 
 ###### E. Le darwinisme réduit à sa plus simple expression {: #e3-ch9-e data-meta="t. II, p. 68" data-court="E" }
@@ -2160,7 +2160,7 @@ Les philosophes anciens n'apportent que des indications. Les pythagoriciens plac
 
 La conclusion tient en une alternative. « Un certain optimisme reste toujours l'unique solution possible du problème général » (p. 115), à moins que la raison ne puisse faire dépendre le mal physique du mal moral, en admettant un Dieu personnel et créateur, et un péché originel que la morale puisse définir. Cet optimisme se détourne de la cause première et se fonde sur l'hypothèse des fins. La limite, que les théodicées prétendaient déduire, est une condition de la connaissance, et elle définit le bien autant que le mal. Le mal, pour une conscience donnée, est « le phénomène quelconque incompatible avec une fin que cette conscience se propose à elle-même » (p. 116). Il est moral quand cette fin dépend des actes de la conscience, physique quand elle tient à des phénomènes qui lui échappent. Des maux contraires aux fins prochaines des êtres peuvent servir des fins plus éloignées, qui nous sont inconnues. Renouvier refuse pourtant de tenir pour bon ou pour nécessaire un ordre où la vie repose sur la destruction : « je déclare ne pas reconnaître la nécessité morale de l'existence des forces aveugles et des forces antagonistes » (p. 119). Il avance pour la suite un postulat nouveau, « le postulat de la théodicée et du péché originel » (p. 120), qui ferait du mal physique la suite d'une faute morale antérieure. Au philosophe qui refuse de le suivre, il reste à regarder vers la fin et l'avenir, où se trouve « la seule explication du mal qui soit à sa portée : je veux dire l'espérance » (p. 120).
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#x-critique-des-systemes-de-cosmogonie-morale){: data-pages="t. II, p. 76-120" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#x-critique-des-doctrines-de-cosmogonie-morale){: data-pages="t. II, p. 76-120" }
 {: .rp-dp__lire }
 
 ##### Observations et développements {: #e3-ch10-obs data-meta="t. II, p. 120-153" data-court="Observations" }
@@ -2177,7 +2177,7 @@ Kant s'est montré aussi hardi sur le développement de la vie terrestre que dan
 
 Renouvier s'étonne en revanche de la position de Kant sur la certitude. La finalité serait un jugement inhérent à l'espèce humaine, qui nous oblige à concevoir le principe des choses comme une intelligence, et il y aurait pourtant de la présomption à affirmer qu'un dessein s'y trouve réellement. Renouvier rapporte ces contradictions apparentes à la métaphysique du noumène, d'où Fichte, Schelling, Hegel et Schopenhauer ont tiré leurs systèmes. Il cherche alors une forme intelligible au « *substratum intelligible de la nature* » (p. 132). En rapprochant ce que Kant a pensé de la nébuleuse, de la descendance des espèces, du premier état de l'homme, du péché radical et du libre arbitre intemporel, il imagine que Kant a pu entrevoir l'existence ancienne « d'une autre humanité et d'une autre nature dont le monde présent ne renferme plus que les restes » (p. 132).
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#kant-et-la-doctrine-de-levolution){: data-pages="t. II, p. 120-132" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#a-kant-et-la-doctrine-de-levolution){: data-pages="t. II, p. 120-132" }
 {: .rp-dp__lire }
 
 ###### B. L'évolutionisme de Hegel et l'évolutionisme de H. Spencer. C. L'évolutionisme soi-disant chrétien {: #e3-ch10-b data-meta="t. II, p. 133-153" data-court="B et C" }
@@ -2186,7 +2186,7 @@ Hegel et Herbert Spencer paraissent opposés en tout. Le premier développe l'Id
 
 L'observation C, « L'évolutionisme soi-disant chrétien » (p. 146), examine la tentative de Charles Secrétan pour concilier l'évolution avec la théologie chrétienne. Secrétan accepte la génération spontanée, l'origine physique de la pensée et la continuité des espèces, sous la réserve de les interpréter par l'ordre moral. Renouvier ne trouve dans cet évolutionisme aucun caractère qui le sépare de celui des matérialistes, de sorte que « Dieu est dans le système une pièce inutile » (p. 149). Secrétan réduit la substance première à un néant que Dieu appelle à se faire lui-même, et il écrit que « le monde s'est produit lui-même » (p. 150). Renouvier répond que la liberté ne peut sortir d'une évolution d'êtres non libres, et que le péché originel y devient impossible. L'être qui fait le mal suit la nature qu'il tient de sa création, et « c'est Dieu qui demeure responsable du mal » (p. 152). L'esprit des textes bibliques veut au contraire un homme créé dans une nature heureuse, un péché commis sciemment et un mal physique issu de ce mal moral.
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#b){: data-pages="t. II, p. 133-153" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#b-levolutionisme-de-hegel-et-levolutionisme-de-h-spencer){: data-pages="t. II, p. 133-153" }
 {: .rp-dp__lire }
 
 #### XI. L'origine de l'homme {: #e3-ch11 data-meta="t. II, p. 153-180" data-court="ch. XI" }
@@ -2235,7 +2235,7 @@ Renouvier présente dans un avant-propos cette étude d'un ami, dont il loue l'�
 
 Les deux dernières parties abordent les questions que Renouvier laissait sans réponse. Les animaux, doués de passion et de spontanéité sans raison ni libre arbitre, étaient les compagnons de l'homme et ont été entraînés dans sa chute par solidarité. Privés de leurs ressources, ils se sont faits prédateurs, et l'habitude a fixé leurs instincts et modifié leurs organes. Leur souffrance, étrangère au remords et à la réflexion, est moindre que la nôtre : « le *scandale* n'est pas que la bête souffre, il serait qu'elle souffrît comme nous » (p. 374). Quant aux germes perdus, ils correspondent à des personnes du monde primitif qui traversent le nôtre à l'état latent, en recevant l'empreinte des vivants, et qui renaîtront avec eux. L'épreuve morale s'étend ainsi sur les trois mondes. L'auteur avoue une défiance insurmontable envers le détail de ses hypothèses et tient pour assurée leur conclusion générale : « le monde n'est pas tel que Dieu l'a fait ; le mal physique est la conséquence du mal moral » (p. 388).
 
-[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#b_1){: data-pages="t. II, p. 343-389" }
+[Lire le texte](../../oeuvres/essais/troisieme/tome-2.md#b-avant-propos){: data-pages="t. II, p. 343-389" }
 {: .rp-dp__lire }
 
 ## Quatrième Essai {: #quatrieme-essai data-meta="1864" data-compte="5 parties, 32 paragraphes" data-court="Quatrième Essai" }
@@ -2283,7 +2283,7 @@ Renouvier examine ensuite *La religion dans les limites de la raison*. Kant y po
 
 Renouvier passe en revue ce que les religions et les philosophes ont enseigné de l'essence du mal moral. Les religions de l'émanation et des deux principes placent le mal hors de la volonté humaine, dans la matière ou dans une puissance ennemie, et la *Genèse* partage son origine entre un tentateur et l'homme tenté. Les philosophes y voient une privation. Descartes fait naître la faute d'un jugement porté au-delà de la connaissance claire, et sa liberté croît avec la détermination, ce que Renouvier résume ainsi : « l'homme est d'autant plus libre qu'il est moins libre » (p. 41). Malebranche réduit le péché à un repos de la volonté, à rien, et Spinoza donne à cette école sa conclusion en traitant le libre choix d'illusion. Leibniz, qui tient les actes pour moralement nécessaires, est conduit à tenir le mal pour irréel. Les successeurs de Kant reviennent aux anciennes solutions. Pour Hegel, la liberté est la conscience de la nécessité et le mal individuel ne compte pas dans l'universel, théorie qui « pourrait s'appeler une explication par le mépris » (p. 46). Fichte seul retient Renouvier. « Aucun autre philosophe ne s'est fait une idée si élevée et si profonde de la liberté, de la vertu et des actes de la personne dans le monde » (p. 46). Sa morale fait pourtant de la liberté une indépendance entière à l'égard de la nature, sans autre mobile que le devoir, ce qui la change en nécessité, et il finit par demander le renoncement du moi. Le mal radical se réduit chez lui à l'inertie de qui n'use pas de sa liberté, et la question des commencements de l'humanité disparaît.
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#iii){: data-pages="p. 37-52" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#iii-suite-doctrines-philosophiques-sur-lessence-du-mal-dans-lhumanite){: data-pages="p. 37-52" }
 {: .rp-dp__lire }
 
 #### § IV. Origine historique des vertus et des vices. § V. Développement solidaire du mal. Point de vue moral des races {: #e4-s4 data-meta="p. 52-88" data-court="§ IV et V" }
@@ -2310,7 +2310,7 @@ L'idée du juste est aussi ancienne que l'homme, et ses applications seules vari
 
 Le droit positif tend à faire oublier l'idée dont il vient. Les inégalités de ressources, de facultés et de conduite, les contrats et les usurpations creusent un abîme entre la justice universelle et les obligations établies. Les évolutions sociales sont « des phénomènes de balancement en sens divers entre cette justice universelle, telle qu'elle est sentie à un moment donné, et la sphère des obligations auxquelles on attribue une valeur positive dans ce même temps » (p. 105). Deux partis s'y opposent. L'un s'en tient aux contrats et à la tradition, et, à cause des abus que le temps consacre, « c'est le chemin de la décadence de la justice » (p. 108). L'autre veut garantir à chacun une égale sphère de personnalité. Il se divise lui-même entre ceux qui respectent les contrats existants et ceux qui courent à la justice pure, au risque d'anéantir la liberté, « sa première sauvegarde » (p. 108). De là des oscillations, des progrès et des reculs, par lesquels la justice entre peu à peu dans les faits.
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#vii){: data-pages="p. 99-111" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#vii-suite-essence-progres-ou-decadence-de-la-justice){: data-pages="p. 99-111" }
 {: .rp-dp__lire }
 
 #### § VIII. Suite. — Principes de perversion de la justice {: #e4-s8 data-meta="p. 111-131" data-court="§ VIII" }
@@ -2319,7 +2319,7 @@ Deux erreurs pervertissent la justice, et toutes deux partent de bons sentiments
 
 Renouvier suit ces deux directions dans l'histoire. Là où le devoir a effacé le droit, comme en Égypte et en Chine, la peur et la violence ont remplacé les vertus prescrites. Là où la justice a dominé les consciences, chez les anciennes nations d'Occident, elle a produit la science et la loi politique, avec les guerres et l'anarchie qui suivent la liberté. La réaction de l'amour devient à son tour théocratie, lorsque les saints qui fuyaient le monde entreprennent de le gouverner, ce que le bouddhisme n'a pu faire et que le christianisme devenu catholicisme a tenté. Les sociétés libres commettent la même faute. Elles refusent l'exercice du droit à une partie de leurs membres et étendent la loi au-delà de ce qu'une personne peut devoir à une autre. « L'état opprime l'individu, les majorités oppriment les minorités » (p. 129). « C'est donc toujours l'amour ou la force, au lieu de la justice » (p. 129). Ce principe s'est nommé Volonté de Dieu, puis Raison d'État, enfin Souveraineté du but. « Cette dernière forme de l'Injuste est la grande tentation des démocraties modernes » (p. 130). Renouvier accorde qu'un mal radical rend la justice parfaite inapplicable tant qu'elle n'est pas universelle. Il demande que ce mal soit nommé ce qu'il est et jamais érigé en principe.
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#viii){: data-pages="p. 111-131" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#viii-suite-principes-de-perversion-de-la-justice){: data-pages="p. 111-131" }
 {: .rp-dp__lire }
 
 #### § IX. Suite et fin. — Des écoles d'histoire et de morale {: #e4-s9 data-meta="p. 132-182" data-court="§ IX" }
@@ -2330,7 +2330,7 @@ Les successeurs de Kant auraient pu fonder une morale rationnelle sur des bases 
 
 Auguste Comte prolonge la même pente. Renouvier voit déposé dans le positivisme, dès l'origine, « le germe de la théocratie » (p. 164), et il relève que Comte n'accorde à la personne que « *le droit de chacun de faire son devoir* » (p. 165). La loi des trois états ne résiste pas à l'examen. La théologie est de tous les temps, la métaphysique n'a jamais formé une époque, et l'état positif se réduit à la méthode des sciences. La série des religions, du fétichisme au monothéisme, ignore le balancement par lequel monothéisme et polythéisme naissent l'un de l'autre. La morale de l'altruisme ramène le sacrifice chrétien et supprime la volonté. Charles Fourier est traité avec plus d'égards. Il partage l'erreur d'une organisation déduite d'avance et dissout le devoir dans l'attraction des passions, mais il ne demande rien à l'autorité, place un âge d'innocence à l'origine et attend la réforme de libres associations. Il leur manque une condition, « l'acceptation formelle de la raison et du devoir » (p. 180). Renouvier passe alors à l'étude des religions, qu'il distribue en époques primaires, secondaires et tertiaires.
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#ix){: data-pages="p. 132-182" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#ix-suite-et-fin-des-ecoles-dhistoire-et-de-morale){: data-pages="p. 132-182" }
 {: .rp-dp__lire }
 
 ### Seconde partie. Critique des religions et de la morale aux époques primaires {: #e4-p2 data-meta="§ X à XVII" data-compte="8 paragraphes" data-court="2e partie" }
@@ -2390,7 +2390,7 @@ Une religion si peu dogmatique laissait la morale indépendante. Sans prêtres n
 
 L'exposé de l'Égypte achève le contraste avec la Chine. Renouvier tient les Égyptiens pour un peuple original, dont l'origine reste inconnue et dont la langue a seulement emprunté ses formes grammaticales aux Sémites. Leur histoire commence avec le roi Ména, que la chronologie d'Heinrich Brugsch place vers 4450 avant notre ère, et avec les pyramides, où Renouvier voit l'effort de rois qui dirigent sur leur personne tout le travail des vivants. La théocratie n'a pas cessé avec la royauté, puisque les rois ont régné à titre divin et que le sacerdoce, fort de ses biens, de l'éducation et des fêtes, leur a imposé des règles de religion et de morale. Avant Ména, l'Égypte vivait en tribus, sous le crédit des prêtres, qui ont préparé la civilisation par la mesure du temps et par l'écriture. Les castes y ont pour principe « l'appel du fils à la fonction du père » (p. 308), sans le préjugé de couleur qui sépare les castes de l'Inde, et la condition des femmes y est plus haute qu'ailleurs. Renouvier explique la durée de ces institutions par la force morale du peuple. « Le devoir peut seul expliquer ce grand phénomène, comme aussi l'absence du droit rend compte de ce que la même civilisation renfermait de triste ou d'odieux » (p. 309). Il dégage enfin les idées propres à cette religion, des dieux locaux élevés chacun au rang suprême et présents dans des animaux, des rois divinisés mais soumis au jugement, une immortalité réglée par des lois fixes, et une religion de la mort que nul autre peuple n'a connue. « Le culte des momies et le culte des animaux sont les traits les plus caractéristiques de la religion égyptienne » (p. 312).
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#xv){: data-pages="p. 299-312" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#xv-origines-egyptiennes-la-theocratie-la-morale-des-egyptiens){: data-pages="p. 299-312" }
 {: .rp-dp__lire }
 
 #### § XVI. Religions locales de l'Égypte {: #e4-s16 data-meta="p. 313-327" data-court="§ XVI" }
@@ -2457,14 +2457,14 @@ Le culte des héros suppose que l'homme et le dieu sont de même nature, ce qui 
 
 La poésie homérique civilise par la forme même de l'épopée, qui est « l'homme offert en spectacle à l'homme par l'homme » (p. 427), alors que les poèmes de l'Inde étouffent le sujet humain sous les fables et que ceux des Hébreux l'effacent devant un dieu absolu. Ce spectacle exerce l'auditeur à entrer dans les passions et les motifs d'autrui, puis à les juger sans intérêt personnel. Renouvier lit dans le même sens la *catharsis* d'Aristote, où l'art substitue à la passion particulière sa forme universelle, et il conclut que les Grecs sont « nos véritables ancêtres moraux » (p. 433), contre Jean-Jacques Rousseau, qui condamnait le théâtre. Il relève enfin les leçons que donnent l'*Iliade* et l'*Odyssée*. La première est la liberté, celle de l'arbitre, que Zeus affirme en disant que les mortels s'attirent leurs maux contre le destin, et celle des assemblées délibérantes, où Renouvier tient la démocratie pour déjà présente. Viennent ensuite le droit et le devoir, la pitié mêlée aux passions les plus dures, la pureté des figures de femmes. Les traits grossiers appartiennent au tableau de l'homme réel, et les Grecs qui ont plus tard rejeté les fables d'Homère ont tourné contre elles l'enseignement reçu de lui.
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#xxii){: data-pages="p. 419-439" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#xxii-la-poesie-et-la-morale-des-grecs-esprit-dhomere){: data-pages="p. 419-439" }
 {: .rp-dp__lire }
 
 #### § XXIII. Culte, divination, eschatologie primitive des Grecs {: #e4-s23 data-meta="p. 440-454" data-court="§ XXIII" }
 
 Les rites durent plus que les croyances. La Grèce a rendu ses dieux humains puis les a moralisés, mais le fond de son culte est resté celui des patriarches aryens, le sacrifice, d'abord offrande de nourriture, devenu sanglant puis expiatoire. Renouvier s'arrête au rite qui simulait le consentement de la victime, où il lit « un hommage rendu à la justice » (p. 442). Les Grecs priaient debout, ignoraient l'adoration amoureuse et demandaient aux dieux toutes sortes de biens, la vertu exceptée, ce que Renouvier appelle « un beau sentiment de la liberté » (p. 443). La divination est le second point du culte et la seule source du crédit des prêtres, que limitaient la dispersion des sanctuaires et le don d'inspiration répandu dans tout le peuple. Ses principes sont ceux des tribus primitives, l'accident pris pour signe et le vertige qui fait affirmer un rapport, et la Grèce leur a seulement donné la noblesse de ses arts. Renouvier expose enfin la croyance aux morts. Les *eidôla* d'Homère, ombres qui gardent la mémoire et les passions, attestent selon lui une immortalité naturelle de la personne, contre les critiques qui prêtent au poète l'idée d'un anéantissement, et il rapproche ce mot de l'idée des philosophes. « Le mâne du mort est l'*idée* du vivant » (p. 449). Les récompenses et les peines d'outre-tombe ne sont qu'en germe chez Homère et restent incomplètes chez Hésiode, qui s'en tient à la justice de Zeus dans la vie présente et à la solidarité des cités. Renouvier loue la Grèce d'avoir conçu une vie future sans rien retrancher à la vie présente ni à la justice, « envisagée sur son siège, la conscience » (p. 453).
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#xxiii){: data-pages="p. 440-454" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#xxiii-culte-divination-eschatologie-primitive-des-grecs){: data-pages="p. 440-454" }
 {: .rp-dp__lire }
 
 #### § XXIV. De l'esprit religieux et politique des races italiques {: #e4-s24 data-meta="p. 454-472" data-court="§ XXIV" }
@@ -2506,7 +2506,7 @@ Avant d'aborder les Sémites, Renouvier examine la tradition du déluge, qu'ils 
 
 Ce résultat authentifie à ses yeux le fond de la chronologie des patriarches, de Noé à Joseph. Onze générations pour cinq siècles et demi sont impossibles, mais sept d'entre elles ont des âges vraisemblables, et Renouvier suppose que les quatre dernières, Térach, Abraham, Isaac et Jacob, résument dix générations dont les autres noms se sont perdus pendant la vie errante puis la servitude en Égypte. Les nombres traditionnels donnent alors une moyenne d'environ trente-deux ans. Il rend ainsi à l'histoire des personnages dont on a fait des mythes. La liste des patriarches d'avant le déluge lui paraît en revanche construite sur le modèle de la seconde, et il s'intéresse surtout au contraste des deux documents de la *Genèse*, l'élohiste, simple et généalogique, et le jéhoviste, complexe et psychologique. Il écarte enfin le système de Charles-François Dupuis et de Volney, qui ramenait ces généalogies à un mythe astronomique unique, et il réduit au nombre dix la ressemblance entre les patriarches hébreux et les dynasties chaldéennes de Bérose.
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#xxvii){: data-pages="p. 495-523" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#xxvii-origines-semitiques-de-la-question-du-deluge-et-de-quelques-points-de-chronologie){: data-pages="p. 495-523" }
 {: .rp-dp__lire }
 
 #### § XXVIII. Origines sémitiques. — Suite {: #e4-s28 data-meta="p. 523-553" data-court="§ XXVIII" }
@@ -2526,7 +2526,7 @@ Les caractères intellectuels confirment la distinction. Renouvier refuse d'y jo
 
 Reste la scission des Sémites entre monothéistes et polythéistes. Contre Renan, qui leur prêtait un monothéisme naturel, Renouvier rappelle que tous ces peuples, un seul excepté, ont eu des dieux multiples, et il explique comment l'idée de seigneurie se divise selon les nations, selon les attributs, puis en s'attachant aux astres et aux rois. Renouvier place ailleurs que dans le nombre des dieux ce qui sépare le peuple de Jahvéh des peuples de Bel. « Les conditions profondes de la moralité, non les déterminations intellectuelles d'une ontologie unitaire ou multiple, sont les éléments véritables de la scission des races sémitiques » (p. 585). Les branches que Renouvier dit corrompues adoraient la force brutale, sacrifiaient des hommes et pratiquaient la prostitution sacrée, et la gloire des Hébreux est à ses yeux d'avoir lutté sans relâche contre ce polythéisme-là, celui de Belpéor et de Moloch.
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#xxix){: data-pages="p. 553-586" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#xxix-unite-divisions-et-caracteres-des-semites){: data-pages="p. 553-586" }
 {: .rp-dp__lire }
 
 #### § XXX. Sémites monothéistes. — Époque primitive {: #e4-s30 data-meta="p. 587-646" data-court="§ XXX" }
@@ -2539,7 +2539,7 @@ Les deux traditions s'accordent sur les croyances premières, un être puissant,
 
 Le jugement moral est partagé. Les légendes attestent le sentiment de la justice et de la vie droite, mais Renouvier y relève deux vices. La réversibilité des mérites et des fautes, qui frappe une race pour un seul, vient d'« une généralisation abusive de la solidarité naturelle dans la famille » (p. 640). L'obéissance sans examen, celle d'Abraham, tend « à détruire la notion du devoir en la confondant avec la volonté divine » (p. 641). Il accorde pourtant à la foi un correctif, puisque sa primauté affaiblit le sacerdoce, comme chez les Juifs et chez les protestants, et il crédite les Hébreux d'avoir respecté la vie de l'homme, sanctifié le mariage et tenu ferme l'idée de la droiture. Leur religion ignore enfin la divination, ce qu'il loue, et l'immortalité, où il marque leur infériorité devant les Aryens. « Le Sémite n'élève pas ses regards au-dessus de l'existence présente » (p. 646).
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#xxx){: data-pages="p. 587-646" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#xxx-semites-monotheistes-epoque-primitive){: data-pages="p. 587-646" }
 {: .rp-dp__lire }
 
 #### § XXXI. Sémites polythéistes. — Époque primitive. — Babylonie, Chaldée et Syro-Phénicie {: #e4-s31 data-meta="p. 647-692" data-court="§ XXXI" }
@@ -2550,7 +2550,7 @@ Les Chaldéens, qu'il tient pour une tribu aryenne descendue du Kurdistan, ont f
 
 Dans le résumé qu'il donne de ces religions, Renouvier s'arrête au dernier trait, l'idée d'une Nature qui engendre et dévore toutes choses, d'où procèdent la prostitution dans les temples et l'immolation des enfants. Il interprète la première comme un rachat et comme le signe d'une génération universelle. Pour les seconds, il réunit les récits de Bérose et de Sanchoniathon, où un dieu se mutile ou livre son fils unique aux flammes, et il en rapproche le sacrifice d'Isaac, la circoncision entendue comme rachat et le dogme chrétien. Les sacrifices d'enfants des Sémites « sont le fonds commun et réel de tout ce travail de l'imagination religieuse » (p. 688). Le paragraphe se ferme sur la thèse que « le mal religieux est un effet du mal moral, lequel, essentiellement, est le mal humain » (p. 692).
 
-[Lire le texte](../../oeuvres/essais/quatrieme.md#xxxi){: data-pages="p. 647-692" }
+[Lire le texte](../../oeuvres/essais/quatrieme.md#xxxi-semites-polytheistes-epoque-primitive-babylonie-chaldee-et-syro-phenicie){: data-pages="p. 647-692" }
 {: .rp-dp__lire }
 
 ### Cinquième partie {: #e4-p5 data-meta="§ XXXII" data-compte="1 paragraphe" data-court="5e partie" }
