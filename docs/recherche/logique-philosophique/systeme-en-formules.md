@@ -1233,5 +1233,5 @@ Le site donne aussi à lire [*L'Algèbre de la logique*][algebre] de Louis Coutu
 [cout-note]: ../../autres-auteurs/couturat/infini-mathematique.md#sur-la-theorie-des-ensembles-et-des-nombres-infinis
 [algebre]: ../../autres-auteurs/couturat/algebre-de-la-logique.md
 [essais]: ../complications/essais.md
-[evolution]: ../complications/evolution.md
+[evolution]: ../complications/evolution.md#dates
 [physique]: ../complications/physique-tardive.md

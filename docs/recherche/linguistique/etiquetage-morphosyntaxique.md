@@ -457,7 +457,7 @@ Le corpus, celui de la page [Lexicométrie](/recherche/linguistique/lexicometrie
 </tbody>
 </table>
 <p>Trois segments sur quatre votent 1875, mais le premier ne compte pas. Il couvre pour l'essentiel l'Introduction de 1892, qui reprend le Résumé des principes de la psychologie rationnelle déjà présent dans la strate 1875 (Deuxième Essai, t. III), au point que 81 % de ses mots s'y retrouvent à l'identique. Des trois segments indépendants qui restent, deux votent 1875 et un 1885-1886. Le résultat est compatible avec une syntaxe restée proche de celle des <em>Essais</em>, sans prouver que la révision de 1892 ait laissé intacte la langue de 1864. Quant au dernier segment, il penche vers la langue tardive, inflexion que la statistique constate sans pouvoir, seule, l'assigner à telle ou telle couche de la révision. Ici, le comptage passe le relais à la philologie.</p>
-<p class="dp-renvoi">Celle-ci a déjà fait sa part, puisque la page <a href="/recherche/complications/evolution/">Comment je suis arrivé à cette conclusion</a> compare mot à mot les états successifs de l'Introduction, c'est-à-dire du premier segment, celui qui vote 1875. Les repentirs de 1892 ont échappé à la grammaire, et l'inflexion du quatrième segment vient d'ailleurs, des derniers chapitres du tome.</p>
+<p class="dp-renvoi">Celle-ci a déjà fait sa part, puisque la page <a href="/recherche/complications/evolution/#resume-corrige">Comment je suis arrivé à cette conclusion</a> compare les états de 1864 et de 1892 de l'Introduction, c'est-à-dire du premier segment, celui qui vote 1875, aux endroits que Renouvier a corrigés. Les repentirs de 1892 ont échappé à la grammaire, et l'inflexion du quatrième segment vient d'ailleurs, des derniers chapitres du tome.</p>
 </div>
 </details>
 
